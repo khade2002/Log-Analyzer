@@ -1,0 +1,223 @@
+from flask import Flask, request, jsonify
+from flask_cors import CORS
+from werkzeug.utils import secure_filename
+import os
+import re
+from pathlib import Path
+from dotenv import load_dotenv
+import asyncio
+from emergentintegrations.llm.chat import LlmChat, UserMessage
+
+# Load environment variables
+ROOT_DIR = Path(__file__).parent
+load_dotenv(ROOT_DIR / '.env')
+
+flask_app = Flask(__name__)
+CORS(flask_app)
+
+# Configuration
+UPLOAD_FOLDER = '/tmp/uploads'
+MAX_FILE_SIZE = 10 * 1024 * 1024  # 10MB
+ALLOWED_EXTENSIONS = {'txt', 'log'}
+
+# Error patterns to search for (case-insensitive)
+# Order matters: longer/more specific patterns first to avoid false matches
+ERROR_PATTERNS = ['EXCEPTION', 'CRITICAL', 'WARNING', 'ERROR', 'FAIL']
+
+# Ensure upload folder exists
+os.makedirs(UPLOAD_FOLDER, exist_ok=True)
+
+flask_app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
+flask_app.config['MAX_CONTENT_LENGTH'] = MAX_FILE_SIZE
+
+
+def allowed_file(filename):
+    """Check if file extension is allowed"""
+    return '.' in filename and filename.rsplit('.', 1)[1].lower() in ALLOWED_EXTENSIONS
+
+
+def parse_log_file(file_path):
+    """
+    Parse log file and extract errors and warnings
+    Returns structured data with line numbers
+    """
+    try:
+        with open(file_path, 'r', encoding='utf-8', errors='ignore') as f:
+            lines = f.readlines()
+        
+        total_lines = len(lines)
+        errors = []
+        warnings = []
+        
+        for line_num, line in enumerate(lines, start=1):
+            line_upper = line.upper()
+            
+            # Check for each pattern
+            for pattern in ERROR_PATTERNS:
+                if pattern in line_upper:
+                    entry = {
+                        'line_number': line_num,
+                        'content': line.strip(),
+                        'type': pattern
+                    }
+                    
+                    # Categorize as error or warning
+                    if pattern in ['ERROR', 'FAIL', 'CRITICAL', 'EXCEPTION']:
+                        errors.append(entry)
+                    elif pattern == 'WARNING':
+                        warnings.append(entry)
+                    
+                    break  # Avoid duplicate entries for the same line
+        
+        return {
+            'total_lines': total_lines,
+            'error_count': len(errors),
+            'warning_count': len(warnings),
+            'errors': errors,
+            'warnings': warnings
+        }
+    
+    except Exception as e:
+        raise Exception(f"Error parsing log file: {str(e)}")
+
+
+async def analyze_logs_with_ai(errors, warnings):
+    """
+    Use AI to analyze extracted errors and warnings
+    Returns concise summary and suggested fixes
+    """
+    try:
+        # Get API key from environment
+        api_key = os.environ.get('EMERGENT_LLM_KEY')
+        if not api_key:
+            return None
+        
+        # Only analyze if there are errors or warnings
+        if not errors and not warnings:
+            return None
+        
+        # Prepare log data for AI analysis (limit to avoid token overflow)
+        max_items = 10  # Analyze top 10 issues to minimize tokens
+        error_lines = [f"[Line {e['line_number']}] {e['type']}: {e['content']}" 
+                      for e in errors[:max_items]]
+        warning_lines = [f"[Line {w['line_number']}] {w['type']}: {w['content']}" 
+                        for w in warnings[:max_items]]
+        
+        # Build concise prompt
+        prompt = f"""Analyze these log entries and provide a concise response:
+
+ERRORS ({len(errors)} total):
+{chr(10).join(error_lines) if error_lines else 'None'}
+
+WARNINGS ({len(warnings)} total):
+{chr(10).join(warning_lines) if warning_lines else 'None'}
+
+Provide:
+1. Brief summary (2-3 sentences)
+2. Top 3 likely root causes
+3. Top 3 recommended fixes
+
+Keep response under 200 words."""
+
+        # Initialize AI chat
+        chat = LlmChat(
+            api_key=api_key,
+            session_id=f"log-analysis-{os.urandom(8).hex()}",
+            system_message="You are a DevOps expert analyzing application logs. Provide concise, actionable insights."
+        ).with_model("openai", "gpt-4o-mini")
+        
+        # Send message and get response
+        user_message = UserMessage(text=prompt)
+        response = await chat.send_message(user_message)
+        
+        return {
+            'summary': response,
+            'analyzed_errors': min(len(errors), max_items),
+            'analyzed_warnings': min(len(warnings), max_items)
+        }
+    
+    except Exception as e:
+        # Return None if AI analysis fails - don't break the main functionality
+        return {
+            'error': f"AI analysis unavailable: {str(e)}"
+        }
+
+
+@flask_app.route('/api/upload', methods=['POST'])
+def upload_file():
+    """
+    Upload endpoint for log files
+    Accepts .txt and .log files (max 10MB)
+    Returns parsed error and warning data with AI analysis
+    """
+    try:
+        # Check if file is in request
+        if 'file' not in request.files:
+            return jsonify({'error': 'No file provided'}), 400
+        
+        file = request.files['file']
+        
+        # Check if filename is empty
+        if file.filename == '':
+            return jsonify({'error': 'No file selected'}), 400
+        
+        # Validate file extension
+        if not allowed_file(file.filename):
+            return jsonify({'error': 'Invalid file type. Only .txt and .log files are allowed'}), 400
+        
+        # Secure the filename and save
+        filename = secure_filename(file.filename)
+        file_path = os.path.join(flask_app.config['UPLOAD_FOLDER'], filename)
+        file.save(file_path)
+        
+        # Parse the log file
+        result = parse_log_file(file_path)
+        
+        # Clean up the uploaded file
+        os.remove(file_path)
+        
+        # Get AI analysis if errors or warnings exist
+        ai_analysis = None
+        if result['error_count'] > 0 or result['warning_count'] > 0:
+            ai_analysis = asyncio.run(analyze_logs_with_ai(
+                result['errors'], 
+                result['warnings']
+            ))
+        
+        # Build response
+        response_data = {
+            'success': True,
+            'filename': filename,
+            'data': result
+        }
+        
+        # Add AI analysis if available
+        if ai_analysis:
+            response_data['ai_analysis'] = ai_analysis
+        
+        return jsonify(response_data), 200
+    
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
+
+@flask_app.route('/api/', methods=['GET'])
+def root():
+    """Health check endpoint"""
+    return jsonify({
+        'message': 'Log File Analyzer API with AI Analysis',
+        'version': '2.0',
+        'endpoints': {
+            '/api/upload': 'POST - Upload log file for analysis with AI insights'
+        }
+    }), 200
+
+
+@flask_app.errorhandler(413)
+def file_too_large(e):
+    """Handle file size exceeded error"""
+    return jsonify({'error': 'File size exceeds 10MB limit'}), 413
+
+
+# Wrap Flask app with ASGI adapter for uvicorn
+app = WsgiToAsgi(flask_app)

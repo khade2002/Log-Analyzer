@@ -1,0 +1,2520 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 3ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 4ms
+6 timing config:load:builtin Completed in 4ms
+7 timing config:load:cli Completed in 3ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:/home/ubuntu/frontend/.npmrc Completed in 0ms
+10 timing config:load:project Completed in 2ms
+11 timing config:load:file:/home/ubuntu/.npmrc Completed in 0ms
+12 timing config:load:user Completed in 1ms
+13 timing config:load:file:/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 16ms
+17 timing npm:load:configload Completed in 16ms
+18 timing npm:load:mkdirpcache Completed in 1ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install react-scripts
+21 verbose argv "install" "react-scripts" "--legacy-peer-deps"
+22 timing npm:load:setTitle Completed in 2ms
+23 timing config:load:flatten Completed in 4ms
+24 timing npm:load:display Completed in 7ms
+25 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-04-07T15_34_04_913Z-
+26 verbose logfile /home/ubuntu/.npm/_logs/2026-04-07T15_34_04_913Z-debug-0.log
+27 timing npm:load:logFile Completed in 9ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 36ms
+31 timing config:load:flatten Completed in 1ms
+32 timing arborist:ctor Completed in 2ms
+33 silly logfile done cleaning log files
+34 timing arborist:ctor Completed in 0ms
+35 timing idealTree:init Completed in 5201ms
+36 timing idealTree:userRequests Completed in 16ms
+37 silly idealTree buildDeps
+38 silly fetch manifest react-scripts@5.0.1
+39 http fetch GET 200 https://registry.npmjs.org/react-scripts 195ms (cache miss)
+40 silly fetch manifest @emergentbase/visual-edits@https://assets.emergent.sh/npm/emergentbase-visual-edits-1.0.8.tgz
+41 http fetch GET 200 https://assets.emergent.sh/npm/emergentbase-visual-edits-1.0.8.tgz 124ms (cache miss)
+42 silly placeDep ROOT @emergentbase/visual-edits@1.0.8 REPLACE for: frontend@0.1.0 want: https://assets.emergent.sh/npm/emergentbase-visual-edits-1.0.8.tgz
+43 silly placeDep ROOT react-scripts@5.0.1 REPLACE for: frontend@0.1.0 want: 5.0.1
+44 silly fetch manifest fsevents@^2.3.2
+45 http fetch GET 200 https://registry.npmjs.org/fsevents 29ms (cache miss)
+46 timing idealTree:#root Completed in 443ms
+47 timing idealTree:node_modules/@emergentbase/visual-edits Completed in 0ms
+48 silly placeDep ROOT fsevents@2.3.3 OK for: react-scripts@5.0.1 want: ^2.3.2
+49 timing idealTree:node_modules/react-scripts Completed in 5ms
+50 timing idealTree:node_modules/fsevents Completed in 0ms
+51 timing idealTree:buildDeps Completed in 451ms
+52 timing idealTree:fixDepFlags Completed in 31ms
+53 warn EBADENGINE Unsupported engine {
+53 warn EBADENGINE   package: 'react-router@7.11.0',
+53 warn EBADENGINE   required: { node: '>=20.0.0' },
+53 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+53 warn EBADENGINE }
+54 warn EBADENGINE Unsupported engine {
+54 warn EBADENGINE   package: 'react-router-dom@7.11.0',
+54 warn EBADENGINE   required: { node: '>=20.0.0' },
+54 warn EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+54 warn EBADENGINE }
+55 timing idealTree Completed in 5746ms
+56 timing reify:loadTrees Completed in 5749ms
+57 timing reify:diffTrees Completed in 29ms
+58 silly reify mark retired [
+58 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/doctrine'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/eslint',
+59 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.bin/eslint'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/eslint-scope'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/espree'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/file-entry-cache'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/flat-cache'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/globals'
+64 silly reify ]
+65 silly reify mark retired [
+65 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/eslintrc'
+65 silly reify ]
+66 silly reify mark retired [
+66 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/js'
+66 silly reify ]
+67 silly reify mark retired [
+67 silly reify   '/home/ubuntu/frontend/node_modules/istanbul-lib-report/node_modules/semver',
+67 silly reify   '/home/ubuntu/frontend/node_modules/istanbul-lib-report/node_modules/.bin/semver'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   '/home/ubuntu/frontend/node_modules/which',
+68 silly reify   '/home/ubuntu/frontend/node_modules/.bin/node-which'
+68 silly reify ]
+69 silly reify mark retired [ '/home/ubuntu/frontend/node_modules/@emergentbase/visual-edits' ]
+70 silly reify moves {
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/doctrine': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.doctrine-0tPWQdck',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/eslint': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.eslint-SYXW6sCC',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.bin/eslint': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.bin/.eslint-mkzWOUCS',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/eslint-scope': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.eslint-scope-elGAWfSu',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/espree': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.espree-DWl2lzit',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/file-entry-cache': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.file-entry-cache-ehtLZqyU',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/flat-cache': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.flat-cache-dVbb7qD1',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/globals': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/.globals-D8Ewz8Xu',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/eslintrc': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/.eslintrc-94ZNUuVo',
+70 silly reify   '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/js': '/home/ubuntu/frontend/node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/.js-PdCySsuA',
+70 silly reify   '/home/ubuntu/frontend/node_modules/istanbul-lib-report/node_modules/semver': '/home/ubuntu/frontend/node_modules/istanbul-lib-report/node_modules/.semver-zYKPyDPe',
+70 silly reify   '/home/ubuntu/frontend/node_modules/istanbul-lib-report/node_modules/.bin/semver': '/home/ubuntu/frontend/node_modules/istanbul-lib-report/node_modules/.bin/.semver-FEamTpjG',
+70 silly reify   '/home/ubuntu/frontend/node_modules/which': '/home/ubuntu/frontend/node_modules/.which-0o9fuNkX',
+70 silly reify   '/home/ubuntu/frontend/node_modules/.bin/node-which': '/home/ubuntu/frontend/node_modules/.bin/.node-which-kba3FrWV',
+70 silly reify   '/home/ubuntu/frontend/node_modules/@emergentbase/visual-edits': '/home/ubuntu/frontend/node_modules/@emergentbase/.visual-edits-pmL8iOoQ'
+70 silly reify }
+71 timing reify:retireShallow Completed in 10ms
+72 timing reify:createSparse Completed in 1ms
+73 timing reify:loadBundles Completed in 0ms
+74 silly audit bulk request {
+74 silly audit   'async-function': [ '1.0.0' ],
+74 silly audit   asynckit: [ '0.4.0' ],
+74 silly audit   'css-tree': [ '1.1.3', '1.0.0-alpha.37' ],
+74 silly audit   'css-what': [ '6.2.2', '3.4.2' ],
+74 silly audit   'postcss-normalize-display-values': [ '5.1.0' ],
+74 silly audit   'postcss-normalize-charset': [ '5.1.0' ],
+74 silly audit   'postcss-normalize-positions': [ '5.1.1' ],
+74 silly audit   'at-least-node': [ '1.0.0' ],
+74 silly audit   'd3-array': [ '3.2.4' ],
+74 silly audit   'd3-color': [ '3.1.0' ],
+74 silly audit   '@svgr/babel-preset': [ '5.5.0' ],
+74 silly audit   '@svgr/core': [ '5.5.0' ],
+74 silly audit   'clone-deep': [ '4.0.1' ],
+74 silly audit   cmdk: [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-primitive': [ '2.1.4', '2.1.3' ],
+74 silly audit   clsx: [ '2.1.1' ],
+74 silly audit   co: [ '4.6.0' ],
+74 silly audit   'collect-v8-coverage': [ '1.0.3' ],
+74 silly audit   'color-convert': [ '2.0.1', '1.9.3' ],
+74 silly audit   coa: [ '2.0.2' ],
+74 silly audit   chalk: [ '2.4.2', '4.1.2' ],
+74 silly audit   'escape-string-regexp': [ '1.0.5', '2.0.0', '4.0.0' ],
+74 silly audit   'color-name': [ '1.1.3', '1.1.4' ],
+74 silly audit   'ansi-styles': [ '3.2.1', '5.2.0', '4.3.0' ],
+74 silly audit   'has-flag': [ '3.0.0', '4.0.0' ],
+74 silly audit   'supports-color': [ '5.5.0', '8.1.1', '7.2.0' ],
+74 silly audit   colord: [ '2.9.3' ],
+74 silly audit   colorette: [ '2.0.20' ],
+74 silly audit   'combined-stream': [ '1.0.8' ],
+74 silly audit   commondir: [ '1.0.1' ],
+74 silly audit   commander: [ '4.1.1', '8.3.0', '7.2.0', '2.20.3' ],
+74 silly audit   'common-tags': [ '1.8.2' ],
+74 silly audit   compressible: [ '2.0.18' ],
+74 silly audit   'mime-db': [ '1.54.0', '1.52.0' ],
+74 silly audit   'confusing-browser-globals': [ '1.0.11' ],
+74 silly audit   'concat-map': [ '0.0.1' ],
+74 silly audit   'content-disposition': [ '0.5.4' ],
+74 silly audit   'content-type': [ '1.0.5' ],
+74 silly audit   'convert-source-map': [ '1.9.0', '2.0.0' ],
+74 silly audit   cookie: [ '1.1.1', '0.7.2' ],
+74 silly audit   'core-js': [ '3.47.0' ],
+74 silly audit   'cookie-signature': [ '1.0.7' ],
+74 silly audit   compression: [ '1.8.1' ],
+74 silly audit   debug: [ '2.6.9', '4.4.3', '3.2.7' ],
+74 silly audit   ms: [ '2.0.0', '2.1.3' ],
+74 silly audit   'connect-history-api-fallback': [ '2.0.0' ],
+74 silly audit   'core-js-compat': [ '3.47.0' ],
+74 silly audit   'core-js-pure': [ '3.47.0' ],
+74 silly audit   'core-util-is': [ '1.0.3' ],
+74 silly audit   cosmiconfig: [ '7.1.0', '6.0.0' ],
+74 silly audit   'cosmiconfig-typescript-loader': [ '1.0.9' ],
+74 silly audit   'cra-template': [ '1.2.0' ],
+74 silly audit   cssnano: [ '5.1.15' ],
+74 silly audit   lilconfig: [ '2.1.0', '3.1.3' ],
+74 silly audit   cssesc: [ '3.0.0' ],
+74 silly audit   'cssnano-utils': [ '3.1.0' ],
+74 silly audit   cssdb: [ '7.11.2' ],
+74 silly audit   'create-require': [ '1.1.1' ],
+74 silly audit   'css-declaration-sorter': [ '6.4.1' ],
+74 silly audit   'css-has-pseudo': [ '3.0.4' ],
+74 silly audit   'css-loader': [ '6.11.0' ],
+74 silly audit   semver: [ '7.7.3', '6.3.1' ],
+74 silly audit   'css-minimizer-webpack-plugin': [ '3.4.1' ],
+74 silly audit   'css-prefers-color-scheme': [ '6.0.3' ],
+74 silly audit   'css-select': [ '4.3.0', '2.1.0' ],
+74 silly audit   'postcss-color-rebeccapurple': [ '7.1.1' ],
+74 silly audit   'postcss-custom-media': [ '8.0.2' ],
+74 silly audit   'postcss-colormin': [ '5.3.1' ],
+74 silly audit   'html-escaper': [ '2.0.2' ],
+74 silly audit   'postcss-custom-selectors': [ '6.0.3' ],
+74 silly audit   'postcss-discard-comments': [ '5.1.2' ],
+74 silly audit   'postcss-dir-pseudo-class': [ '6.0.5' ],
+74 silly audit   'postcss-discard-duplicates': [ '5.1.0' ],
+74 silly audit   'postcss-discard-empty': [ '5.1.1' ],
+74 silly audit   'postcss-custom-properties': [ '12.1.11' ],
+74 silly audit   'postcss-double-position-gradients': [ '3.1.2' ],
+74 silly audit   'postcss-env-function': [ '4.0.6' ],
+74 silly audit   'postcss-flexbugs-fixes': [ '5.0.2' ],
+74 silly audit   'postcss-discard-overridden': [ '5.1.0' ],
+74 silly audit   'postcss-focus-visible': [ '6.0.4' ],
+74 silly audit   'postcss-focus-within': [ '5.0.4' ],
+74 silly audit   'postcss-font-variant': [ '5.0.0' ],
+74 silly audit   'postcss-gap-properties': [ '3.0.5' ],
+74 silly audit   'postcss-import': [ '15.1.0' ],
+74 silly audit   'postcss-image-set-function': [ '4.0.7' ],
+74 silly audit   'postcss-initial': [ '4.0.1' ],
+74 silly audit   'postcss-js': [ '4.1.0' ],
+74 silly audit   'postcss-load-config': [ '6.0.1' ],
+74 silly audit   'postcss-lab-function': [ '4.2.1' ],
+74 silly audit   'postcss-loader': [ '6.2.1' ],
+74 silly audit   'postcss-logical': [ '5.0.4' ],
+74 silly audit   'postcss-merge-longhand': [ '5.1.7' ],
+74 silly audit   'postcss-media-minmax': [ '5.0.0' ],
+74 silly audit   'postcss-merge-rules': [ '5.1.4' ],
+74 silly audit   'postcss-minify-font-values': [ '5.1.0' ],
+74 silly audit   'postcss-minify-gradients': [ '5.1.1' ],
+74 silly audit   'postcss-minify-params': [ '5.1.4' ],
+74 silly audit   'postcss-minify-selectors': [ '5.2.1' ],
+74 silly audit   'postcss-modules-extract-imports': [ '3.1.0' ],
+74 silly audit   'postcss-modules-local-by-default': [ '4.2.0' ],
+74 silly audit   'postcss-selector-parser': [ '7.1.1', '6.1.2' ],
+74 silly audit   'postcss-modules-scope': [ '3.2.1' ],
+74 silly audit   'postcss-nested': [ '6.2.0' ],
+74 silly audit   'postcss-modules-values': [ '4.0.0' ],
+74 silly audit   'postcss-normalize': [ '10.0.1' ],
+74 silly audit   'postcss-nesting': [ '10.2.0' ],
+74 silly audit   'serialize-javascript': [ '6.0.2', '4.0.0' ],
+74 silly audit   'serve-index': [ '1.9.1' ],
+74 silly audit   inherits: [ '2.0.3', '2.0.4' ],
+74 silly audit   statuses: [ '1.5.0', '2.0.2' ],
+74 silly audit   setprototypeof: [ '1.1.0', '1.2.0' ],
+74 silly audit   'http-errors': [ '1.6.3', '2.0.1' ],
+74 silly audit   depd: [ '1.1.2', '2.0.0' ],
+74 silly audit   send: [ '0.19.2' ],
+74 silly audit   'serve-static': [ '1.16.3' ],
+74 silly audit   'set-cookie-parser': [ '2.7.2' ],
+74 silly audit   'set-function-length': [ '1.2.2' ],
+74 silly audit   'set-function-name': [ '2.0.2' ],
+74 silly audit   'set-proto': [ '1.0.0' ],
+74 silly audit   'shallow-clone': [ '3.0.1' ],
+74 silly audit   'shell-quote': [ '1.8.3' ],
+74 silly audit   'side-channel': [ '1.1.0' ],
+74 silly audit   'side-channel-list': [ '1.0.0' ],
+74 silly audit   'side-channel-map': [ '1.0.1' ],
+74 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+74 silly audit   'signal-exit': [ '3.0.7' ],
+74 silly audit   sisteransi: [ '1.0.5' ],
+74 silly audit   slash: [ '3.0.0', '4.0.0' ],
+74 silly audit   sonner: [ '2.0.7' ],
+74 silly audit   sockjs: [ '0.3.24' ],
+74 silly audit   'source-list-map': [ '2.0.1' ],
+74 silly audit   'source-map': [ '0.6.1', '0.7.6', '0.8.0-beta.0' ],
+74 silly audit   'source-map-js': [ '1.2.1' ],
+74 silly audit   'source-map-loader': [ '3.0.2' ],
+74 silly audit   'iconv-lite': [ '0.6.3', '0.4.24' ],
+74 silly audit   'source-map-support': [ '0.5.21' ],
+74 silly audit   'sourcemap-codec': [ '1.4.8' ],
+74 silly audit   'spdy-transport': [ '3.0.0' ],
+74 silly audit   spdy: [ '4.0.2' ],
+74 silly audit   'sprintf-js': [ '1.0.3' ],
+74 silly audit   stable: [ '0.1.8' ],
+74 silly audit   'stack-utils': [ '2.0.6' ],
+74 silly audit   stackframe: [ '1.3.4' ],
+74 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+74 silly audit   'v8-to-istanbul': [ '8.1.1' ],
+74 silly audit   vary: [ '1.1.2' ],
+74 silly audit   'w3c-hr-time': [ '1.0.2' ],
+74 silly audit   vaul: [ '1.1.2' ],
+74 silly audit   'victory-vendor': [ '37.3.6' ],
+74 silly audit   walker: [ '1.0.8' ],
+74 silly audit   watchpack: [ '2.5.0' ],
+74 silly audit   'w3c-xmlserializer': [ '2.0.0' ],
+74 silly audit   wbuf: [ '1.7.3' ],
+74 silly audit   'webidl-conversions': [ '6.1.0', '5.0.0', '4.0.2' ],
+74 silly audit   'webpack-dev-middleware': [ '5.3.4' ],
+74 silly audit   webpack: [ '5.104.1' ],
+74 silly audit   'webpack-sources': [ '3.3.3', '1.4.3', '2.3.1' ],
+74 silly audit   'cssnano-preset-default': [ '5.2.14' ],
+74 silly audit   cssstyle: [ '2.3.0' ],
+74 silly audit   cssom: [ '0.3.8', '0.4.4' ],
+74 silly audit   csso: [ '4.2.0' ],
+74 silly audit   'd3-format': [ '3.1.0' ],
+74 silly audit   'd3-ease': [ '3.0.1' ],
+74 silly audit   'd3-interpolate': [ '3.0.1' ],
+74 silly audit   'd3-scale': [ '4.0.2' ],
+74 silly audit   'd3-path': [ '3.1.0' ],
+74 silly audit   'd3-shape': [ '3.2.0' ],
+74 silly audit   'd3-time-format': [ '4.1.0' ],
+74 silly audit   'd3-time': [ '3.1.0' ],
+74 silly audit   'binary-extensions': [ '2.3.0' ],
+74 silly audit   bluebird: [ '3.7.2' ],
+74 silly audit   'body-parser': [ '1.20.4' ],
+74 silly audit   acorn: [ '8.15.0', '7.4.1' ],
+74 silly audit   abab: [ '2.0.6' ],
+74 silly audit   accepts: [ '1.3.8' ],
+74 silly audit   negotiator: [ '0.6.3', '0.6.4' ],
+74 silly audit   'acorn-import-phases': [ '1.0.4' ],
+74 silly audit   'acorn-globals': [ '6.0.0' ],
+74 silly audit   'acorn-walk': [ '7.2.0', '8.3.4' ],
+74 silly audit   'acorn-jsx': [ '5.3.2' ],
+74 silly audit   'agent-base': [ '6.0.2' ],
+74 silly audit   ajv: [ '6.12.6', '8.17.1' ],
+74 silly audit   'adjust-sourcemap-loader': [ '4.0.0' ],
+74 silly audit   address: [ '1.2.2' ],
+74 silly audit   'ajv-keywords': [ '3.5.2', '5.1.0' ],
+74 silly audit   'caniuse-lite': [ '1.0.30001761' ],
+74 silly audit   'chrome-trace-event': [ '1.0.4' ],
+74 silly audit   chokidar: [ '3.6.0' ],
+74 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+74 silly audit   '@humanwhocodes/retry': [ '0.4.3' ],
+74 silly audit   '@radix-ui/react-switch': [ '1.2.6' ],
+74 silly audit   '@radix-ui/react-tabs': [ '1.1.13' ],
+74 silly audit   '@humanwhocodes/object-schema': [ '2.0.3' ],
+74 silly audit   '@istanbuljs/load-nyc-config': [ '1.1.0' ],
+74 silly audit   argparse: [ '1.0.10', '2.0.1' ],
+74 silly audit   'js-yaml': [ '3.14.2', '4.1.1' ],
+74 silly audit   'find-up': [ '4.1.0', '5.0.0', '3.0.0' ],
+74 silly audit   'locate-path': [ '5.0.0', '6.0.0', '3.0.0' ],
+74 silly audit   'p-locate': [ '4.1.0', '5.0.0', '3.0.0' ],
+74 silly audit   camelcase: [ '5.3.1', '6.3.0' ],
+74 silly audit   '@radix-ui/react-toast': [ '1.2.15' ],
+74 silly audit   'camel-case': [ '4.1.2' ],
+74 silly audit   'call-bound': [ '1.0.4' ],
+74 silly audit   'check-types': [ '11.2.3' ],
+74 silly audit   'ci-info': [ '3.9.0' ],
+74 silly audit   'class-variance-authority': [ '0.7.1' ],
+74 silly audit   'clean-css': [ '5.3.3' ],
+74 silly audit   cliui: [ '7.0.4' ],
+74 silly audit   'cjs-module-lexer': [ '1.4.3' ],
+74 silly audit   '@svgr/babel-plugin-transform-svg-component': [ '5.5.0' ],
+74 silly audit   htmlparser2: [ '6.1.0' ],
+74 silly audit   'html-webpack-plugin': [ '5.6.5' ],
+74 silly audit   'http-deceiver': [ '1.2.7' ],
+74 silly audit   'html-minifier-terser': [ '6.1.0' ],
+74 silly audit   'https-proxy-agent': [ '5.0.1' ],
+74 silly audit   'human-signals': [ '2.1.0' ],
+74 silly audit   'http-proxy-agent': [ '4.0.1' ],
+74 silly audit   'http-proxy': [ '1.18.1' ],
+74 silly audit   eventemitter3: [ '4.0.7', '5.0.1' ],
+74 silly audit   'http-proxy-middleware': [ '2.0.9' ],
+74 silly audit   'icss-utils': [ '5.1.0' ],
+74 silly audit   'identity-obj-proxy': [ '3.0.0' ],
+74 silly audit   idb: [ '7.1.1' ],
+74 silly audit   immer: [ '10.2.0', '9.0.21', '11.1.0' ],
+74 silly audit   'import-fresh': [ '3.3.1' ],
+74 silly audit   'resolve-from': [ '4.0.0', '5.0.0' ],
+74 silly audit   ignore: [ '5.3.2' ],
+74 silly audit   'http-parser-js': [ '0.5.10' ],
+74 silly audit   ini: [ '1.3.8' ],
+74 silly audit   imurmurhash: [ '0.1.4' ],
+74 silly audit   internmap: [ '2.0.3' ],
+74 silly audit   inflight: [ '1.0.6' ],
+74 silly audit   'internal-slot': [ '1.1.0' ],
+74 silly audit   'input-otp': [ '1.4.2' ],
+74 silly audit   'is-arrayish': [ '0.2.1' ],
+74 silly audit   'ipaddr.js': [ '2.3.0', '1.9.1' ],
+74 silly audit   'is-array-buffer': [ '3.0.5' ],
+74 silly audit   'data-urls': [ '2.0.0' ],
+74 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+74 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+74 silly audit   'decimal.js': [ '10.6.0' ],
+74 silly audit   'data-view-byte-length': [ '1.0.2' ],
+74 silly audit   'data-view-buffer': [ '1.0.2' ],
+74 silly audit   'd3-timer': [ '3.0.1' ],
+74 silly audit   dedent: [ '0.7.0' ],
+74 silly audit   'decimal.js-light': [ '2.5.1' ],
+74 silly audit   'deep-is': [ '0.1.4' ],
+74 silly audit   deepmerge: [ '4.3.1' ],
+74 silly audit   'default-gateway': [ '6.0.3' ],
+74 silly audit   'define-data-property': [ '1.1.4' ],
+74 silly audit   'define-properties': [ '1.2.1' ],
+74 silly audit   'delayed-stream': [ '1.0.0' ],
+74 silly audit   destroy: [ '1.2.0' ],
+74 silly audit   'detect-port-alt': [ '1.1.6' ],
+74 silly audit   'detect-node': [ '2.1.0' ],
+74 silly audit   dlv: [ '1.1.3' ],
+74 silly audit   'dir-glob': [ '3.0.1' ],
+74 silly audit   'define-lazy-prop': [ '2.0.0' ],
+74 silly audit   'detect-newline': [ '3.1.0' ],
+74 silly audit   didyoumean: [ '1.2.2' ],
+74 silly audit   'detect-node-es': [ '1.1.0' ],
+74 silly audit   diff: [ '4.0.2' ],
+74 silly audit   'dns-packet': [ '5.6.1' ],
+74 silly audit   doctrine: [ '2.1.0', '3.0.0' ],
+74 silly audit   'dom-converter': [ '0.2.0' ],
+74 silly audit   domelementtype: [ '2.3.0', '1.3.1' ],
+74 silly audit   'diff-sequences': [ '27.5.1' ],
+74 silly audit   domexception: [ '2.0.1' ],
+74 silly audit   'dom-serializer': [ '1.4.1', '0.2.2' ],
+74 silly audit   domutils: [ '2.8.0', '1.7.0' ],
+74 silly audit   domhandler: [ '4.3.1' ],
+74 silly audit   'dot-case': [ '3.0.4' ],
+74 silly audit   dotenv: [ '10.0.0' ],
+74 silly audit   'dotenv-expand': [ '5.1.0' ],
+74 silly audit   'dunder-proto': [ '1.0.1' ],
+74 silly audit   duplexer: [ '0.1.2' ],
+74 silly audit   'ee-first': [ '1.1.1' ],
+74 silly audit   ejs: [ '3.1.10' ],
+74 silly audit   'css-select-base-adapter': [ '0.1.1' ],
+74 silly audit   'date-fns': [ '4.1.0' ],
+74 silly audit   'embla-carousel': [ '8.6.0' ],
+74 silly audit   emittery: [ '0.8.1', '0.10.2' ],
+74 silly audit   'enhanced-resolve': [ '5.18.4' ],
+74 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+74 silly audit   'electron-to-chromium': [ '1.5.267' ],
+74 silly audit   'embla-carousel-react': [ '8.6.0' ],
+74 silly audit   entities: [ '2.2.0' ],
+74 silly audit   'embla-carousel-reactive-utils': [ '8.6.0' ],
+74 silly audit   'es-array-method-boxes-properly': [ '1.0.0' ],
+74 silly audit   'emojis-list': [ '3.0.0' ],
+74 silly audit   encodeurl: [ '2.0.0' ],
+74 silly audit   'es-abstract': [ '1.24.1' ],
+74 silly audit   'es-errors': [ '1.3.0' ],
+74 silly audit   'es-define-property': [ '1.0.1' ],
+74 silly audit   'error-ex': [ '1.3.4' ],
+74 silly audit   'es-object-atoms': [ '1.1.1' ],
+74 silly audit   'es-module-lexer': [ '2.0.0' ],
+74 silly audit   'es-iterator-helpers': [ '1.2.2' ],
+74 silly audit   'error-stack-parser': [ '2.1.4' ],
+74 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+74 silly audit   'es-to-primitive': [ '1.3.0' ],
+74 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+74 silly audit   escalade: [ '3.2.0' ],
+74 silly audit   'escape-html': [ '1.0.3' ],
+74 silly audit   'es-toolkit': [ '1.43.0' ],
+74 silly audit   'import-local': [ '3.2.0' ],
+74 silly audit   'is-async-function': [ '2.1.1' ],
+74 silly audit   'is-bigint': [ '1.1.0' ],
+74 silly audit   'is-binary-path': [ '2.1.0' ],
+74 silly audit   'is-boolean-object': [ '1.2.2' ],
+74 silly audit   'is-callable': [ '1.2.7' ],
+74 silly audit   'eslint-import-resolver-node': [ '0.3.9' ],
+74 silly audit   eslint: [ '9.23.0', '8.57.1' ],
+74 silly audit   'eslint-visitor-keys': [ '4.2.1', '3.4.3', '2.1.0' ],
+74 silly audit   'eslint-scope': [ '8.4.0', '5.1.1', '7.2.2' ],
+74 silly audit   'eslint-module-utils': [ '2.12.1' ],
+74 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+74 silly audit   'eslint-plugin-react': [ '7.37.4', '7.37.5' ],
+74 silly audit   resolve: [ '2.0.0-next.5', '1.22.11' ],
+74 silly audit   'eslint-plugin-import': [ '2.31.0', '2.32.0' ],
+74 silly audit   'eslint-plugin-react-hooks': [ '5.2.0', '4.6.2' ],
+74 silly audit   estraverse: [ '4.3.0', '5.3.0' ],
+74 silly audit   espree: [ '10.4.0', '9.6.1' ],
+74 silly audit   escodegen: [ '1.14.3', '2.1.0' ],
+74 silly audit   levn: [ '0.3.0', '0.4.1' ],
+74 silly audit   optionator: [ '0.8.3', '0.9.4' ],
+74 silly audit   esquery: [ '1.6.0' ],
+74 silly audit   esrecurse: [ '4.3.0' ],
+74 silly audit   'estree-walker': [ '1.0.1' ],
+74 silly audit   esutils: [ '2.0.3' ],
+74 silly audit   execa: [ '5.1.1' ],
+74 silly audit   expect: [ '27.5.1' ],
+74 silly audit   exit: [ '0.1.2' ],
+74 silly audit   'fast-glob': [ '3.3.3' ],
+74 silly audit   express: [ '4.22.1' ],
+74 silly audit   'fast-deep-equal': [ '3.1.3' ],
+74 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+74 silly audit   'fast-levenshtein': [ '2.0.6' ],
+74 silly audit   fastq: [ '1.20.1' ],
+74 silly audit   events: [ '3.3.0' ],
+74 silly audit   'fast-uri': [ '3.1.0' ],
+74 silly audit   etag: [ '1.8.1' ],
+74 silly audit   esprima: [ '4.0.1', '1.2.2' ],
+74 silly audit   'faye-websocket': [ '0.11.4' ],
+74 silly audit   'fb-watchman': [ '2.0.2' ],
+74 silly audit   'file-entry-cache': [ '8.0.0', '6.0.1' ],
+74 silly audit   filelist: [ '1.0.4' ],
+74 silly audit   'brace-expansion': [ '2.0.2', '1.1.12' ],
+74 silly audit   minimatch: [ '5.1.6', '3.1.2' ],
+74 silly audit   'file-loader': [ '6.2.0' ],
+74 silly audit   'schema-utils': [ '3.3.0', '2.7.0', '4.3.3', '2.7.1' ],
+74 silly audit   'find-cache-dir': [ '3.3.2' ],
+74 silly audit   finalhandler: [ '1.3.2' ],
+74 silly audit   'fill-range': [ '7.1.1' ],
+74 silly audit   flat: [ '5.0.2' ],
+74 silly audit   filesize: [ '8.0.7' ],
+74 silly audit   'follow-redirects': [ '1.15.11' ],
+74 silly audit   'for-each': [ '0.3.5' ],
+74 silly audit   'flat-cache': [ '4.0.1', '3.2.0' ],
+74 silly audit   flatted: [ '3.3.3' ],
+74 silly audit   'fs-extra': [ '9.1.0', '10.1.0' ],
+74 silly audit   fresh: [ '0.5.2' ],
+74 silly audit   'fraction.js': [ '5.3.4' ],
+74 silly audit   forwarded: [ '0.2.0' ],
+74 silly audit   'fs-monkey': [ '1.1.0' ],
+74 silly audit   'fs.realpath': [ '1.0.0' ],
+74 silly audit   'fork-ts-checker-webpack-plugin': [ '6.5.3' ],
+74 silly audit   globals: [ '15.15.0', '14.0.0', '13.24.0' ],
+74 silly audit   tapable: [ '1.1.3', '2.3.0' ],
+74 silly audit   '@eslint/eslintrc': [ '3.3.3', '2.1.4' ],
+74 silly audit   '@eslint/js': [ '9.23.0', '8.57.1' ],
+74 silly audit   'function-bind': [ '1.1.2' ],
+74 silly audit   'form-data': [ '4.0.5', '3.0.4' ],
+74 silly audit   'function.prototype.name': [ '1.1.8' ],
+74 silly audit   'functions-have-names': [ '1.2.3' ],
+74 silly audit   gensync: [ '1.0.0-beta.2' ],
+74 silly audit   'generator-function': [ '2.0.1' ],
+74 silly audit   'get-caller-file': [ '2.0.5' ],
+74 silly audit   'get-intrinsic': [ '1.3.0' ],
+74 silly audit   'get-nonce': [ '1.0.1' ],
+74 silly audit   'get-own-enumerable-property-symbols': [ '3.0.2' ],
+74 silly audit   'get-package-type': [ '0.1.0' ],
+74 silly audit   'get-proto': [ '1.0.1' ],
+74 silly audit   'get-stream': [ '6.0.1' ],
+74 silly audit   'get-symbol-description': [ '1.1.0' ],
+74 silly audit   glob: [ '7.2.3' ],
+74 silly audit   'glob-to-regexp': [ '0.4.1' ],
+74 silly audit   'global-modules': [ '2.0.0' ],
+74 silly audit   'global-prefix': [ '3.0.0' ],
+74 silly audit   which: [ '1.3.1', '2.0.2' ],
+74 silly audit   globalthis: [ '1.0.4' ],
+74 silly audit   globby: [ '11.1.0' ],
+74 silly audit   gopd: [ '1.2.0' ],
+74 silly audit   'graceful-fs': [ '4.2.11' ],
+74 silly audit   'gzip-size': [ '6.0.0' ],
+74 silly audit   'harmony-reflect': [ '1.6.2' ],
+74 silly audit   graphemer: [ '1.4.0' ],
+74 silly audit   'handle-thing': [ '2.0.1' ],
+74 silly audit   'has-property-descriptors': [ '1.0.2' ],
+74 silly audit   'has-proto': [ '1.2.0' ],
+74 silly audit   'has-symbols': [ '1.1.0' ],
+74 silly audit   hasown: [ '2.0.2' ],
+74 silly audit   'has-tostringtag': [ '1.0.2' ],
+74 silly audit   'has-bigints': [ '1.1.0' ],
+74 silly audit   he: [ '1.2.0' ],
+74 silly audit   hoopy: [ '0.1.4' ],
+74 silly audit   'hpack.js': [ '2.1.6' ],
+74 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+74 silly audit   'readable-stream': [ '2.3.8', '3.6.2' ],
+74 silly audit   isarray: [ '1.0.0', '2.0.5' ],
+74 silly audit   string_decoder: [ '1.1.1', '1.3.0' ],
+74 silly audit   'path-key': [ '3.1.1' ],
+74 silly audit   'object-assign': [ '4.1.1' ],
+74 silly audit   nwsapi: [ '2.2.23' ],
+74 silly audit   'nth-check': [ '2.1.1', '1.0.2' ],
+74 silly audit   'npm-run-path': [ '4.0.1' ],
+74 silly audit   'object-hash': [ '3.0.0' ],
+74 silly audit   'object-keys': [ '1.1.1' ],
+74 silly audit   'object.assign': [ '4.1.7' ],
+74 silly audit   'object-inspect': [ '1.13.4' ],
+74 silly audit   'object.entries': [ '1.1.9' ],
+74 silly audit   'object.values': [ '1.2.1' ],
+74 silly audit   'object.getownpropertydescriptors': [ '2.1.9' ],
+74 silly audit   'object.fromentries': [ '2.0.8' ],
+74 silly audit   'object.groupby': [ '1.0.3' ],
+74 silly audit   obuf: [ '1.1.2' ],
+74 silly audit   once: [ '1.4.0' ],
+74 silly audit   'on-headers': [ '1.1.0' ],
+74 silly audit   'on-finished': [ '2.4.1' ],
+74 silly audit   open: [ '8.4.2' ],
+74 silly audit   onetime: [ '5.1.2' ],
+74 silly audit   'type-check': [ '0.4.0', '0.3.2' ],
+74 silly audit   'prelude-ls': [ '1.2.1', '1.1.2' ],
+74 silly audit   'own-keys': [ '1.0.1' ],
+74 silly audit   'p-limit': [ '3.1.0', '2.3.0' ],
+74 silly audit   'p-retry': [ '4.6.2' ],
+74 silly audit   'p-try': [ '2.2.0' ],
+74 silly audit   'param-case': [ '3.0.4' ],
+74 silly audit   'parse-json': [ '5.2.0' ],
+74 silly audit   'parent-module': [ '1.0.1' ],
+74 silly audit   parse5: [ '6.0.1' ],
+74 silly audit   'html-encoding-sniffer': [ '2.0.1' ],
+74 silly audit   'html-entities': [ '2.6.0' ],
+74 silly audit   'postcss-convert-values': [ '5.1.3' ],
+74 silly audit   'whatwg-mimetype': [ '2.3.0' ],
+74 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+74 silly audit   'whatwg-encoding': [ '1.0.5' ],
+74 silly audit   'whatwg-url': [ '8.7.0', '7.1.0' ],
+74 silly audit   'which-collection': [ '1.0.2' ],
+74 silly audit   'which-builtin-type': [ '1.2.1' ],
+74 silly audit   'which-typed-array': [ '1.1.19' ],
+74 silly audit   wildcard: [ '2.0.1' ],
+74 silly audit   'word-wrap': [ '1.2.5' ],
+74 silly audit   'workbox-background-sync': [ '6.6.1' ],
+74 silly audit   'workbox-cacheable-response': [ '6.6.1' ],
+74 silly audit   'workbox-core': [ '6.6.1' ],
+74 silly audit   'workbox-build': [ '6.6.1' ],
+74 silly audit   'json-schema-traverse': [ '1.0.0', '0.4.1' ],
+74 silly audit   tr46: [ '1.0.1', '2.1.0' ],
+74 silly audit   '@apideck/better-ajv-errors': [ '0.3.6' ],
+74 silly audit   'workbox-broadcast-update': [ '6.6.1' ],
+74 silly audit   'workbox-expiration': [ '6.6.1' ],
+74 silly audit   'workbox-google-analytics': [ '6.6.1' ],
+74 silly audit   'workbox-navigation-preload': [ '6.6.1' ],
+74 silly audit   'workbox-precaching': [ '6.6.1' ],
+74 silly audit   'workbox-range-requests': [ '6.6.1' ],
+74 silly audit   'postcss-preset-env': [ '7.8.3' ],
+74 silly audit   'postcss-reduce-initial': [ '5.1.2' ],
+74 silly audit   'postcss-pseudo-class-any-link': [ '7.1.6' ],
+74 silly audit   'postcss-value-parser': [ '4.2.0' ],
+74 silly audit   'postcss-reduce-transforms': [ '5.1.0' ],
+74 silly audit   'shebang-command': [ '2.0.0' ],
+74 silly audit   'shebang-regex': [ '3.0.0' ],
+74 silly audit   'postcss-selector-not': [ '6.0.1' ],
+74 silly audit   'pretty-format': [ '27.5.1', '28.1.3' ],
+74 silly audit   'postcss-unique-selectors': [ '5.1.1' ],
+74 silly audit   'pretty-bytes': [ '5.6.0' ],
+74 silly audit   'prop-types': [ '15.8.1' ],
+74 silly audit   'react-is': [ '16.13.1', '17.0.2', '18.3.1' ],
+74 silly audit   'postcss-replace-overflow-wrap': [ '4.0.0' ],
+74 silly audit   'process-nextick-args': [ '2.0.1' ],
+74 silly audit   prompts: [ '2.4.2' ],
+74 silly audit   'proxy-addr': [ '2.0.7' ],
+74 silly audit   promise: [ '8.3.0' ],
+74 silly audit   'postcss-svgo': [ '5.1.0' ],
+74 silly audit   svgo: [ '2.8.0', '1.3.2' ],
+74 silly audit   'proxy-from-env': [ '1.1.0' ],
+74 silly audit   psl: [ '1.15.0' ],
+74 silly audit   q: [ '1.5.1' ],
+74 silly audit   'pretty-error': [ '4.0.0' ],
+74 silly audit   punycode: [ '2.3.1' ],
+74 silly audit   qs: [ '6.14.0' ],
+74 silly audit   raf: [ '3.4.1' ],
+74 silly audit   'queue-microtask': [ '1.2.3' ],
+74 silly audit   randombytes: [ '2.1.0' ],
+74 silly audit   'raw-body': [ '2.5.3' ],
+74 silly audit   'range-parser': [ '1.2.1' ],
+74 silly audit   react: [ '19.2.3' ],
+74 silly audit   querystringify: [ '2.2.0' ],
+74 silly audit   'react-dev-utils': [ '12.0.1' ],
+74 silly audit   'loader-utils': [ '3.3.1', '2.0.4' ],
+74 silly audit   'react-error-overlay': [ '6.1.0' ],
+74 silly audit   'react-day-picker': [ '8.10.1' ],
+74 silly audit   'react-app-polyfill': [ '3.0.0' ],
+74 silly audit   'react-dom': [ '19.2.3' ],
+74 silly audit   'react-remove-scroll': [ '2.7.2' ],
+74 silly audit   'react-redux': [ '9.2.0' ],
+74 silly audit   'react-refresh': [ '0.11.0' ],
+74 silly audit   'react-hook-form': [ '7.69.0' ],
+74 silly audit   'react-resizable-panels': [ '3.0.6' ],
+74 silly audit   'react-remove-scroll-bar': [ '2.3.8' ],
+74 silly audit   'react-router': [ '7.11.0' ],
+74 silly audit   'jest-worker': [ '26.6.2', '27.5.1', '28.1.3' ],
+74 silly audit   'react-router-dom': [ '7.11.0' ],
+74 silly audit   'read-cache': [ '1.0.0' ],
+74 silly audit   recharts: [ '3.6.0' ],
+74 silly audit   readdirp: [ '3.6.0' ],
+74 silly audit   'react-style-singleton': [ '2.2.3' ],
+74 silly audit   regenerate: [ '1.4.2' ],
+74 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+74 silly audit   'redux-thunk': [ '3.1.0' ],
+74 silly audit   'regenerate-unicode-properties': [ '10.2.2' ],
+74 silly audit   'recursive-readdir': [ '2.2.3' ],
+74 silly audit   redux: [ '5.0.1' ],
+74 silly audit   'regenerator-runtime': [ '0.13.11' ],
+74 silly audit   'regex-parser': [ '2.3.1' ],
+74 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+74 silly audit   regjsgen: [ '0.8.0' ],
+74 silly audit   'regexpu-core': [ '6.4.0' ],
+74 silly audit   regjsparser: [ '0.13.0' ],
+74 silly audit   renderkid: [ '3.0.0' ],
+74 silly audit   relateurl: [ '0.2.7' ],
+74 silly audit   'require-directory': [ '2.1.1' ],
+74 silly audit   'requires-port': [ '1.0.0' ],
+74 silly audit   'require-from-string': [ '2.0.2' ],
+74 silly audit   reselect: [ '5.1.1' ],
+74 silly audit   'resolve-url-loader': [ '4.0.0' ],
+74 silly audit   picocolors: [ '0.2.1', '1.1.1' ],
+74 silly audit   postcss: [ '7.0.39', '8.5.6' ],
+74 silly audit   'resolve-cwd': [ '3.0.0' ],
+74 silly audit   rimraf: [ '3.0.2' ],
+74 silly audit   'run-parallel': [ '1.2.0' ],
+74 silly audit   'resolve.exports': [ '1.1.1' ],
+74 silly audit   'rollup-plugin-terser': [ '7.0.2' ],
+74 silly audit   'safe-array-concat': [ '1.1.3' ],
+74 silly audit   reusify: [ '1.1.0' ],
+74 silly audit   retry: [ '0.13.1' ],
+74 silly audit   'safe-push-apply': [ '1.0.0' ],
+74 silly audit   'safer-buffer': [ '2.1.2' ],
+74 silly audit   'safe-regex-test': [ '1.1.0' ],
+74 silly audit   rollup: [ '2.79.2' ],
+74 silly audit   'sanitize.css': [ '13.0.0' ],
+74 silly audit   'sass-loader': [ '12.6.0' ],
+74 silly audit   sax: [ '1.2.4' ],
+74 silly audit   saxes: [ '5.0.1' ],
+74 silly audit   scheduler: [ '0.27.0' ],
+74 silly audit   'select-hose': [ '2.0.0' ],
+74 silly audit   'ajv-formats': [ '2.1.1' ],
+74 silly audit   selfsigned: [ '2.4.1' ],
+74 silly audit   '@eslint/config-helpers': [ '0.2.3' ],
+74 silly audit   '@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining': [ '7.27.1' ],
+74 silly audit   '@eslint/config-array': [ '0.19.2' ],
+74 silly audit   '@eslint/core': [ '0.12.0', '0.13.0' ],
+74 silly audit   '@eslint/object-schema': [ '2.1.7' ],
+74 silly audit   '@eslint/plugin-kit': [ '0.2.8' ],
+74 silly audit   '@eslint-community/eslint-utils': [ '4.9.0' ],
+74 silly audit   '@floating-ui/dom': [ '1.7.4' ],
+74 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+74 silly audit   '@floating-ui/core': [ '1.7.3' ],
+74 silly audit   '@floating-ui/react-dom': [ '2.1.6' ],
+74 silly audit   '@floating-ui/utils': [ '0.2.10' ],
+74 silly audit   '@humanfs/node': [ '0.16.7' ],
+74 silly audit   '@humanwhocodes/config-array': [ '0.13.0' ],
+74 silly audit   '@humanfs/core': [ '0.19.1' ],
+74 silly audit   '@hookform/resolvers': [ '5.2.2' ],
+74 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+74 silly audit   '@babel/plugin-transform-json-strings': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-for-of': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-literals': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-function-name': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-logical-assignment-operators': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-modules-amd': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-member-expression-literals': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-named-capturing-groups-regex': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-modules-systemjs': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-modules-commonjs': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-modules-umd': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-new-target': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-numeric-separator': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-object-rest-spread': [ '7.28.4' ],
+74 silly audit   '@babel/plugin-transform-nullish-coalescing-operator': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-optional-chaining': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-optional-catch-binding': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-object-super': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-parameters': [ '7.27.7' ],
+74 silly audit   '@babel/plugin-transform-private-methods': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-react-constant-elements': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-private-property-in-object': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-property-literals': [ '7.27.1' ],
+74 silly audit   '@jest/console': [ '27.5.1', '28.1.3' ],
+74 silly audit   '@jest/core': [ '27.5.1' ],
+74 silly audit   'jest-watcher': [ '27.5.1', '28.1.3' ],
+74 silly audit   '@jest/environment': [ '27.5.1' ],
+74 silly audit   '@istanbuljs/schema': [ '0.1.3' ],
+74 silly audit   '@jest/globals': [ '27.5.1' ],
+74 silly audit   '@jest/fake-timers': [ '27.5.1' ],
+74 silly audit   '@babel/plugin-transform-react-display-name': [ '7.28.0' ],
+74 silly audit   '@babel/plugin-transform-react-pure-annotations': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-react-jsx-development': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-react-jsx': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-regenerator': [ '7.28.4' ],
+74 silly audit   '@types/http-errors': [ '2.0.5' ],
+74 silly audit   '@types/istanbul-lib-coverage': [ '2.0.6' ],
+74 silly audit   '@types/istanbul-lib-report': [ '3.0.3' ],
+74 silly audit   '@types/istanbul-reports': [ '3.0.4' ],
+74 silly audit   '@types/mime': [ '1.3.5' ],
+74 silly audit   '@types/json5': [ '0.0.29' ],
+74 silly audit   '@types/json-schema': [ '7.0.15' ],
+74 silly audit   '@types/parse-json': [ '4.0.2' ],
+74 silly audit   '@types/prettier': [ '2.7.3' ],
+74 silly audit   'ansi-escapes': [ '4.3.2' ],
+74 silly audit   'type-fest': [ '0.21.3', '0.16.0', '0.20.2' ],
+74 silly audit   'ansi-html-community': [ '0.0.8' ],
+74 silly audit   'ansi-regex': [ '5.0.1', '6.2.2' ],
+74 silly audit   'any-promise': [ '1.3.0' ],
+74 silly audit   'ansi-html': [ '0.0.9' ],
+74 silly audit   anymatch: [ '3.1.3' ],
+74 silly audit   'aria-hidden': [ '1.2.6' ],
+74 silly audit   arg: [ '5.0.2', '4.1.3' ],
+74 silly audit   'aria-query': [ '5.3.2' ],
+74 silly audit   'array-includes': [ '3.1.9' ],
+74 silly audit   'array-flatten': [ '1.1.1' ],
+74 silly audit   'array-union': [ '2.1.0' ],
+74 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+74 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+74 silly audit   'array.prototype.flat': [ '1.3.3' ],
+74 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+74 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+74 silly audit   'array.prototype.reduce': [ '1.0.8' ],
+74 silly audit   async: [ '3.2.6' ],
+74 silly audit   autoprefixer: [ '10.4.23' ],
+74 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+74 silly audit   'cross-spawn': [ '7.0.6' ],
+74 silly audit   'crypto-random-string': [ '2.0.0' ],
+74 silly audit   'css-blank-pseudo': [ '3.0.3' ],
+74 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+74 silly audit   asap: [ '2.0.6' ],
+74 silly audit   'ast-types-flow': [ '0.0.8' ],
+74 silly audit   'axobject-query': [ '4.1.0' ],
+74 silly audit   'axe-core': [ '4.11.0' ],
+74 silly audit   'babel-plugin-macros': [ '3.1.0' ],
+74 silly audit   'babel-plugin-jest-hoist': [ '27.5.1' ],
+74 silly audit   'available-typed-arrays': [ '1.0.7' ],
+74 silly audit   'babel-loader': [ '8.4.1' ],
+74 silly audit   'babel-plugin-named-asset-import': [ '0.3.8' ],
+74 silly audit   'babel-jest': [ '27.5.1' ],
+74 silly audit   'babel-plugin-polyfill-corejs2': [ '0.4.14' ],
+74 silly audit   'babel-preset-jest': [ '27.5.1' ],
+74 silly audit   'babel-plugin-polyfill-regenerator': [ '0.6.5' ],
+74 silly audit   'babel-preset-react-app': [ '10.1.0' ],
+74 silly audit   'babel-plugin-transform-react-remove-prop-types': [ '0.4.24' ],
+74 silly audit   'babel-preset-current-node-syntax': [ '1.2.0' ],
+74 silly audit   'babel-plugin-istanbul': [ '6.1.1' ],
+74 silly audit   'babel-plugin-polyfill-corejs3': [ '0.13.0' ],
+74 silly audit   axios: [ '1.13.2' ],
+74 silly audit   'big.js': [ '5.2.2' ],
+74 silly audit   batch: [ '0.6.1' ],
+74 silly audit   bfj: [ '7.1.0' ],
+74 silly audit   'bonjour-service': [ '1.3.0' ],
+74 silly audit   'balanced-match': [ '1.0.2' ],
+74 silly audit   'baseline-browser-mapping': [ '2.9.11' ],
+74 silly audit   boolbase: [ '1.0.0' ],
+74 silly audit   braces: [ '3.0.3' ],
+74 silly audit   browserslist: [ '4.28.1' ],
+74 silly audit   'browser-process-hrtime': [ '1.0.0' ],
+74 silly audit   bser: [ '2.1.1' ],
+74 silly audit   'builtin-modules': [ '3.3.0' ],
+74 silly audit   bytes: [ '3.1.2' ],
+74 silly audit   callsites: [ '3.1.0' ],
+74 silly audit   'buffer-from': [ '1.1.2' ],
+74 silly audit   'call-bind': [ '1.0.8' ],
+74 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+74 silly audit   'camelcase-css': [ '2.0.1' ],
+74 silly audit   'case-sensitive-paths-webpack-plugin': [ '2.4.0' ],
+74 silly audit   'caniuse-api': [ '3.0.0' ],
+74 silly audit   'char-regex': [ '1.0.2', '2.0.2' ],
+74 silly audit   '@types/node': [ '25.0.3' ],
+74 silly audit   '@types/q': [ '1.5.8' ],
+74 silly audit   '@types/node-forge': [ '1.3.14' ],
+74 silly audit   '@types/qs': [ '6.14.0' ],
+74 silly audit   '@types/range-parser': [ '1.2.7' ],
+74 silly audit   '@types/resolve': [ '1.17.1' ],
+74 silly audit   '@types/semver': [ '7.7.1' ],
+74 silly audit   '@types/retry': [ '0.12.0' ],
+74 silly audit   '@types/http-proxy': [ '1.17.17' ],
+74 silly audit   '@types/send': [ '1.2.1', '0.17.6' ],
+74 silly audit   '@types/serve-index': [ '1.9.4' ],
+74 silly audit   '@types/serve-static': [ '2.2.0', '1.15.10' ],
+74 silly audit   '@types/express': [ '5.0.6', '4.17.25' ],
+74 silly audit   '@types/stack-utils': [ '2.0.3' ],
+74 silly audit   '@types/sockjs': [ '0.3.36' ],
+74 silly audit   '@types/trusted-types': [ '2.0.7' ],
+74 silly audit   '@types/use-sync-external-store': [ '0.0.6' ],
+74 silly audit   '@types/ws': [ '8.18.1' ],
+74 silly audit   '@types/yargs': [ '16.0.11', '17.0.35' ],
+74 silly audit   '@types/yargs-parser': [ '21.0.3' ],
+74 silly audit   '@typescript-eslint/scope-manager': [ '5.62.0' ],
+74 silly audit   '@typescript-eslint/types': [ '5.62.0' ],
+74 silly audit   '@typescript-eslint/visitor-keys': [ '5.62.0' ],
+74 silly audit   '@ungap/structured-clone': [ '1.3.0' ],
+74 silly audit   '@webassemblyjs/ast': [ '1.14.1' ],
+74 silly audit   '@typescript-eslint/typescript-estree': [ '5.62.0' ],
+74 silly audit   '@webassemblyjs/floating-point-hex-parser': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/helper-api-error': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/helper-buffer': [ '1.14.1' ],
+74 silly audit   '@webassemblyjs/helper-numbers': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/helper-wasm-section': [ '1.14.1' ],
+74 silly audit   '@webassemblyjs/helper-wasm-bytecode': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/ieee754': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/leb128': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/wasm-edit': [ '1.14.1' ],
+74 silly audit   '@webassemblyjs/utf8': [ '1.13.2' ],
+74 silly audit   '@webassemblyjs/wasm-gen': [ '1.14.1' ],
+74 silly audit   '@webassemblyjs/wasm-opt': [ '1.14.1' ],
+74 silly audit   '@webassemblyjs/wasm-parser': [ '1.14.1' ],
+74 silly audit   '@webassemblyjs/wast-printer': [ '1.14.1' ],
+74 silly audit   '@xtuc/ieee754': [ '1.2.0' ],
+74 silly audit   '@xtuc/long': [ '4.2.2' ],
+74 silly audit   isexe: [ '2.0.0' ],
+74 silly audit   'is-core-module': [ '2.16.1' ],
+74 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+74 silly audit   'is-data-view': [ '1.0.2' ],
+74 silly audit   'is-docker': [ '2.2.1' ],
+74 silly audit   'is-date-object': [ '1.1.0' ],
+74 silly audit   'is-generator-function': [ '1.1.2' ],
+74 silly audit   'is-extglob': [ '2.1.1' ],
+74 silly audit   'is-generator-fn': [ '2.1.0' ],
+74 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+74 silly audit   'is-map': [ '2.0.3' ],
+74 silly audit   'is-glob': [ '4.0.3' ],
+74 silly audit   'is-number': [ '7.0.0' ],
+74 silly audit   'is-negative-zero': [ '2.0.3' ],
+74 silly audit   'is-number-object': [ '1.1.1' ],
+74 silly audit   'is-module': [ '1.0.0' ],
+74 silly audit   'is-path-inside': [ '3.0.3' ],
+74 silly audit   'is-potential-custom-element-name': [ '1.0.1' ],
+74 silly audit   'is-set': [ '2.0.3' ],
+74 silly audit   'is-plain-obj': [ '3.0.0' ],
+74 silly audit   'is-root': [ '2.1.0' ],
+74 silly audit   'is-regex': [ '1.2.1' ],
+74 silly audit   'is-plain-object': [ '2.0.4' ],
+74 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+74 silly audit   'is-string': [ '1.1.1' ],
+74 silly audit   'is-typed-array': [ '1.1.15' ],
+74 silly audit   'is-stream': [ '2.0.1' ],
+74 silly audit   'is-symbol': [ '1.1.1' ],
+74 silly audit   'is-typedarray': [ '1.0.0' ],
+74 silly audit   'is-regexp': [ '1.0.0' ],
+74 silly audit   'is-obj': [ '1.0.1' ],
+74 silly audit   'is-weakmap': [ '2.0.2' ],
+74 silly audit   'is-weakref': [ '1.1.1' ],
+74 silly audit   'is-weakset': [ '2.0.4' ],
+74 silly audit   'is-wsl': [ '2.2.0' ],
+74 silly audit   'istanbul-reports': [ '3.2.0' ],
+74 silly audit   'istanbul-lib-coverage': [ '3.2.2' ],
+74 silly audit   'istanbul-lib-instrument': [ '5.2.1' ],
+74 silly audit   'istanbul-lib-report': [ '3.0.1' ],
+74 silly audit   'make-dir': [ '4.0.0', '3.1.0' ],
+74 silly audit   'istanbul-lib-source-maps': [ '4.0.1' ],
+74 silly audit   'iterator.prototype': [ '1.1.5' ],
+74 silly audit   jest: [ '27.5.1' ],
+74 silly audit   jake: [ '10.9.4' ],
+74 silly audit   'jest-changed-files': [ '27.5.1' ],
+74 silly audit   'jest-circus': [ '27.5.1' ],
+74 silly audit   isobject: [ '3.0.1' ],
+74 silly audit   'jest-get-type': [ '27.5.1' ],
+74 silly audit   'jest-docblock': [ '27.5.1' ],
+74 silly audit   'jest-environment-node': [ '27.5.1' ],
+74 silly audit   'jest-cli': [ '27.5.1' ],
+74 silly audit   'jest-diff': [ '27.5.1' ],
+74 silly audit   'jest-each': [ '27.5.1' ],
+74 silly audit   'jest-config': [ '27.5.1' ],
+74 silly audit   'jest-environment-jsdom': [ '27.5.1' ],
+74 silly audit   'jest-haste-map': [ '27.5.1' ],
+74 silly audit   'jest-matcher-utils': [ '27.5.1' ],
+74 silly audit   'jest-leak-detector': [ '27.5.1' ],
+74 silly audit   'jest-message-util': [ '27.5.1', '28.1.3' ],
+74 silly audit   'jest-mock': [ '27.5.1' ],
+74 silly audit   'jest-resolve-dependencies': [ '27.5.1' ],
+74 silly audit   'jest-regex-util': [ '27.5.1', '28.0.2' ],
+74 silly audit   'jest-resolve': [ '27.5.1' ],
+74 silly audit   'jest-jasmine2': [ '27.5.1' ],
+74 silly audit   'jest-pnp-resolver': [ '1.2.3' ],
+74 silly audit   'jest-snapshot': [ '27.5.1' ],
+74 silly audit   'jest-serializer': [ '27.5.1' ],
+74 silly audit   'jest-runtime': [ '27.5.1' ],
+74 silly audit   'strip-bom': [ '4.0.0', '3.0.0' ],
+74 silly audit   'jest-util': [ '27.5.1', '28.1.3' ],
+74 silly audit   'jest-runner': [ '27.5.1' ],
+74 silly audit   'jest-watch-typeahead': [ '1.1.0' ],
+74 silly audit   'string-length': [ '5.0.1', '4.0.2' ],
+74 silly audit   'strip-ansi': [ '7.1.2', '6.0.1' ],
+74 silly audit   'jest-validate': [ '27.5.1' ],
+74 silly audit   '@jest/types': [ '28.1.3', '27.5.1' ],
+74 silly audit   '@jest/test-result': [ '28.1.3', '27.5.1' ],
+74 silly audit   jsesc: [ '3.1.0' ],
+74 silly audit   jiti: [ '1.21.7' ],
+74 silly audit   jsdom: [ '16.7.0' ],
+74 silly audit   ws: [ '7.5.10', '8.18.3' ],
+74 silly audit   'json-buffer': [ '3.0.1' ],
+74 silly audit   'js-tokens': [ '4.0.0' ],
+74 silly audit   'json-schema': [ '0.4.0' ],
+74 silly audit   'json-parse-even-better-errors': [ '2.3.1' ],
+74 silly audit   json5: [ '2.2.3', '1.0.2' ],
+74 silly audit   jsonfile: [ '6.2.0' ],
+74 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+74 silly audit   jsonpath: [ '1.1.1' ],
+74 silly audit   jsonpointer: [ '5.0.1' ],
+74 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+74 silly audit   'language-subtag-registry': [ '0.3.23' ],
+74 silly audit   'kind-of': [ '6.0.3' ],
+74 silly audit   kleur: [ '3.0.3' ],
+74 silly audit   'lines-and-columns': [ '1.2.4' ],
+74 silly audit   keyv: [ '4.5.4' ],
+74 silly audit   klona: [ '2.0.6' ],
+74 silly audit   lodash: [ '4.17.21' ],
+74 silly audit   'lodash.debounce': [ '4.0.8' ],
+74 silly audit   'lodash.memoize': [ '4.1.2' ],
+74 silly audit   'launch-editor': [ '2.12.0' ],
+74 silly audit   'lodash.merge': [ '4.6.2' ],
+74 silly audit   'lodash.uniq': [ '4.5.0' ],
+74 silly audit   'lodash.sortby': [ '4.7.0' ],
+74 silly audit   'lower-case': [ '2.0.2' ],
+74 silly audit   'loader-runner': [ '4.3.1' ],
+74 silly audit   'language-tags': [ '1.0.9' ],
+74 silly audit   leven: [ '3.1.0' ],
+74 silly audit   makeerror: [ '1.0.12' ],
+74 silly audit   'lucide-react': [ '0.507.0' ],
+74 silly audit   'lru-cache': [ '5.1.1' ],
+74 silly audit   'make-error': [ '1.3.6' ],
+74 silly audit   'magic-string': [ '0.25.9' ],
+74 silly audit   'loose-envify': [ '1.4.0' ],
+74 silly audit   'media-typer': [ '0.3.0' ],
+74 silly audit   'merge-descriptors': [ '1.0.3' ],
+74 silly audit   'merge-stream': [ '2.0.0' ],
+74 silly audit   memfs: [ '3.6.0' ],
+74 silly audit   'math-intrinsics': [ '1.1.0' ],
+74 silly audit   'mdn-data': [ '2.0.14', '2.0.4' ],
+74 silly audit   methods: [ '1.1.2' ],
+74 silly audit   merge2: [ '1.4.1' ],
+74 silly audit   mime: [ '1.6.0' ],
+74 silly audit   micromatch: [ '4.0.8' ],
+74 silly audit   'mini-css-extract-plugin': [ '2.9.4' ],
+74 silly audit   'minimalistic-assert': [ '1.0.1' ],
+74 silly audit   'mimic-fn': [ '2.1.0' ],
+74 silly audit   'natural-compare-lite': [ '1.4.0' ],
+74 silly audit   minimist: [ '1.2.8' ],
+74 silly audit   'multicast-dns': [ '7.2.5' ],
+74 silly audit   'mime-types': [ '2.1.35' ],
+74 silly audit   mkdirp: [ '0.5.6' ],
+74 silly audit   mz: [ '2.7.0' ],
+74 silly audit   'next-themes': [ '0.4.6' ],
+74 silly audit   nanoid: [ '3.3.11' ],
+74 silly audit   'natural-compare': [ '1.4.0' ],
+74 silly audit   'neo-async': [ '2.6.2' ],
+74 silly audit   'no-case': [ '3.0.4' ],
+74 silly audit   'node-forge': [ '1.3.3' ],
+74 silly audit   'node-releases': [ '2.0.27' ],
+74 silly audit   'node-int64': [ '0.4.0' ],
+74 silly audit   'normalize-path': [ '3.0.0' ],
+74 silly audit   'normalize-url': [ '6.1.0' ],
+74 silly audit   'postcss-normalize-repeat-style': [ '5.1.1' ],
+74 silly audit   'postcss-normalize-string': [ '5.1.0' ],
+74 silly audit   'postcss-normalize-timing-functions': [ '5.1.0' ],
+74 silly audit   'postcss-normalize-unicode': [ '5.1.1' ],
+74 silly audit   'postcss-normalize-url': [ '5.1.0' ],
+74 silly audit   'postcss-normalize-whitespace': [ '5.1.1' ],
+74 silly audit   'path-exists': [ '4.0.0', '3.0.0' ],
+74 silly audit   parseurl: [ '1.3.3' ],
+74 silly audit   'path-is-absolute': [ '1.0.1' ],
+74 silly audit   'path-to-regexp': [ '0.1.12' ],
+74 silly audit   'path-parse': [ '1.0.7' ],
+74 silly audit   'pascal-case': [ '3.1.2' ],
+74 silly audit   'performance-now': [ '2.1.0' ],
+74 silly audit   'path-type': [ '4.0.0' ],
+74 silly audit   pirates: [ '4.0.7' ],
+74 silly audit   'pkg-up': [ '3.1.0' ],
+74 silly audit   pify: [ '2.3.0' ],
+74 silly audit   picomatch: [ '2.3.1', '4.0.3' ],
+74 silly audit   'pkg-dir': [ '4.2.0' ],
+74 silly audit   'postcss-attribute-case-insensitive': [ '5.0.2' ],
+74 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+74 silly audit   'postcss-calc': [ '8.2.4' ],
+74 silly audit   'postcss-browser-comments': [ '4.0.0' ],
+74 silly audit   'postcss-color-functional-notation': [ '4.2.4' ],
+74 silly audit   'postcss-color-hex-alpha': [ '8.0.4' ],
+74 silly audit   'postcss-clamp': [ '4.1.0' ],
+74 silly audit   'postcss-opacity-percentage': [ '1.1.3' ],
+74 silly audit   'postcss-ordered-values': [ '5.1.3' ],
+74 silly audit   'postcss-overflow-shorthand': [ '3.0.4' ],
+74 silly audit   'postcss-page-break': [ '3.0.4' ],
+74 silly audit   'postcss-place': [ '7.0.5' ],
+74 silly audit   'static-eval': [ '2.0.2' ],
+74 silly audit   'string-natural-compare': [ '3.0.1' ],
+74 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+74 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+74 silly audit   'string-width': [ '4.2.3' ],
+74 silly audit   'string.prototype.includes': [ '2.0.1' ],
+74 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+74 silly audit   'string.prototype.trimend': [ '1.0.9' ],
+74 silly audit   'string.prototype.trim': [ '1.2.10' ],
+74 silly audit   'stringify-object': [ '3.3.0' ],
+74 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+74 silly audit   'strip-comments': [ '2.0.1' ],
+74 silly audit   'strip-json-comments': [ '3.1.1' ],
+74 silly audit   'strip-final-newline': [ '2.0.0' ],
+74 silly audit   'style-loader': [ '3.3.4' ],
+74 silly audit   sucrase: [ '3.35.1' ],
+74 silly audit   stylehacks: [ '5.1.1' ],
+74 silly audit   'supports-hyperlinks': [ '2.3.0' ],
+74 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+74 silly audit   'svg-parser': [ '2.0.4' ],
+74 silly audit   'symbol-tree': [ '3.2.4' ],
+74 silly audit   'tailwind-merge': [ '3.4.0' ],
+74 silly audit   tailwindcss: [ '3.4.19' ],
+74 silly audit   'tailwindcss-animate': [ '1.0.7' ],
+74 silly audit   'temp-dir': [ '2.0.0' ],
+74 silly audit   'tiny-invariant': [ '1.3.3' ],
+74 silly audit   'text-table': [ '0.2.0' ],
+74 silly audit   'test-exclude': [ '6.0.0' ],
+74 silly audit   'terser-webpack-plugin': [ '5.3.16' ],
+74 silly audit   tempy: [ '0.6.0' ],
+74 silly audit   'to-regex-range': [ '5.0.1' ],
+74 silly audit   thunky: [ '1.1.0' ],
+74 silly audit   terser: [ '5.44.1' ],
+74 silly audit   throat: [ '6.0.2' ],
+74 silly audit   thenify: [ '3.3.1' ],
+74 silly audit   'ts-node': [ '10.9.2' ],
+74 silly audit   tinyglobby: [ '0.2.15' ],
+74 silly audit   fdir: [ '6.5.0' ],
+74 silly audit   'type-detect': [ '4.0.8' ],
+74 silly audit   'tough-cookie': [ '4.1.4' ],
+74 silly audit   universalify: [ '0.2.0', '2.0.1' ],
+74 silly audit   'terminal-link': [ '2.1.1' ],
+74 silly audit   'thenify-all': [ '1.6.0' ],
+74 silly audit   tmpl: [ '1.0.5' ],
+74 silly audit   toidentifier: [ '1.0.1' ],
+74 silly audit   'tsconfig-paths': [ '3.15.0' ],
+74 silly audit   'ts-interface-checker': [ '0.1.13' ],
+74 silly audit   tslib: [ '2.8.1', '1.14.1' ],
+74 silly audit   tryer: [ '1.0.1' ],
+74 silly audit   tsutils: [ '3.21.0' ],
+74 silly audit   'type-is': [ '1.6.18' ],
+74 silly audit   'typed-array-buffer': [ '1.0.3' ],
+74 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+74 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+74 silly audit   'typed-array-length': [ '1.0.7' ],
+74 silly audit   'typedarray-to-buffer': [ '3.1.5' ],
+74 silly audit   'undici-types': [ '7.16.0' ],
+74 silly audit   'unicode-match-property-ecmascript': [ '2.0.0' ],
+74 silly audit   underscore: [ '1.12.1' ],
+74 silly audit   'unbox-primitive': [ '1.1.0' ],
+74 silly audit   'unicode-canonical-property-names-ecmascript': [ '2.0.1' ],
+74 silly audit   'unicode-match-property-value-ecmascript': [ '2.2.1' ],
+74 silly audit   unpipe: [ '1.0.0' ],
+74 silly audit   'unicode-property-aliases-ecmascript': [ '2.2.0' ],
+74 silly audit   'unique-string': [ '2.0.0' ],
+74 silly audit   unquote: [ '1.1.1' ],
+74 silly audit   upath: [ '1.2.0' ],
+74 silly audit   'uri-js': [ '4.4.1' ],
+74 silly audit   'url-parse': [ '1.5.10' ],
+74 silly audit   'update-browserslist-db': [ '1.2.3' ],
+74 silly audit   'utils-merge': [ '1.0.1' ],
+74 silly audit   'use-callback-ref': [ '1.3.3' ],
+74 silly audit   'webpack-dev-server': [ '4.15.2' ],
+74 silly audit   'util-deprecate': [ '1.0.2' ],
+74 silly audit   'util.promisify': [ '1.0.1' ],
+74 silly audit   'use-sync-external-store': [ '1.6.0' ],
+74 silly audit   utila: [ '0.4.0' ],
+74 silly audit   'use-sidecar': [ '1.1.3' ],
+74 silly audit   uuid: [ '8.3.2' ],
+74 silly audit   'webpack-merge': [ '5.10.0' ],
+74 silly audit   'websocket-driver': [ '0.7.4' ],
+74 silly audit   'webpack-manifest-plugin': [ '4.1.1' ],
+74 silly audit   'websocket-extensions': [ '0.1.4' ],
+74 silly audit   'whatwg-fetch': [ '3.6.20' ],
+74 silly audit   'workbox-recipes': [ '6.6.1' ],
+74 silly audit   'workbox-streams': [ '6.6.1' ],
+74 silly audit   'workbox-sw': [ '6.6.1' ],
+74 silly audit   'workbox-strategies': [ '6.6.1' ],
+74 silly audit   'workbox-routing': [ '6.6.1' ],
+74 silly audit   'workbox-webpack-plugin': [ '6.6.1' ],
+74 silly audit   'workbox-window': [ '6.6.1' ],
+74 silly audit   'wrap-ansi': [ '7.0.0' ],
+74 silly audit   wrappy: [ '1.0.2' ],
+74 silly audit   'write-file-atomic': [ '3.0.3' ],
+74 silly audit   xmlchars: [ '2.2.0' ],
+74 silly audit   yaml: [ '1.10.2' ],
+74 silly audit   yallist: [ '3.1.1' ],
+74 silly audit   'yargs-parser': [ '20.2.9' ],
+74 silly audit   'xml-name-validator': [ '3.0.0' ],
+74 silly audit   yargs: [ '16.2.0' ],
+74 silly audit   y18n: [ '5.0.8' ],
+74 silly audit   zod: [ '3.25.76' ],
+74 silly audit   yn: [ '3.1.1' ],
+74 silly audit   'yocto-queue': [ '0.1.0' ],
+74 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+74 silly audit   '@babel/compat-data': [ '7.28.5' ],
+74 silly audit   '@babel/generator': [ '7.28.5' ],
+74 silly audit   '@babel/core': [ '7.28.5' ],
+74 silly audit   '@babel/code-frame': [ '7.27.1' ],
+74 silly audit   '@babel/helper-define-polyfill-provider': [ '0.6.5' ],
+74 silly audit   '@babel/helper-create-regexp-features-plugin': [ '7.28.5' ],
+74 silly audit   '@babel/helper-annotate-as-pure': [ '7.27.3' ],
+74 silly audit   '@babel/helper-member-expression-to-functions': [ '7.28.5' ],
+74 silly audit   '@babel/helper-create-class-features-plugin': [ '7.28.5' ],
+74 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+74 silly audit   '@babel/helper-compilation-targets': [ '7.27.2' ],
+74 silly audit   '@babel/helper-module-transforms': [ '7.28.3' ],
+74 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+74 silly audit   '@babel/helper-plugin-utils': [ '7.27.1' ],
+74 silly audit   '@babel/parser': [ '7.28.5' ],
+74 silly audit   '@babel/helper-wrap-function': [ '7.28.3' ],
+74 silly audit   '@babel/helpers': [ '7.28.4' ],
+74 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+74 silly audit   '@babel/helper-optimise-call-expression': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-bugfix-firefox-class-in-computed-class-key': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-bugfix-safari-class-field-initializer-scope': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression': [ '7.27.1' ],
+74 silly audit   '@babel/helper-remap-async-to-generator': [ '7.27.1' ],
+74 silly audit   '@babel/helper-module-imports': [ '7.27.1' ],
+74 silly audit   '@babel/helper-skip-transparent-expression-wrappers': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly': [ '7.28.3' ],
+74 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-proposal-class-properties': [ '7.18.6' ],
+74 silly audit   '@babel/plugin-proposal-decorators': [ '7.28.0' ],
+74 silly audit   '@babel/plugin-proposal-nullish-coalescing-operator': [ '7.18.6' ],
+74 silly audit   '@babel/plugin-proposal-optional-chaining': [ '7.21.0' ],
+74 silly audit   '@babel/helper-replace-supers': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-class-static-block': [ '7.14.5' ],
+74 silly audit   '@babel/plugin-syntax-import-assertions': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-bigint': [ '7.8.3' ],
+74 silly audit   '@babel/plugin-proposal-numeric-separator': [ '7.18.6' ],
+74 silly audit   '@babel/plugin-syntax-decorators': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-class-properties': [ '7.12.13' ],
+74 silly audit   '@babel/plugin-syntax-async-generators': [ '7.8.4' ],
+74 silly audit   '@babel/plugin-syntax-flow': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-proposal-private-methods': [ '7.18.6' ],
+74 silly audit   '@babel/plugin-proposal-private-property-in-object': [ '7.21.11', '7.21.0-placeholder-for-preset-env.2' ],
+74 silly audit   '@babel/plugin-syntax-import-attributes': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-json-strings': [ '7.8.3' ],
+74 silly audit   '@babel/plugin-syntax-logical-assignment-operators': [ '7.10.4' ],
+74 silly audit   '@babel/plugin-syntax-import-meta': [ '7.10.4' ],
+74 silly audit   '@babel/plugin-syntax-jsx': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-nullish-coalescing-operator': [ '7.8.3' ],
+74 silly audit   '@babel/plugin-syntax-optional-catch-binding': [ '7.8.3' ],
+74 silly audit   '@babel/plugin-syntax-optional-chaining': [ '7.8.3' ],
+74 silly audit   '@babel/plugin-syntax-object-rest-spread': [ '7.8.3' ],
+74 silly audit   '@babel/plugin-syntax-numeric-separator': [ '7.10.4' ],
+74 silly audit   '@babel/plugin-transform-async-to-generator': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-block-scoped-functions': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-private-property-in-object': [ '7.14.5' ],
+74 silly audit   '@babel/plugin-transform-async-generator-functions': [ '7.28.0' ],
+74 silly audit   '@babel/plugin-syntax-top-level-await': [ '7.14.5' ],
+74 silly audit   '@babel/plugin-transform-class-properties': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-arrow-functions': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-syntax-unicode-sets-regex': [ '7.18.6' ],
+74 silly audit   '@babel/plugin-transform-computed-properties': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-dotall-regex': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-classes': [ '7.28.4' ],
+74 silly audit   '@babel/plugin-transform-duplicate-named-capturing-groups-regex': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-destructuring': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-duplicate-keys': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-block-scoping': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-explicit-resource-management': [ '7.28.0' ],
+74 silly audit   '@babel/plugin-transform-dynamic-import': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-class-static-block': [ '7.28.3' ],
+74 silly audit   '@babel/plugin-syntax-typescript': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-exponentiation-operator': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-flow-strip-types': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-export-namespace-from': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-shorthand-properties': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-sticky-regex': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-template-literals': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-typeof-symbol': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-typescript': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-unicode-escapes': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-unicode-property-regex': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-unicode-regex': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-unicode-sets-regex': [ '7.27.1' ],
+74 silly audit   '@babel/preset-env': [ '7.28.5' ],
+74 silly audit   '@babel/preset-modules': [ '0.1.6-no-external-plugins' ],
+74 silly audit   '@babel/preset-react': [ '7.28.5' ],
+74 silly audit   '@babel/plugin-transform-regexp-modifiers': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-reserved-words': [ '7.27.1' ],
+74 silly audit   '@babel/plugin-transform-runtime': [ '7.28.5' ],
+74 silly audit   '@babel/preset-typescript': [ '7.28.5' ],
+74 silly audit   '@craco/craco': [ '7.1.0' ],
+74 silly audit   '@babel/traverse': [ '7.28.5' ],
+74 silly audit   '@babel/types': [ '7.28.5' ],
+74 silly audit   '@babel/template': [ '7.27.2' ],
+74 silly audit   '@bcoe/v8-coverage': [ '0.2.3' ],
+74 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+74 silly audit   '@jridgewell/trace-mapping': [ '0.3.9', '0.3.31' ],
+74 silly audit   '@csstools/postcss-nested-calc': [ '1.0.0' ],
+74 silly audit   '@csstools/normalize.css': [ '12.1.1' ],
+74 silly audit   '@csstools/postcss-hwb-function': [ '1.0.2' ],
+74 silly audit   '@csstools/postcss-font-format-keywords': [ '1.0.1' ],
+74 silly audit   '@csstools/postcss-cascade-layers': [ '1.1.1' ],
+74 silly audit   '@csstools/postcss-is-pseudo-class': [ '2.0.7' ],
+74 silly audit   '@csstools/postcss-ic-unit': [ '1.0.1' ],
+74 silly audit   '@csstools/postcss-normalize-display-values': [ '1.0.1' ],
+74 silly audit   '@csstools/postcss-oklab-function': [ '1.1.1' ],
+74 silly audit   '@csstools/postcss-color-function': [ '1.1.1' ],
+74 silly audit   '@csstools/postcss-progressive-custom-properties': [ '1.3.0' ],
+74 silly audit   '@csstools/postcss-stepped-value-functions': [ '1.0.1' ],
+74 silly audit   '@csstools/postcss-text-decoration-shorthand': [ '1.0.0' ],
+74 silly audit   '@csstools/selector-specificity': [ '2.2.0' ],
+74 silly audit   '@csstools/postcss-trigonometric-functions': [ '1.0.2' ],
+74 silly audit   '@csstools/postcss-unset-value': [ '1.0.2' ],
+74 silly audit   '@jest/schemas': [ '28.1.3' ],
+74 silly audit   '@jest/reporters': [ '27.5.1' ],
+74 silly audit   '@jest/source-map': [ '27.5.1' ],
+74 silly audit   '@babel/runtime': [ '7.28.4' ],
+74 silly audit   '@babel/plugin-transform-spread': [ '7.27.1' ],
+74 silly audit   '@jest/test-sequencer': [ '27.5.1' ],
+74 silly audit   '@jest/transform': [ '27.5.1' ],
+74 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+74 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+74 silly audit   '@jridgewell/source-map': [ '0.3.11' ],
+74 silly audit   '@leichtgewicht/ip-codec': [ '2.0.5' ],
+74 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+74 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+74 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+74 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+74 silly audit   '@radix-ui/primitive': [ '1.1.3' ],
+74 silly audit   '@nicolo-ribaudo/eslint-scope-5-internals': [ '5.1.1-v1' ],
+74 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+74 silly audit   '@pmmmwh/react-refresh-webpack-plugin': [ '0.5.17' ],
+74 silly audit   '@radix-ui/react-accordion': [ '1.2.12' ],
+74 silly audit   '@radix-ui/number': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-alert-dialog': [ '1.1.15' ],
+74 silly audit   '@radix-ui/react-slot': [ '1.2.3', '1.2.4' ],
+74 silly audit   '@radix-ui/react-arrow': [ '1.1.7' ],
+74 silly audit   '@radix-ui/react-aspect-ratio': [ '1.1.8' ],
+74 silly audit   '@radix-ui/react-avatar': [ '1.1.11' ],
+74 silly audit   '@radix-ui/react-context': [ '1.1.3', '1.1.2' ],
+74 silly audit   '@radix-ui/react-checkbox': [ '1.3.3' ],
+74 silly audit   '@radix-ui/react-collapsible': [ '1.1.12' ],
+74 silly audit   '@radix-ui/react-collection': [ '1.1.7' ],
+74 silly audit   '@radix-ui/react-compose-refs': [ '1.1.2' ],
+74 silly audit   '@radix-ui/react-context-menu': [ '2.2.16' ],
+74 silly audit   '@radix-ui/react-dialog': [ '1.1.15' ],
+74 silly audit   '@radix-ui/react-direction': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-dropdown-menu': [ '2.1.16' ],
+74 silly audit   '@radix-ui/react-dismissable-layer': [ '1.1.11' ],
+74 silly audit   '@radix-ui/react-focus-scope': [ '1.1.7' ],
+74 silly audit   '@radix-ui/react-focus-guards': [ '1.1.3' ],
+74 silly audit   '@radix-ui/react-id': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-hover-card': [ '1.1.15' ],
+74 silly audit   '@radix-ui/react-label': [ '2.1.8' ],
+74 silly audit   '@radix-ui/react-menubar': [ '1.1.16' ],
+74 silly audit   '@radix-ui/react-menu': [ '2.1.16' ],
+74 silly audit   '@radix-ui/react-navigation-menu': [ '1.2.14' ],
+74 silly audit   '@radix-ui/react-popper': [ '1.2.8' ],
+74 silly audit   '@radix-ui/react-popover': [ '1.1.15' ],
+74 silly audit   '@radix-ui/react-portal': [ '1.1.9' ],
+74 silly audit   '@radix-ui/react-presence': [ '1.1.5' ],
+74 silly audit   '@radix-ui/react-radio-group': [ '1.3.8' ],
+74 silly audit   '@radix-ui/react-progress': [ '1.1.8' ],
+74 silly audit   '@radix-ui/react-roving-focus': [ '1.1.11' ],
+74 silly audit   '@radix-ui/react-scroll-area': [ '1.2.10' ],
+74 silly audit   '@radix-ui/react-select': [ '2.2.6' ],
+74 silly audit   '@radix-ui/react-separator': [ '1.1.8' ],
+74 silly audit   '@radix-ui/react-toggle-group': [ '1.1.11' ],
+74 silly audit   '@radix-ui/react-toggle': [ '1.1.10' ],
+74 silly audit   '@radix-ui/react-tooltip': [ '1.2.8' ],
+74 silly audit   '@radix-ui/react-use-callback-ref': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-slider': [ '1.3.6' ],
+74 silly audit   '@radix-ui/react-use-effect-event': [ '0.0.2' ],
+74 silly audit   '@radix-ui/react-use-controllable-state': [ '1.2.2' ],
+74 silly audit   '@radix-ui/react-use-is-hydrated': [ '0.1.0' ],
+74 silly audit   '@radix-ui/react-use-escape-keydown': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-use-previous': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-use-layout-effect': [ '1.1.1' ],
+74 silly audit   '@radix-ui/react-use-rect': [ '1.1.1' ],
+74 silly audit   '@rollup/plugin-node-resolve': [ '11.2.1' ],
+74 silly audit   '@rollup/plugin-replace': [ '2.4.2' ],
+74 silly audit   '@rollup/pluginutils': [ '3.1.0' ],
+74 silly audit   '@types/estree': [ '0.0.39', '1.0.8' ],
+74 silly audit   '@radix-ui/react-use-size': [ '1.1.1' ],
+74 silly audit   '@radix-ui/rect': [ '1.1.1' ],
+74 silly audit   '@rollup/plugin-babel': [ '5.3.1' ],
+74 silly audit   '@rushstack/eslint-patch': [ '1.15.0' ],
+74 silly audit   '@rtsao/scc': [ '1.1.0' ],
+74 silly audit   '@radix-ui/react-visually-hidden': [ '1.2.3' ],
+74 silly audit   '@sinonjs/commons': [ '1.8.6' ],
+74 silly audit   '@sinclair/typebox': [ '0.24.51' ],
+74 silly audit   '@standard-schema/utils': [ '0.3.0' ],
+74 silly audit   '@sinonjs/fake-timers': [ '8.1.0' ],
+74 silly audit   '@svgr/babel-plugin-add-jsx-attribute': [ '5.4.0' ],
+74 silly audit   '@svgr/babel-plugin-remove-jsx-attribute': [ '5.4.0' ],
+74 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+74 silly audit   '@svgr/babel-plugin-svg-em-dimensions': [ '5.4.0' ],
+74 silly audit   '@svgr/babel-plugin-replace-jsx-attribute-value': [ '5.0.1' ],
+74 silly audit   '@svgr/plugin-jsx': [ '5.5.0' ],
+74 silly audit   '@svgr/babel-plugin-transform-react-native-svg': [ '5.4.0' ],
+74 silly audit   '@svgr/babel-plugin-svg-dynamic-title': [ '5.4.0' ],
+74 silly audit   '@svgr/hast-util-to-babel-ast': [ '5.5.0' ],
+74 silly audit   '@svgr/babel-plugin-remove-jsx-empty-expression': [ '5.0.1' ],
+74 silly audit   '@trysound/sax': [ '0.2.0' ],
+74 silly audit   '@svgr/webpack': [ '5.5.0' ],
+74 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+74 silly audit   '@surma/rollup-plugin-off-main-thread': [ '2.2.3' ],
+74 silly audit   '@types/babel__core': [ '7.20.5' ],
+74 silly audit   '@tootallnate/once': [ '1.1.2' ],
+74 silly audit   '@svgr/plugin-svgo': [ '5.5.0' ],
+74 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+74 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+74 silly audit   '@reduxjs/toolkit': [ '2.11.2' ],
+74 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+74 silly audit   '@types/babel__template': [ '7.4.4' ],
+74 silly audit   '@types/babel__generator': [ '7.27.0' ],
+74 silly audit   '@types/bonjour': [ '3.5.13' ],
+74 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+74 silly audit   '@types/body-parser': [ '1.19.6' ],
+74 silly audit   '@types/d3-scale': [ '4.0.9' ],
+74 silly audit   '@types/d3-array': [ '3.2.2' ],
+74 silly audit   '@types/connect': [ '3.4.38' ],
+74 silly audit   '@types/connect-history-api-fallback': [ '1.5.4' ],
+74 silly audit   '@types/d3-path': [ '3.1.1' ],
+74 silly audit   '@types/d3-ease': [ '3.0.2' ],
+74 silly audit   '@types/d3-interpolate': [ '3.0.4' ],
+74 silly audit   '@types/d3-shape': [ '3.1.7' ],
+74 silly audit   '@types/d3-color': [ '3.1.3' ],
+74 silly audit   '@types/d3-timer': [ '3.0.2' ],
+74 silly audit   '@types/d3-time': [ '3.0.4' ],
+74 silly audit   '@types/eslint': [ '8.56.12', '9.6.1' ],
+74 silly audit   '@types/express-serve-static-core': [ '4.19.7', '5.1.0' ],
+74 silly audit   '@types/graceful-fs': [ '4.1.9' ],
+74 silly audit   '@types/eslint-scope': [ '3.7.7' ],
+74 silly audit   '@types/html-minifier-terser': [ '6.1.0' ],
+74 silly audit   '@emergentbase/visual-edits': [ '1.0.8' ],
+74 silly audit   'react-scripts': [ '5.0.1' ],
+74 silly audit   'eslint-plugin-flowtype': [ '8.0.3' ],
+74 silly audit   'eslint-plugin-jest': [ '25.7.0' ],
+74 silly audit   'eslint-config-react-app': [ '7.0.1' ],
+74 silly audit   'eslint-plugin-testing-library': [ '5.11.1' ],
+74 silly audit   'eslint-webpack-plugin': [ '3.2.0' ],
+74 silly audit   '@babel/eslint-parser': [ '7.28.5' ],
+74 silly audit   '@typescript-eslint/type-utils': [ '5.62.0' ],
+74 silly audit   '@typescript-eslint/experimental-utils': [ '5.62.0' ],
+74 silly audit   '@typescript-eslint/parser': [ '5.62.0' ],
+74 silly audit   '@typescript-eslint/eslint-plugin': [ '5.62.0' ],
+74 silly audit   '@typescript-eslint/utils': [ '5.62.0' ],
+74 silly audit   fsevents: [ '2.3.3' ]
+74 silly audit }
+75 verbose reify failed optional dependency /home/ubuntu/frontend/node_modules/fsevents
+76 silly reify mark deleted [ '/home/ubuntu/frontend/node_modules/fsevents' ]
+77 timing reifyNode:node_modules/fsevents Completed in 9ms
+78 silly tarball no local data for which@https://registry.npmjs.org/which/-/which-2.0.2.tgz. Extracting by manifest.
+79 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.7.3.tgz. Extracting by manifest.
+80 timing reifyNode:node_modules/@emergentbase/visual-edits Completed in 56ms
+81 http fetch GET 200 https://registry.npmjs.org/which/-/which-2.0.2.tgz 62ms (cache miss)
+82 timing reifyNode:node_modules/which Completed in 79ms
+83 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.7.3.tgz 80ms (cache miss)
+84 timing reifyNode:node_modules/istanbul-lib-report/node_modules/semver Completed in 99ms
+85 timing reify:unpack Completed in 101ms
+86 timing reify:unretire Completed in 0ms
+87 timing build:queue Completed in 1ms
+88 timing build:link:node_modules/which Completed in 3ms
+89 timing build:link:node_modules/istanbul-lib-report/node_modules/semver Completed in 2ms
+90 timing build:link Completed in 3ms
+91 timing build:deps Completed in 5ms
+92 timing build Completed in 5ms
+93 timing reify:build Completed in 7ms
+94 timing reify:trash Completed in 33ms
+95 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 843ms
+96 timing auditReport:getReport Completed in 869ms
+97 silly audit report {
+97 silly audit report   'serialize-javascript': [
+97 silly audit report     {
+97 silly audit report       id: 1113686,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-5c6j-r48x-rmvq',
+97 silly audit report       title: 'Serialize JavaScript is Vulnerable to RCE via RegExp.flags and Date.prototype.toISOString()',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<=7.0.2',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115723,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-qj8w-gfj5-8c6v',
+97 silly audit report       title: 'Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<7.0.5',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   ajv: [
+97 silly audit report     {
+97 silly audit report       id: 1113714,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-2g4f-4pwh-qvx6',
+97 silly audit report       title: 'ajv has ReDoS when using `$data` option',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<6.14.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113715,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-2g4f-4pwh-qvx6',
+97 silly audit report       title: 'ajv has ReDoS when using `$data` option',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '>=7.0.0-alpha.0 <8.18.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   diff: [
+97 silly audit report     {
+97 silly audit report       id: 1112704,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-73rr-hh4g-fpgx',
+97 silly audit report       title: 'jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch',
+97 silly audit report       severity: 'low',
+97 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   'brace-expansion': [
+97 silly audit report     {
+97 silly audit report       id: 1115540,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-f886-m6hf-6m8v',
+97 silly audit report       title: 'brace-expansion: Zero-step sequence causes process hang and memory exhaustion',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<1.1.13',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115541,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-f886-m6hf-6m8v',
+97 silly audit report       title: 'brace-expansion: Zero-step sequence causes process hang and memory exhaustion',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '>=2.0.0 <2.0.3',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   minimatch: [
+97 silly audit report     {
+97 silly audit report       id: 1113459,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-3ppc-4f35-3m26',
+97 silly audit report       title: 'minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<3.1.3',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113461,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-3ppc-4f35-3m26',
+97 silly audit report       title: 'minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=5.0.0 <5.1.7',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113538,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-7r86-cg39-jmmj',
+97 silly audit report       title: 'minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<3.1.3',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113540,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-7r86-cg39-jmmj',
+97 silly audit report       title: 'minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=5.0.0 <5.1.8',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113546,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-23c5-xmqv-rm74',
+97 silly audit report       title: 'minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<3.1.4',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113548,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-23c5-xmqv-rm74',
+97 silly audit report       title: 'minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=5.0.0 <5.1.8',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   flatted: [
+97 silly audit report     {
+97 silly audit report       id: 1114526,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-25h7-pfq9-p65f',
+97 silly audit report       title: 'flatted vulnerable to unbounded recursion DoS in parse() revive phase',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<3.4.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115357,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-rf6f-7fwh-wjgh',
+97 silly audit report       title: 'Prototype Pollution via parse() in NodeJS flatted',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<=3.4.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   'nth-check': [
+97 silly audit report     {
+97 silly audit report       id: 1095141,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-rp65-9cf3-cjxr',
+97 silly audit report       title: 'Inefficient Regular Expression Complexity in nth-check',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<2.0.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   svgo: [
+97 silly audit report     {
+97 silly audit report       id: 1114152,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-xpqw-6gx7-v673',
+97 silly audit report       title: 'SVGO DoS through entity expansion in DOCTYPE (Billion Laughs)',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=2.1.0 <2.8.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   qs: [
+97 silly audit report     {
+97 silly audit report       id: 1113161,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-w7fw-mjwx-w883',
+97 silly audit report       title: "qs's arrayLimit bypass in comma parsing allows denial of service",
+97 silly audit report       severity: 'low',
+97 silly audit report       vulnerable_versions: '>=6.7.0 <=6.14.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1113719,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-6rw7-vpxm-498p',
+97 silly audit report       title: "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<6.14.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   'react-router': [
+97 silly audit report     {
+97 silly audit report       id: 1112051,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-h5cw-625j-3rxh',
+97 silly audit report       title: 'React Router has CSRF issue in Action/Server Action Request Processing',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '>=7.0.0 <=7.11.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1112053,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-2w69-qvjg-hvjx',
+97 silly audit report       title: 'React Router vulnerable to XSS via Open Redirects',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=7.0.0 <=7.11.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1112055,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-8v8x-cx79-35w7',
+97 silly audit report       title: 'React Router SSR XSS in ScrollRestoration',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=7.0.0 <7.12.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   postcss: [
+97 silly audit report     {
+97 silly audit report       id: 1109574,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-7fh5-64p2-3v2j',
+97 silly audit report       title: 'PostCSS line return parsing error',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<8.4.31',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   rollup: [
+97 silly audit report     {
+97 silly audit report       id: 1113517,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-mw96-cpmx-2vgc',
+97 silly audit report       title: 'Rollup 4 has Arbitrary File Write via Path Traversal',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<2.80.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   '@eslint/plugin-kit': [
+97 silly audit report     {
+97 silly audit report       id: 1106734,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-xffm-g5w8-qvg7',
+97 silly audit report       title: '@eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser',
+97 silly audit report       severity: 'low',
+97 silly audit report       vulnerable_versions: '<0.3.4',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   axios: [
+97 silly audit report     {
+97 silly audit report       id: 1113275,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-43fc-jf86-j433',
+97 silly audit report       title: 'Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=1.0.0 <=1.13.4',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   jsonpath: [
+97 silly audit report     {
+97 silly audit report       id: 1112974,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-6c59-mwgh-r2x6',
+97 silly audit report       title: 'JSONPath vulnerable to Prototype Pollution due to insufficient input validation of object keys in lib/index.js',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<1.2.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1114914,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-87r5-mp6g-5w5j',
+97 silly audit report       title: 'jsonpath has Arbitrary Code Injection via Unsafe Evaluation of JSON Path Expressions',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<=1.2.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   lodash: [
+97 silly audit report     {
+97 silly audit report       id: 1112455,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-xxjr-mmjv-4gpg',
+97 silly audit report       title: 'Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '>=4.0.0 <=4.17.22',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115806,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-r5fr-rjxr-66jc',
+97 silly audit report       title: 'lodash vulnerable to Code Injection via `_.template` imports key names',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=4.0.0 <=4.17.23',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115810,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-f23m-r3pf-42rh',
+97 silly audit report       title: 'lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<=4.17.23',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   'node-forge': [
+97 silly audit report     {
+97 silly audit report       id: 1115545,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-2328-f5f3-gj25',
+97 silly audit report       title: 'Forge has a basicConstraints bypass in its certificate chain verification (RFC 5280 violation)',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<=1.3.3',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115546,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-q67f-28xg-22rw',
+97 silly audit report       title: 'Forge has signature forgery in Ed25519 due to missing S > L check',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<1.4.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115548,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-5m6q-g25r-mvwx',
+97 silly audit report       title: 'Forge has Denial of Service via Infinite Loop in BigInteger.modInverse() with Zero Input',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<1.4.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115612,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-ppp5-5v6c-4jwp',
+97 silly audit report       title: 'Forge has signature forgery in RSA-PKCS due to ASN.1 extra field  ',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<1.4.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   'path-to-regexp': [
+97 silly audit report     {
+97 silly audit report       id: 1115527,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-37ch-88jc-xwx2',
+97 silly audit report       title: 'path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<0.1.13',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   picomatch: [
+97 silly audit report     {
+97 silly audit report       id: 1115549,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-3v7f-55p6-f55p',
+97 silly audit report       title: 'Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<2.3.2',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115551,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-3v7f-55p6-f55p',
+97 silly audit report       title: 'Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115552,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-c2c7-rcm5-vvqj',
+97 silly audit report       title: 'Picomatch has a ReDoS vulnerability via extglob quantifiers',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<2.3.2',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1115554,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-c2c7-rcm5-vvqj',
+97 silly audit report       title: 'Picomatch has a ReDoS vulnerability via extglob quantifiers',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '>=4.0.0 <4.0.4',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   underscore: [
+97 silly audit report     {
+97 silly audit report       id: 1113950,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-qpx9-hpmf-5gmw',
+97 silly audit report       title: 'Underscore has unlimited recursion in _.flatten and _.isEqual, potential for DoS attack',
+97 silly audit report       severity: 'high',
+97 silly audit report       vulnerable_versions: '<=1.13.7',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   'webpack-dev-server': [
+97 silly audit report     {
+97 silly audit report       id: 1108429,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-9jgg-88mc-972h',
+97 silly audit report       title: "webpack-dev-server users' source code may be stolen when they access a malicious web site with non-Chromium based browser",
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<=5.2.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     },
+97 silly audit report     {
+97 silly audit report       id: 1108430,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-4v9v-hfq4-rm2v',
+97 silly audit report       title: "webpack-dev-server users' source code may be stolen when they access a malicious web site",
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '<=5.2.0',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   yaml: [
+97 silly audit report     {
+97 silly audit report       id: 1115555,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-48c2-rrv3-qjmp',
+97 silly audit report       title: 'yaml is vulnerable to Stack Overflow via deeply nested YAML collections',
+97 silly audit report       severity: 'moderate',
+97 silly audit report       vulnerable_versions: '>=1.0.0 <1.10.3',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ],
+97 silly audit report   '@tootallnate/once': [
+97 silly audit report     {
+97 silly audit report       id: 1113977,
+97 silly audit report       url: 'https://github.com/advisories/GHSA-vpq2-c234-7xj6',
+97 silly audit report       title: '@tootallnate/once vulnerable to Incorrect Control Flow Scoping',
+97 silly audit report       severity: 'low',
+97 silly audit report       vulnerable_versions: '<3.0.1',
+97 silly audit report       cwe: [Array],
+97 silly audit report       cvss: [Object]
+97 silly audit report     }
+97 silly audit report   ]
+97 silly audit report }
+98 timing metavuln:cache:get:security-advisory:serialize-javascript:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 28ms
+99 timing metavuln:cache:get:security-advisory:serialize-javascript:y5ht5IaVIMjpwL0IZGKIrAJO+O1KQhhG2+VGCBx2lcZuGkhWWkccmfdEpDP4g3jX06lLdfGiDu1+ptdkafpN0Q== Completed in 28ms
+100 timing metavuln:cache:get:security-advisory:ajv:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 28ms
+101 timing metavuln:cache:get:security-advisory:ajv:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 27ms
+102 timing metavuln:cache:get:security-advisory:diff:y6urLmZ5WIp65PfxoAKmEoPXhVzx7Pj3jdDnZZBGvOS9IcLDOkuLcJFE3GWOl1++pTI6Ap+fQ3SYSR2DJcxFlQ== Completed in 27ms
+103 timing metavuln:cache:get:security-advisory:brace-expansion:kIHgu1L8zIy7pY0wp6wYzUm7tst3xTM2tiSYrstcGK/XsO7o4p6zyuUSjq93oH1dvU2tbEvlSW+gaNbGIbeudw== Completed in 26ms
+104 timing metavuln:cache:get:security-advisory:brace-expansion:ZHzAtnciS42HIMtUGajCifTIrkCUkWb93u/V1lJEt9HzdJ+ypMofn/dKgSOaziPQj+WGAcGS7t7WdPUHJBz0LA== Completed in 26ms
+105 timing metavuln:cache:get:security-advisory:minimatch:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 25ms
+106 timing metavuln:cache:get:security-advisory:minimatch:/utMkAt3a6jSPsaWIJ1J7tAb7G+ccGxNsymbhFTVWOMIyhRZOJ9QR0zn1SNtejrdUO5fsO4RDJKDMI6C5/bkuw== Completed in 25ms
+107 timing metavuln:cache:get:security-advisory:minimatch:kx7kRjUmjSYmgQBpfsU82Na4xORZqvqpRRSlOyPLadasPBl0YfFJCjIETC00BG7Gd2omQLizgz8/GnnE/hk+Jw== Completed in 24ms
+108 timing metavuln:cache:get:security-advisory:minimatch:txOieOIAfgHfBPiN09+pYAjPLRzgUOz3D3illtf9vTzeqs41QJZjfj5jVXCi/3ICpBX0YlJi/ghdWSjCJwNtwA== Completed in 24ms
+109 timing metavuln:cache:get:security-advisory:minimatch:tdaAHfWGUw/nl/W8ALWVH+LvG2E3gvo3P2FI/fVPxm3aZteLxWMOEuk/9iDk5O0/cZN/GRXnabt/mW/bfUoL/g== Completed in 24ms
+110 timing metavuln:cache:get:security-advisory:minimatch:d1vHbFmApmPZ8D7tU5wibuYDk+ODEPdqBqmhQYykwFs/yMixetMkwY01zYVdWNOsg0NvkvSTlNgJ2ddzclruSA== Completed in 24ms
+111 timing metavuln:cache:get:security-advisory:flatted:oa7V2KnuHnLCPcrXFvcQLRAa1NASGJm9yZ+B92xpfwxan7PZyVrZjYAHt6LB51PFfA2mM8KGE+VHR+U5X/2uZw== Completed in 25ms
+112 timing metavuln:cache:get:security-advisory:flatted:uMG/3R828PE31LVzr7SnM2pFAXessH3XoRtonZYiGJtZfR5a//VWhmdMxy/RepstCydCDFxkci7fqEuzEvhnAA== Completed in 24ms
+113 timing metavuln:cache:get:security-advisory:nth-check:u9kIbs88jjqPq0zHVBinwei/KZ5GCRRfUp85vuDQlT/Si01qI5XVVQOSRujFCbyFsnHqETob3CApPmYQZ74K2A== Completed in 24ms
+114 timing metavuln:cache:get:security-advisory:svgo:RQHcl6wg87UpAUZ17mmLaPbCDlkDk1i66EPwiyZfLkY7PjluT6UrbKDViEsQBOupoTQQReMpAPNAvSqQiUYBYg== Completed in 24ms
+115 timing metavuln:cache:get:security-advisory:qs:vVSN+MRVpdux32gCUfPGidHUGmS/0G5Ziwtmb1YXw3NARw1r47LtySeR7yFf/LZ4sKzi41443WWDDZzPHuCh9g== Completed in 23ms
+116 timing metavuln:cache:get:security-advisory:qs:iChjlXxtVMTpyXsUse674XoeCayLW4gF6rE7sQcXvHRFegwpM44fUr9Eqlmsmu+S9udu9w9eZmpzcAcyiUJMIQ== Completed in 23ms
+117 timing metavuln:cache:get:security-advisory:react-router:LL/m6KQnMVH198UOSw04JpHxqJ4/ZhjExD0c/Huo6Fmskdm1ZfZJ879lKoThHmVkLX7jfV+Xn5a2Bn2h7bM+tA== Completed in 22ms
+118 timing metavuln:cache:get:security-advisory:react-router:Z9ZnMZhMs0kkH/J3t/aL9QpwBSy8b6dTtbtupm3zIrvaseE+irLNZ4Pa30rdDlBAc09uHOmHFWlVqwKYy8XZ8Q== Completed in 22ms
+119 timing metavuln:cache:get:security-advisory:react-router:JQUxU4wfOFAgKcnwmW+VMHdSzrKtv3xFyRyeKOWIi8jb9f6KqlT18ypY6lB4pR1CnYS27i1LfUrCoeILoBuC1A== Completed in 22ms
+120 timing metavuln:cache:get:security-advisory:postcss:pZ69Xb3tfNSOA/KlJDj+8Cx7G0j59bY38zmapGNdCJ0u5VdynmLT/0MdsmZxOtDHZyb9hFEUJ8quNSnDMJvqRA== Completed in 22ms
+121 timing metavuln:cache:get:security-advisory:rollup:wvI6OK0UYkdu1ie+OgqGl1Ts6uqRHKmJvpy+9hLlTsneMQcWx9C1Ka+m19thxOafs1fMQMcb0kVjFL6LgUpdgg== Completed in 21ms
+122 timing metavuln:cache:get:security-advisory:@eslint/plugin-kit:Egj35pPDD9KaAsUjRiWQATc9qSVsei0WPmPqc9DjkQ6BkvUq5FwZRzXKmN1T+9jCN25OCyk3XfG0up3sW7Hyow== Completed in 21ms
+123 timing metavuln:cache:get:security-advisory:axios:XlbxCi8sLnSl8m9PvHspUcR543OMkXOxB/jXGngj0YRh02/JFR8R1cLnsolnjD+cXz1ZxpGhsdG+q3G+wJV9ZQ== Completed in 20ms
+124 timing metavuln:cache:get:security-advisory:jsonpath:06NGFWwaXMLoVpjmWx85uziQ4b4vr8HIZact6AC7LfrnIDv5TPrN5W2gQiGeTWi1tczq4mc+pQNrr2O1+LBTrw== Completed in 20ms
+125 timing metavuln:cache:get:security-advisory:jsonpath:yyIYTH6xXpvYH3XyhqmplRVkV54mz74f346ax0z7pRtuQ9a+N4oS0/1cBuhqIcPO/K78yrrlhiaYOPRWXkwgFw== Completed in 19ms
+126 timing metavuln:cache:get:security-advisory:lodash:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 20ms
+127 timing metavuln:cache:get:security-advisory:lodash:DNnxUw8Ep7p1YCAJl4A30HMQmsK3uaHxA5fhfuTpXJUBgCvmZbKGD7OWAcfQ2u+fc9lY6ap1BhHpARF9oEarxQ== Completed in 17ms
+128 timing metavuln:cache:get:security-advisory:lodash:thshZSsl03tivWaq68PzU+tj1Rdgd6ZGN992B7QB+2oylByv6bvG8a/FXYANJwK5kybQ7+c0hg18JSj4gYikrg== Completed in 17ms
+129 timing metavuln:cache:get:security-advisory:node-forge:RZMn4WSE8DkDTpH3Ooewnjaecy8LY0uszHTLK5je5KOXtHYUuD92dg4UgcwB1jh1BWI0j0asRwqbOenVyby/ZA== Completed in 17ms
+130 timing metavuln:cache:get:security-advisory:node-forge:9gPnM0fC3ZtXNFjXCCX1sMog6poA45TgxvqtdwCBZHiHDYaqf2GoRTS/4emN29zu0OT3mEpGkJmO50PiMjTvcQ== Completed in 16ms
+131 timing metavuln:cache:get:security-advisory:node-forge:q1WohRunmlmMGJb/g0LtWLVFL0f3jk1XBFVXELhgogRkbruTOpWbBMdq6LFyUoYmxiTZu88oJHum3I7+Hi3G0g== Completed in 16ms
+132 timing metavuln:cache:get:security-advisory:node-forge:UmKFds0CV9lYDo/WGrGUGTGL97yMWV8uMzk45ZpEt7FaAMyUSwFIGsuyN/s3mNxruMAQM90fGVl/Nmgv0s64Fg== Completed in 16ms
+133 timing metavuln:cache:get:security-advisory:path-to-regexp:MgjHwCEvzlLz9p6+Yk8DdZLdAuprFRwJM/BcLFKUnsW5C1PzGCjbdvhfzdrEOsmCJB7eOyV5TvQe+zy4C++sJQ== Completed in 16ms
+134 timing metavuln:cache:get:security-advisory:picomatch:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 15ms
+135 timing metavuln:cache:get:security-advisory:picomatch:2VXNT0aF/Oc+aljqzVZL+y7UYoRsun3f1sCqjauwt4R4X9DizyqvONZbNtH8U58EY1DnyPNR0Ul3cX6UkEWNqw== Completed in 14ms
+136 timing metavuln:cache:get:security-advisory:picomatch:H8EHkZXRRUdil3DyUl8tc8lCQUliQzjc5H5D4llqFojH152sBqO1suz3XiNiRQT++wJdWkgXe/zFc/Bbrrz6ng== Completed in 13ms
+137 timing metavuln:cache:get:security-advisory:picomatch:PpR3fLr2OHopA+LsAWF3etD15aOC+jSmDwUcp4VQCTrR40wKvI/IGhhNd2qAhozxRYiHGwb06lLJm+b8SMoG/w== Completed in 13ms
+138 timing metavuln:cache:get:security-advisory:underscore:yWzlfSKcI+GhE5P7/Umi/YOfMoLbE1sZdNlzIoh93c2Yz24MhbRhrmsnFH+MjEUgR1rWKE+ZNBZHyM4OXs4zZA== Completed in 13ms
+139 timing metavuln:cache:get:security-advisory:webpack-dev-server:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 12ms
+140 timing metavuln:cache:get:security-advisory:webpack-dev-server:yP0eofjyCSGBGig9V2ksikLHanf9FiRj/y6qukhBHpjfeatUFYRDDW6sV3UtsjRX4tLaTQqPo8iSnKeg90n2UA== Completed in 11ms
+141 timing metavuln:cache:get:security-advisory:yaml:O6zOK1Cn9/3FZISL60o6/SOMQkiOfzmZ3FIQSh8ciqQQ3pt7Wl9H9Q/gRJuFGa9hM9N+9vhsYsf7hziTGiJueg== Completed in 12ms
+142 timing metavuln:cache:get:security-advisory:@tootallnate/once:Bij+qufwr7God+MYI0JIFJYEDFT3IlGllIhDaMb6DB6UZOYpGBBfXc1Jq59Wdg/M2NdGRUO2+zYnIEZHW42YDw== Completed in 11ms
+143 timing reify:save Completed in 792ms
+144 http fetch GET 200 https://registry.npmjs.org/serialize-javascript 748ms (cache miss)
+145 timing metavuln:packument:serialize-javascript Completed in 749ms
+146 timing metavuln:load:security-advisory:serialize-javascript:1113686 Completed in 3ms
+147 timing metavuln:load:security-advisory:serialize-javascript:1115723 Completed in 1ms
+148 http fetch GET 200 https://registry.npmjs.org/jsonpath 761ms (cache miss)
+149 timing metavuln:packument:jsonpath Completed in 762ms
+150 timing metavuln:load:security-advisory:jsonpath:1112974 Completed in 1ms
+151 timing metavuln:load:security-advisory:jsonpath:1114914 Completed in 4ms
+152 http fetch GET 200 https://registry.npmjs.org/@eslint%2fplugin-kit 773ms (cache miss)
+153 timing metavuln:packument:@eslint/plugin-kit Completed in 775ms
+154 timing metavuln:load:security-advisory:@eslint/plugin-kit:1106734 Completed in 5ms
+155 http fetch GET 200 https://registry.npmjs.org/nth-check 784ms (cache miss)
+156 timing metavuln:packument:nth-check Completed in 787ms
+157 timing metavuln:load:security-advisory:nth-check:1095141 Completed in 1ms
+158 http fetch GET 200 https://registry.npmjs.org/@tootallnate%2fonce 775ms (cache miss)
+159 timing metavuln:packument:@tootallnate/once Completed in 777ms
+160 timing metavuln:load:security-advisory:@tootallnate/once:1113977 Completed in 0ms
+161 http fetch GET 200 https://registry.npmjs.org/lodash 788ms (cache miss)
+162 timing metavuln:packument:lodash Completed in 792ms
+163 timing metavuln:load:security-advisory:lodash:1112455 Completed in 4ms
+164 timing metavuln:load:security-advisory:lodash:1115806 Completed in 7ms
+165 timing metavuln:load:security-advisory:lodash:1115810 Completed in 6ms
+166 http fetch GET 200 https://registry.npmjs.org/brace-expansion 822ms (cache miss)
+167 timing metavuln:packument:brace-expansion Completed in 823ms
+168 timing metavuln:load:security-advisory:brace-expansion:1115540 Completed in 1ms
+169 timing metavuln:load:security-advisory:brace-expansion:1115541 Completed in 1ms
+170 http fetch GET 200 https://registry.npmjs.org/picomatch 817ms (cache miss)
+171 timing metavuln:packument:picomatch Completed in 819ms
+172 timing metavuln:load:security-advisory:picomatch:1115549 Completed in 3ms
+173 timing metavuln:load:security-advisory:picomatch:1115551 Completed in 0ms
+174 timing metavuln:load:security-advisory:picomatch:1115552 Completed in 0ms
+175 timing metavuln:load:security-advisory:picomatch:1115554 Completed in 2ms
+176 http fetch GET 200 https://registry.npmjs.org/underscore 826ms (cache miss)
+177 timing metavuln:packument:underscore Completed in 829ms
+178 timing metavuln:load:security-advisory:underscore:1113950 Completed in 7ms
+179 http fetch GET 200 https://registry.npmjs.org/diff 856ms (cache miss)
+180 timing metavuln:packument:diff Completed in 858ms
+181 timing metavuln:load:security-advisory:diff:1112704 Completed in 1ms
+182 http fetch GET 200 https://registry.npmjs.org/path-to-regexp 848ms (cache miss)
+183 timing metavuln:packument:path-to-regexp Completed in 850ms
+184 timing metavuln:load:security-advisory:path-to-regexp:1115527 Completed in 2ms
+185 http fetch GET 200 https://registry.npmjs.org/node-forge 852ms (cache miss)
+186 timing metavuln:packument:node-forge Completed in 855ms
+187 timing metavuln:load:security-advisory:node-forge:1115545 Completed in 2ms
+188 timing metavuln:load:security-advisory:node-forge:1115546 Completed in 2ms
+189 timing metavuln:load:security-advisory:node-forge:1115548 Completed in 2ms
+190 timing metavuln:load:security-advisory:node-forge:1115612 Completed in 2ms
+191 timing metavuln:cache:put:security-advisory:serialize-javascript:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 138ms
+192 timing metavuln:calculate:security-advisory:serialize-javascript:1113686 Completed in 893ms
+193 timing metavuln:cache:put:security-advisory:serialize-javascript:y5ht5IaVIMjpwL0IZGKIrAJO+O1KQhhG2+VGCBx2lcZuGkhWWkccmfdEpDP4g3jX06lLdfGiDu1+ptdkafpN0Q== Completed in 136ms
+194 timing metavuln:calculate:security-advisory:serialize-javascript:1115723 Completed in 891ms
+195 http fetch GET 200 https://registry.npmjs.org/yaml 875ms (cache miss)
+196 timing metavuln:packument:yaml Completed in 879ms
+197 timing metavuln:load:security-advisory:yaml:1115555 Completed in 4ms
+198 http fetch GET 200 https://registry.npmjs.org/flatted 902ms (cache miss)
+199 timing metavuln:packument:flatted Completed in 905ms
+200 timing metavuln:load:security-advisory:flatted:1114526 Completed in 1ms
+201 timing metavuln:load:security-advisory:flatted:1115357 Completed in 1ms
+202 timing metavuln:cache:put:security-advisory:lodash:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 110ms
+203 timing metavuln:calculate:security-advisory:lodash:1112455 Completed in 906ms
+204 timing metavuln:cache:put:security-advisory:jsonpath:06NGFWwaXMLoVpjmWx85uziQ4b4vr8HIZact6AC7LfrnIDv5TPrN5W2gQiGeTWi1tczq4mc+pQNrr2O1+LBTrw== Completed in 144ms
+205 timing metavuln:calculate:security-advisory:jsonpath:1112974 Completed in 907ms
+206 timing metavuln:cache:put:security-advisory:jsonpath:yyIYTH6xXpvYH3XyhqmplRVkV54mz74f346ax0z7pRtuQ9a+N4oS0/1cBuhqIcPO/K78yrrlhiaYOPRWXkwgFw== Completed in 139ms
+207 timing metavuln:calculate:security-advisory:jsonpath:1114914 Completed in 906ms
+208 timing metavuln:cache:put:security-advisory:@eslint/plugin-kit:Egj35pPDD9KaAsUjRiWQATc9qSVsei0WPmPqc9DjkQ6BkvUq5FwZRzXKmN1T+9jCN25OCyk3XfG0up3sW7Hyow== Completed in 129ms
+209 timing metavuln:calculate:security-advisory:@eslint/plugin-kit:1106734 Completed in 909ms
+210 timing metavuln:cache:put:security-advisory:nth-check:u9kIbs88jjqPq0zHVBinwei/KZ5GCRRfUp85vuDQlT/Si01qI5XVVQOSRujFCbyFsnHqETob3CApPmYQZ74K2A== Completed in 125ms
+211 timing metavuln:calculate:security-advisory:nth-check:1095141 Completed in 914ms
+212 timing metavuln:cache:put:security-advisory:@tootallnate/once:Bij+qufwr7God+MYI0JIFJYEDFT3IlGllIhDaMb6DB6UZOYpGBBfXc1Jq59Wdg/M2NdGRUO2+zYnIEZHW42YDw== Completed in 122ms
+213 timing metavuln:calculate:security-advisory:@tootallnate/once:1113977 Completed in 899ms
+214 timing metavuln:cache:put:security-advisory:lodash:thshZSsl03tivWaq68PzU+tj1Rdgd6ZGN992B7QB+2oylByv6bvG8a/FXYANJwK5kybQ7+c0hg18JSj4gYikrg== Completed in 99ms
+215 timing metavuln:calculate:security-advisory:lodash:1115810 Completed in 908ms
+216 timing metavuln:cache:put:security-advisory:lodash:DNnxUw8Ep7p1YCAJl4A30HMQmsK3uaHxA5fhfuTpXJUBgCvmZbKGD7OWAcfQ2u+fc9lY6ap1BhHpARF9oEarxQ== Completed in 108ms
+217 timing metavuln:calculate:security-advisory:lodash:1115806 Completed in 908ms
+218 timing metavuln:cache:put:security-advisory:brace-expansion:kIHgu1L8zIy7pY0wp6wYzUm7tst3xTM2tiSYrstcGK/XsO7o4p6zyuUSjq93oH1dvU2tbEvlSW+gaNbGIbeudw== Completed in 93ms
+219 timing metavuln:calculate:security-advisory:brace-expansion:1115540 Completed in 919ms
+220 timing metavuln:cache:put:security-advisory:picomatch:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 86ms
+221 timing metavuln:calculate:security-advisory:picomatch:1115549 Completed in 908ms
+222 timing metavuln:cache:put:security-advisory:picomatch:2VXNT0aF/Oc+aljqzVZL+y7UYoRsun3f1sCqjauwt4R4X9DizyqvONZbNtH8U58EY1DnyPNR0Ul3cX6UkEWNqw== Completed in 83ms
+223 timing metavuln:calculate:security-advisory:picomatch:1115551 Completed in 907ms
+224 timing metavuln:cache:put:security-advisory:picomatch:H8EHkZXRRUdil3DyUl8tc8lCQUliQzjc5H5D4llqFojH152sBqO1suz3XiNiRQT++wJdWkgXe/zFc/Bbrrz6ng== Completed in 83ms
+225 timing metavuln:calculate:security-advisory:picomatch:1115552 Completed in 907ms
+226 timing metavuln:cache:put:security-advisory:picomatch:PpR3fLr2OHopA+LsAWF3etD15aOC+jSmDwUcp4VQCTrR40wKvI/IGhhNd2qAhozxRYiHGwb06lLJm+b8SMoG/w== Completed in 81ms
+227 timing metavuln:calculate:security-advisory:picomatch:1115554 Completed in 907ms
+228 timing metavuln:cache:put:security-advisory:brace-expansion:ZHzAtnciS42HIMtUGajCifTIrkCUkWb93u/V1lJEt9HzdJ+ypMofn/dKgSOaziPQj+WGAcGS7t7WdPUHJBz0LA== Completed in 96ms
+229 timing metavuln:calculate:security-advisory:brace-expansion:1115541 Completed in 923ms
+230 timing metavuln:cache:put:security-advisory:underscore:yWzlfSKcI+GhE5P7/Umi/YOfMoLbE1sZdNlzIoh93c2Yz24MhbRhrmsnFH+MjEUgR1rWKE+ZNBZHyM4OXs4zZA== Completed in 72ms
+231 timing metavuln:calculate:security-advisory:underscore:1113950 Completed in 908ms
+232 timing metavuln:cache:put:security-advisory:diff:y6urLmZ5WIp65PfxoAKmEoPXhVzx7Pj3jdDnZZBGvOS9IcLDOkuLcJFE3GWOl1++pTI6Ap+fQ3SYSR2DJcxFlQ== Completed in 67ms
+233 timing metavuln:calculate:security-advisory:diff:1112704 Completed in 926ms
+234 timing metavuln:cache:put:security-advisory:path-to-regexp:MgjHwCEvzlLz9p6+Yk8DdZLdAuprFRwJM/BcLFKUnsW5C1PzGCjbdvhfzdrEOsmCJB7eOyV5TvQe+zy4C++sJQ== Completed in 61ms
+235 timing metavuln:calculate:security-advisory:path-to-regexp:1115527 Completed in 913ms
+236 timing metavuln:cache:put:security-advisory:node-forge:RZMn4WSE8DkDTpH3Ooewnjaecy8LY0uszHTLK5je5KOXtHYUuD92dg4UgcwB1jh1BWI0j0asRwqbOenVyby/ZA== Completed in 58ms
+237 timing metavuln:calculate:security-advisory:node-forge:1115545 Completed in 915ms
+238 timing metavuln:cache:put:security-advisory:node-forge:9gPnM0fC3ZtXNFjXCCX1sMog6poA45TgxvqtdwCBZHiHDYaqf2GoRTS/4emN29zu0OT3mEpGkJmO50PiMjTvcQ== Completed in 55ms
+239 timing metavuln:calculate:security-advisory:node-forge:1115546 Completed in 914ms
+240 timing metavuln:cache:put:security-advisory:node-forge:q1WohRunmlmMGJb/g0LtWLVFL0f3jk1XBFVXELhgogRkbruTOpWbBMdq6LFyUoYmxiTZu88oJHum3I7+Hi3G0g== Completed in 53ms
+241 timing metavuln:calculate:security-advisory:node-forge:1115548 Completed in 914ms
+242 timing metavuln:cache:put:security-advisory:node-forge:UmKFds0CV9lYDo/WGrGUGTGL97yMWV8uMzk45ZpEt7FaAMyUSwFIGsuyN/s3mNxruMAQM90fGVl/Nmgv0s64Fg== Completed in 50ms
+243 timing metavuln:calculate:security-advisory:node-forge:1115612 Completed in 914ms
+244 http fetch GET 200 https://registry.npmjs.org/svgo 926ms (cache miss)
+245 timing metavuln:packument:svgo Completed in 930ms
+246 timing metavuln:load:security-advisory:svgo:1114152 Completed in 3ms
+247 timing metavuln:cache:put:security-advisory:flatted:oa7V2KnuHnLCPcrXFvcQLRAa1NASGJm9yZ+B92xpfwxan7PZyVrZjYAHt6LB51PFfA2mM8KGE+VHR+U5X/2uZw== Completed in 36ms
+248 timing metavuln:calculate:security-advisory:flatted:1114526 Completed in 942ms
+249 timing metavuln:cache:put:security-advisory:flatted:uMG/3R828PE31LVzr7SnM2pFAXessH3XoRtonZYiGJtZfR5a//VWhmdMxy/RepstCydCDFxkci7fqEuzEvhnAA== Completed in 35ms
+250 timing metavuln:calculate:security-advisory:flatted:1115357 Completed in 941ms
+251 timing metavuln:cache:put:security-advisory:yaml:O6zOK1Cn9/3FZISL60o6/SOMQkiOfzmZ3FIQSh8ciqQQ3pt7Wl9H9Q/gRJuFGa9hM9N+9vhsYsf7hziTGiJueg== Completed in 47ms
+252 timing metavuln:calculate:security-advisory:yaml:1115555 Completed in 930ms
+253 http fetch GET 200 https://registry.npmjs.org/qs 946ms (cache miss)
+254 timing metavuln:packument:qs Completed in 950ms
+255 timing metavuln:load:security-advisory:qs:1113161 Completed in 3ms
+256 timing metavuln:load:security-advisory:qs:1113719 Completed in 3ms
+257 http fetch GET 200 https://registry.npmjs.org/webpack-dev-server 947ms (cache miss)
+258 timing metavuln:packument:webpack-dev-server Completed in 959ms
+259 timing metavuln:load:security-advisory:webpack-dev-server:1108429 Completed in 8ms
+260 timing metavuln:load:security-advisory:webpack-dev-server:1108430 Completed in 7ms
+261 http fetch GET 200 https://registry.npmjs.org/axios 991ms (cache miss)
+262 timing metavuln:packument:axios Completed in 997ms
+263 timing metavuln:load:security-advisory:axios:1113275 Completed in 3ms
+264 timing metavuln:cache:put:security-advisory:svgo:RQHcl6wg87UpAUZ17mmLaPbCDlkDk1i66EPwiyZfLkY7PjluT6UrbKDViEsQBOupoTQQReMpAPNAvSqQiUYBYg== Completed in 73ms
+265 timing metavuln:calculate:security-advisory:svgo:1114152 Completed in 1007ms
+266 http fetch GET 200 https://registry.npmjs.org/minimatch 1011ms (cache miss)
+267 timing metavuln:packument:minimatch Completed in 1013ms
+268 timing metavuln:load:security-advisory:minimatch:1113459 Completed in 3ms
+269 timing metavuln:load:security-advisory:minimatch:1113461 Completed in 10ms
+270 timing metavuln:load:security-advisory:minimatch:1113538 Completed in 3ms
+271 timing metavuln:load:security-advisory:minimatch:1113540 Completed in 4ms
+272 timing metavuln:load:security-advisory:minimatch:1113546 Completed in 8ms
+273 timing metavuln:load:security-advisory:minimatch:1113548 Completed in 8ms
+274 timing metavuln:cache:put:security-advisory:qs:vVSN+MRVpdux32gCUfPGidHUGmS/0G5Ziwtmb1YXw3NARw1r47LtySeR7yFf/LZ4sKzi41443WWDDZzPHuCh9g== Completed in 107ms
+275 timing metavuln:calculate:security-advisory:qs:1113161 Completed in 1060ms
+276 timing metavuln:cache:put:security-advisory:webpack-dev-server:yP0eofjyCSGBGig9V2ksikLHanf9FiRj/y6qukhBHpjfeatUFYRDDW6sV3UtsjRX4tLaTQqPo8iSnKeg90n2UA== Completed in 79ms
+277 timing metavuln:calculate:security-advisory:webpack-dev-server:1108430 Completed in 1052ms
+278 timing metavuln:cache:put:security-advisory:qs:iChjlXxtVMTpyXsUse674XoeCayLW4gF6rE7sQcXvHRFegwpM44fUr9Eqlmsmu+S9udu9w9eZmpzcAcyiUJMIQ== Completed in 109ms
+279 timing metavuln:calculate:security-advisory:qs:1113719 Completed in 1066ms
+280 http fetch GET 200 https://registry.npmjs.org/ajv 1071ms (cache miss)
+281 timing metavuln:packument:ajv Completed in 1086ms
+282 timing metavuln:load:security-advisory:ajv:1113714 Completed in 13ms
+283 timing metavuln:load:security-advisory:ajv:1113715 Completed in 13ms
+284 timing metavuln:cache:put:security-advisory:webpack-dev-server:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 136ms
+285 timing metavuln:calculate:security-advisory:webpack-dev-server:1108429 Completed in 1103ms
+286 timing metavuln:cache:put:security-advisory:axios:XlbxCi8sLnSl8m9PvHspUcR543OMkXOxB/jXGngj0YRh02/JFR8R1cLnsolnjD+cXz1ZxpGhsdG+q3G+wJV9ZQ== Completed in 117ms
+287 timing metavuln:calculate:security-advisory:axios:1113275 Completed in 1117ms
+288 http fetch GET 200 https://registry.npmjs.org/postcss 1122ms (cache miss)
+289 timing metavuln:packument:postcss Completed in 1127ms
+290 timing metavuln:load:security-advisory:postcss:1109574 Completed in 4ms
+291 timing metavuln:cache:put:security-advisory:minimatch:/utMkAt3a6jSPsaWIJ1J7tAb7G+ccGxNsymbhFTVWOMIyhRZOJ9QR0zn1SNtejrdUO5fsO4RDJKDMI6C5/bkuw== Completed in 110ms
+292 timing metavuln:calculate:security-advisory:minimatch:1113461 Completed in 1137ms
+293 timing metavuln:cache:put:security-advisory:minimatch:kx7kRjUmjSYmgQBpfsU82Na4xORZqvqpRRSlOyPLadasPBl0YfFJCjIETC00BG7Gd2omQLizgz8/GnnE/hk+Jw== Completed in 106ms
+294 timing metavuln:calculate:security-advisory:minimatch:1113538 Completed in 1136ms
+295 timing metavuln:cache:put:security-advisory:minimatch:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 122ms
+296 timing metavuln:calculate:security-advisory:minimatch:1113459 Completed in 1139ms
+297 timing metavuln:cache:put:security-advisory:minimatch:txOieOIAfgHfBPiN09+pYAjPLRzgUOz3D3illtf9vTzeqs41QJZjfj5jVXCi/3ICpBX0YlJi/ghdWSjCJwNtwA== Completed in 104ms
+298 timing metavuln:calculate:security-advisory:minimatch:1113540 Completed in 1138ms
+299 timing metavuln:cache:put:security-advisory:minimatch:tdaAHfWGUw/nl/W8ALWVH+LvG2E3gvo3P2FI/fVPxm3aZteLxWMOEuk/9iDk5O0/cZN/GRXnabt/mW/bfUoL/g== Completed in 97ms
+300 timing metavuln:calculate:security-advisory:minimatch:1113546 Completed in 1139ms
+301 timing metavuln:cache:put:security-advisory:minimatch:d1vHbFmApmPZ8D7tU5wibuYDk+ODEPdqBqmhQYykwFs/yMixetMkwY01zYVdWNOsg0NvkvSTlNgJ2ddzclruSA== Completed in 89ms
+302 timing metavuln:calculate:security-advisory:minimatch:1113548 Completed in 1139ms
+303 timing metavuln:cache:put:security-advisory:ajv:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 49ms
+304 timing metavuln:calculate:security-advisory:ajv:1113714 Completed in 1148ms
+305 timing metavuln:cache:put:security-advisory:ajv:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 36ms
+306 timing metavuln:calculate:security-advisory:ajv:1113715 Completed in 1148ms
+307 timing metavuln:cache:put:security-advisory:postcss:pZ69Xb3tfNSOA/KlJDj+8Cx7G0j59bY38zmapGNdCJ0u5VdynmLT/0MdsmZxOtDHZyb9hFEUJ8quNSnDMJvqRA== Completed in 11ms
+308 timing metavuln:calculate:security-advisory:postcss:1109574 Completed in 1145ms
+309 http fetch GET 200 https://registry.npmjs.org/react-router 1164ms (cache miss)
+310 timing metavuln:packument:react-router Completed in 1179ms
+311 timing metavuln:load:security-advisory:react-router:1112051 Completed in 41ms
+312 timing metavuln:load:security-advisory:react-router:1112053 Completed in 43ms
+313 timing metavuln:load:security-advisory:react-router:1112055 Completed in 41ms
+314 timing metavuln:cache:put:security-advisory:react-router:LL/m6KQnMVH198UOSw04JpHxqJ4/ZhjExD0c/Huo6Fmskdm1ZfZJ879lKoThHmVkLX7jfV+Xn5a2Bn2h7bM+tA== Completed in 105ms
+315 timing metavuln:calculate:security-advisory:react-router:1112051 Completed in 1325ms
+316 timing metavuln:cache:put:security-advisory:react-router:Z9ZnMZhMs0kkH/J3t/aL9QpwBSy8b6dTtbtupm3zIrvaseE+irLNZ4Pa30rdDlBAc09uHOmHFWlVqwKYy8XZ8Q== Completed in 61ms
+317 timing metavuln:calculate:security-advisory:react-router:1112053 Completed in 1325ms
+318 timing metavuln:cache:put:security-advisory:react-router:JQUxU4wfOFAgKcnwmW+VMHdSzrKtv3xFyRyeKOWIi8jb9f6KqlT18ypY6lB4pR1CnYS27i1LfUrCoeILoBuC1A== Completed in 18ms
+319 timing metavuln:calculate:security-advisory:react-router:1112055 Completed in 1326ms
+320 http fetch GET 200 https://registry.npmjs.org/rollup 1348ms (cache miss)
+321 timing metavuln:packument:rollup Completed in 1381ms
+322 timing metavuln:load:security-advisory:rollup:1113517 Completed in 24ms
+323 timing metavuln:cache:put:security-advisory:rollup:wvI6OK0UYkdu1ie+OgqGl1Ts6uqRHKmJvpy+9hLlTsneMQcWx9C1Ka+m19thxOafs1fMQMcb0kVjFL6LgUpdgg== Completed in 81ms
+324 timing metavuln:calculate:security-advisory:rollup:1113517 Completed in 1487ms
+325 timing metavuln:cache:get:security-advisory:css-minimizer-webpack-plugin:3IDyNCJ7lAU8evvQtAT6KkzWd1WG6hPQnzTICpmFFsj+NcXLcxwxjKBm+ESeKBg6SxsmbxIOt7wBvNlCtkNh1g== Completed in 37ms
+326 timing metavuln:cache:get:security-advisory:terser-webpack-plugin:329sgNMopuugPFiEvSVitHHehdTr5nHB47XwDe3JfAo+J6Nc9SQhgI2F9XPbnv2SVTzEoWYsaJ8lBj3HmQYXeg== Completed in 32ms
+327 timing metavuln:cache:get:security-advisory:rollup-plugin-terser:a26GZag+KyrVZ3LK2nTzSerB+g1AaEomAsJszgvXFqBM53J4So8R4i3ZSxSoEeT2dRU8bZxEWnWHL4FyRZBZDQ== Completed in 26ms
+328 http fetch GET 200 https://registry.npmjs.org/rollup-plugin-terser 58ms (cache miss)
+329 timing metavuln:packument:rollup-plugin-terser Completed in 65ms
+330 timing metavuln:load:security-advisory:rollup-plugin-terser:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 5ms
+331 http fetch GET 200 https://registry.npmjs.org/css-minimizer-webpack-plugin 81ms (cache miss)
+332 timing metavuln:packument:css-minimizer-webpack-plugin Completed in 89ms
+333 timing metavuln:load:security-advisory:css-minimizer-webpack-plugin:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 3ms
+334 timing metavuln:cache:put:security-advisory:css-minimizer-webpack-plugin:3IDyNCJ7lAU8evvQtAT6KkzWd1WG6hPQnzTICpmFFsj+NcXLcxwxjKBm+ESeKBg6SxsmbxIOt7wBvNlCtkNh1g== Completed in 4ms
+335 timing metavuln:calculate:security-advisory:css-minimizer-webpack-plugin:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 97ms
+336 timing metavuln:cache:put:security-advisory:rollup-plugin-terser:a26GZag+KyrVZ3LK2nTzSerB+g1AaEomAsJszgvXFqBM53J4So8R4i3ZSxSoEeT2dRU8bZxEWnWHL4FyRZBZDQ== Completed in 10ms
+337 timing metavuln:calculate:security-advisory:rollup-plugin-terser:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 84ms
+338 http fetch GET 200 https://registry.npmjs.org/terser-webpack-plugin 85ms (cache miss)
+339 timing metavuln:packument:terser-webpack-plugin Completed in 94ms
+340 timing metavuln:load:security-advisory:terser-webpack-plugin:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 7ms
+341 timing metavuln:cache:put:security-advisory:terser-webpack-plugin:329sgNMopuugPFiEvSVitHHehdTr5nHB47XwDe3JfAo+J6Nc9SQhgI2F9XPbnv2SVTzEoWYsaJ8lBj3HmQYXeg== Completed in 1ms
+342 timing metavuln:calculate:security-advisory:terser-webpack-plugin:VNhzhjSQJJPSfVWQUXMpEy6hsW23faurQllLlGbSJ7QrUHjncb9PKDTQYw8APRVBzMug+7YJc5EWXV6SYvPIiw== Completed in 104ms
+343 timing metavuln:cache:get:security-advisory:eslint:6kRX7Aokk76Jx6XoOHiMSU8BTR90SQMK5AZjmt7HFdN87a8DFzzjuJwsTWoA1xHp5ATdta4R7ud3Xw2YczLZlA== Completed in 4ms
+344 timing metavuln:cache:get:security-advisory:schema-utils:vlNV1ObVfukgjaciZvL6tO81wrIqbupJy3JWyMpfVe/qCIyWAVHkVJWWQRgYkBk00jAcxPQ8I4FgEcesSO9D+Q== Completed in 3ms
+345 timing metavuln:cache:get:security-advisory:@eslint/eslintrc:aTNWJFSkw5DS4SB2nZgnaAFFdAXCgYakUu7Vnu0VAj0AclpVyjznKIgNeS8Irm+NcHSORmoypttmDbChxemxqA== Completed in 2ms
+346 http fetch GET 200 https://registry.npmjs.org/schema-utils 23ms (cache miss)
+347 timing metavuln:packument:schema-utils Completed in 26ms
+348 timing metavuln:load:security-advisory:schema-utils:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 32ms
+349 timing metavuln:cache:put:security-advisory:schema-utils:vlNV1ObVfukgjaciZvL6tO81wrIqbupJy3JWyMpfVe/qCIyWAVHkVJWWQRgYkBk00jAcxPQ8I4FgEcesSO9D+Q== Completed in 20ms
+350 timing metavuln:calculate:security-advisory:schema-utils:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 78ms
+351 http fetch GET 200 https://registry.npmjs.org/@eslint%2feslintrc 77ms (cache miss)
+352 timing metavuln:packument:@eslint/eslintrc Completed in 79ms
+353 timing metavuln:load:security-advisory:@eslint/eslintrc:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 2ms
+354 timing metavuln:cache:put:security-advisory:@eslint/eslintrc:aTNWJFSkw5DS4SB2nZgnaAFFdAXCgYakUu7Vnu0VAj0AclpVyjznKIgNeS8Irm+NcHSORmoypttmDbChxemxqA== Completed in 4ms
+355 timing metavuln:calculate:security-advisory:@eslint/eslintrc:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 86ms
+356 http fetch GET 200 https://registry.npmjs.org/eslint 96ms (cache miss)
+357 timing metavuln:packument:eslint Completed in 115ms
+358 timing metavuln:load:security-advisory:eslint:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 24ms
+359 timing metavuln:cache:put:security-advisory:eslint:6kRX7Aokk76Jx6XoOHiMSU8BTR90SQMK5AZjmt7HFdN87a8DFzzjuJwsTWoA1xHp5ATdta4R7ud3Xw2YczLZlA== Completed in 14ms
+360 timing metavuln:calculate:security-advisory:eslint:u4HOZ0QFYFTDLqnZ5TPSC8VEvP+HMuGcZACJuTqG8bm/gunrgkQwsiiH2pbF9tNIl45RK0sW2ccPzEojb1k0xQ== Completed in 153ms
+361 timing metavuln:cache:get:security-advisory:workbox-build:K7iqOEM7VFkbcx6k8gVSE2YinIIiCmWFa0NbUoGmQ8Dan6S4gQKH+fhZsOQ8KhVUAnv46+uZPxynI8gpEC7qGg== Completed in 3ms
+362 timing metavuln:cache:get:security-advisory:schema-utils:jeD++QW3RmuXUj4724QcitSOqXm1y5wbrmfm8CQ+ksMJQx9x5aXXN4+FC6sDGla6lZbT/KpvddsLwTCnkcqp7w== Completed in 2ms
+363 timing metavuln:load:security-advisory:schema-utils:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 12ms
+364 timing metavuln:cache:get:security-advisory:ajv-formats:FvZpb7jSNyyWiQIVPGitnU868Mo9VzJTfWeYAHvgwc94UdQjyn/4YC1QV41UK3biKRAfI35CyKmFL3IDemDaKQ== Completed in 14ms
+365 timing metavuln:cache:put:security-advisory:schema-utils:jeD++QW3RmuXUj4724QcitSOqXm1y5wbrmfm8CQ+ksMJQx9x5aXXN4+FC6sDGla6lZbT/KpvddsLwTCnkcqp7w== Completed in 5ms
+366 timing metavuln:calculate:security-advisory:schema-utils:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 20ms
+367 http fetch GET 200 https://registry.npmjs.org/ajv-formats 49ms (cache miss)
+368 timing metavuln:packument:ajv-formats Completed in 50ms
+369 timing metavuln:load:security-advisory:ajv-formats:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 13ms
+370 http fetch GET 200 https://registry.npmjs.org/workbox-build 69ms (cache miss)
+371 timing metavuln:packument:workbox-build Completed in 73ms
+372 timing metavuln:load:security-advisory:workbox-build:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 4ms
+373 timing metavuln:cache:put:security-advisory:ajv-formats:FvZpb7jSNyyWiQIVPGitnU868Mo9VzJTfWeYAHvgwc94UdQjyn/4YC1QV41UK3biKRAfI35CyKmFL3IDemDaKQ== Completed in 12ms
+374 timing metavuln:calculate:security-advisory:ajv-formats:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 76ms
+375 timing metavuln:cache:put:security-advisory:workbox-build:K7iqOEM7VFkbcx6k8gVSE2YinIIiCmWFa0NbUoGmQ8Dan6S4gQKH+fhZsOQ8KhVUAnv46+uZPxynI8gpEC7qGg== Completed in 2ms
+376 timing metavuln:calculate:security-advisory:workbox-build:URErmxoyazZWR5lFcXpgTkGsbkrUBDlzD8W6txjBw2wZoOC7oHjHFfCrRr/VnGeJvbyUY9E2jxrL8p2XbwfP8g== Completed in 79ms
+377 timing metavuln:cache:get:security-advisory:ts-node:5DJTU60cfm7/Yx/iy0uBOtTqRhfJRM6oh06QIGReMjOaUjCw9qN3oHGKjg2ezm25yVX9wIRu/VrO76LBWcsHKg== Completed in 2ms
+378 http fetch GET 200 https://registry.npmjs.org/ts-node 30ms (cache miss)
+379 timing metavuln:packument:ts-node Completed in 35ms
+380 timing metavuln:load:security-advisory:ts-node:y6urLmZ5WIp65PfxoAKmEoPXhVzx7Pj3jdDnZZBGvOS9IcLDOkuLcJFE3GWOl1++pTI6Ap+fQ3SYSR2DJcxFlQ== Completed in 3ms
+381 timing metavuln:cache:put:security-advisory:ts-node:5DJTU60cfm7/Yx/iy0uBOtTqRhfJRM6oh06QIGReMjOaUjCw9qN3oHGKjg2ezm25yVX9wIRu/VrO76LBWcsHKg== Completed in 1ms
+382 timing metavuln:calculate:security-advisory:ts-node:y6urLmZ5WIp65PfxoAKmEoPXhVzx7Pj3jdDnZZBGvOS9IcLDOkuLcJFE3GWOl1++pTI6Ap+fQ3SYSR2DJcxFlQ== Completed in 39ms
+383 timing metavuln:cache:get:security-advisory:minimatch:/0Er43jAJYtedmFf28LczeYNpugHuL8c0lEtKZQ3iahaosdPvdPdhmr9lB0BwJr6iZu9ORb4I2CUoET1WHhyuA== Completed in 0ms
+384 timing metavuln:load:security-advisory:minimatch:kIHgu1L8zIy7pY0wp6wYzUm7tst3xTM2tiSYrstcGK/XsO7o4p6zyuUSjq93oH1dvU2tbEvlSW+gaNbGIbeudw== Completed in 4ms
+385 timing metavuln:cache:put:security-advisory:minimatch:/0Er43jAJYtedmFf28LczeYNpugHuL8c0lEtKZQ3iahaosdPvdPdhmr9lB0BwJr6iZu9ORb4I2CUoET1WHhyuA== Completed in 2ms
+386 timing metavuln:calculate:security-advisory:minimatch:kIHgu1L8zIy7pY0wp6wYzUm7tst3xTM2tiSYrstcGK/XsO7o4p6zyuUSjq93oH1dvU2tbEvlSW+gaNbGIbeudw== Completed in 7ms
+387 timing metavuln:cache:get:security-advisory:minimatch:G8h2793WCaVrMJUTXYF+s/K/iqdP0PDQt0yKUJtmg/XbDK6SQxL7agMLArisp38w7hSPG6F5ZmCtVLXcd2IZLA== Completed in 0ms
+388 timing metavuln:load:security-advisory:minimatch:ZHzAtnciS42HIMtUGajCifTIrkCUkWb93u/V1lJEt9HzdJ+ypMofn/dKgSOaziPQj+WGAcGS7t7WdPUHJBz0LA== Completed in 4ms
+389 timing metavuln:cache:put:security-advisory:minimatch:G8h2793WCaVrMJUTXYF+s/K/iqdP0PDQt0yKUJtmg/XbDK6SQxL7agMLArisp38w7hSPG6F5ZmCtVLXcd2IZLA== Completed in 2ms
+390 timing metavuln:calculate:security-advisory:minimatch:ZHzAtnciS42HIMtUGajCifTIrkCUkWb93u/V1lJEt9HzdJ+ypMofn/dKgSOaziPQj+WGAcGS7t7WdPUHJBz0LA== Completed in 6ms
+391 timing metavuln:cache:get:security-advisory:eslint:ev5azc2U50vUYTqLo2/jaU7l8ps6Yvlqzkyp5OLr37QKqPK3+eCnjR+sureWWgBbnj1subBH7GupBmACDEZ2Mw== Completed in 14ms
+392 timing metavuln:load:security-advisory:eslint:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 19ms
+393 timing metavuln:cache:get:security-advisory:eslint-plugin-jsx-a11y:RtgHjCgVzpv029UPVeGeA/VS7k3WzTUYqb/paVAiHY2UEeEu/m77je8ENYSBlIadj27r2b50iAFdfzYLCnL4qw== Completed in 33ms
+394 timing metavuln:cache:get:security-advisory:eslint-plugin-react:ASpc1+KToSyZ7evZYtShB6v7xJLg5tKSOSOILhUSqa3j444Rajec2TGD8vjtOZknBlH2V0wlB2kiBJoAUgLxaQ== Completed in 32ms
+395 timing metavuln:cache:get:security-advisory:eslint-plugin-import:8kV5Y/kp5eDWHoCxaxP2GpSM+URcZdaiGzBLqLCUL1aFnqNJYOG1MA8HRImPYwbeSnjoD4UdCemYrgpPgqe0nQ== Completed in 32ms
+396 timing metavuln:cache:get:security-advisory:fork-ts-checker-webpack-plugin:SpaqEsdAzLkLr7JYrEffVqsw8IFXSdf/SGiXi9ZDiLrkKS01FgR/Tk9gD5NgluQsiFLtKY0XNmBmyKH/Yl00+w== Completed in 31ms
+397 timing metavuln:cache:get:security-advisory:glob:SiaR+x876RZ4PrtFfgITl2I3eRZNkCbXOr2JdOKzsfFOqrFtyoEMmqMabD5D9LbuunJXr2ioG0JXsVQhURvrcw== Completed in 30ms
+398 timing metavuln:cache:get:security-advisory:recursive-readdir:7MiTJWO62axLSgPrUtSYBEtSBkE+0uVq8SWhOCZIFnfMlhX+HVzk+tshSnj5YA/vr8hSxrWoYQ55RwQcKhjrzA== Completed in 27ms
+399 timing metavuln:cache:get:security-advisory:@eslint/config-array:iswiKp5um/RTDbRwoLwTd6GOZwXgC1BLG6b1m/LIkBZsuw7EY4rvdz8xyhDm8cJ03tRn/L6ikTK/1eH08Dntjg== Completed in 26ms
+400 timing metavuln:cache:get:security-advisory:@eslint/eslintrc:ekjU9xvLMIGZ60VAS3cJiXhpLVygLLVhrX5j5gbU96muSnaowg56B//Z2ieRbqnSyEhXO09OAWrrIfGViIVogQ== Completed in 25ms
+401 timing metavuln:load:security-advisory:@eslint/eslintrc:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 1ms
+402 timing metavuln:cache:get:security-advisory:@humanwhocodes/config-array:Tk7QyZJ/5FJIVNFvkr1kqYAW2HdFmlGmqor9USZiENZhVXh0kmlTve1snlA6YKmRt6Vc/ua7GMSY9wOQLaXfEQ== Completed in 27ms
+403 timing metavuln:cache:get:security-advisory:test-exclude:De4LSt7GFd/3aSdpF9X0QBXe74F5SOyZn84x+XzVHWPULZ2n4LHZiiFowGX/Gy/2DxKjKrSmy5eilhUTqfLeXA== Completed in 26ms
+404 timing metavuln:cache:put:security-advisory:eslint:ev5azc2U50vUYTqLo2/jaU7l8ps6Yvlqzkyp5OLr37QKqPK3+eCnjR+sureWWgBbnj1subBH7GupBmACDEZ2Mw== Completed in 12ms
+405 timing metavuln:calculate:security-advisory:eslint:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 45ms
+406 timing metavuln:cache:put:security-advisory:@eslint/eslintrc:ekjU9xvLMIGZ60VAS3cJiXhpLVygLLVhrX5j5gbU96muSnaowg56B//Z2ieRbqnSyEhXO09OAWrrIfGViIVogQ== Completed in 10ms
+407 timing metavuln:calculate:security-advisory:@eslint/eslintrc:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 36ms
+408 http fetch GET 200 https://registry.npmjs.org/@eslint%2fconfig-array 116ms (cache miss)
+409 timing metavuln:packument:@eslint/config-array Completed in 118ms
+410 timing metavuln:load:security-advisory:@eslint/config-array:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 2ms
+411 http fetch GET 200 https://registry.npmjs.org/recursive-readdir 125ms (cache miss)
+412 timing metavuln:packument:recursive-readdir Completed in 126ms
+413 timing metavuln:load:security-advisory:recursive-readdir:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 6ms
+414 http fetch GET 200 https://registry.npmjs.org/@humanwhocodes%2fconfig-array 136ms (cache miss)
+415 timing metavuln:packument:@humanwhocodes/config-array Completed in 138ms
+416 timing metavuln:load:security-advisory:@humanwhocodes/config-array:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 3ms
+417 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-jsx-a11y 149ms (cache miss)
+418 timing metavuln:packument:eslint-plugin-jsx-a11y Completed in 157ms
+419 timing metavuln:load:security-advisory:eslint-plugin-jsx-a11y:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 2ms
+420 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-import 174ms (cache miss)
+421 timing metavuln:packument:eslint-plugin-import Completed in 185ms
+422 timing metavuln:load:security-advisory:eslint-plugin-import:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 4ms
+423 timing metavuln:cache:put:security-advisory:@eslint/config-array:iswiKp5um/RTDbRwoLwTd6GOZwXgC1BLG6b1m/LIkBZsuw7EY4rvdz8xyhDm8cJ03tRn/L6ikTK/1eH08Dntjg== Completed in 67ms
+424 timing metavuln:calculate:security-advisory:@eslint/config-array:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 187ms
+425 http fetch GET 200 https://registry.npmjs.org/test-exclude 186ms (cache miss)
+426 timing metavuln:packument:test-exclude Completed in 187ms
+427 timing metavuln:load:security-advisory:test-exclude:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 4ms
+428 timing metavuln:cache:put:security-advisory:recursive-readdir:7MiTJWO62axLSgPrUtSYBEtSBkE+0uVq8SWhOCZIFnfMlhX+HVzk+tshSnj5YA/vr8hSxrWoYQ55RwQcKhjrzA== Completed in 63ms
+429 timing metavuln:calculate:security-advisory:recursive-readdir:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 195ms
+430 timing metavuln:cache:put:security-advisory:@humanwhocodes/config-array:Tk7QyZJ/5FJIVNFvkr1kqYAW2HdFmlGmqor9USZiENZhVXh0kmlTve1snlA6YKmRt6Vc/ua7GMSY9wOQLaXfEQ== Completed in 60ms
+431 timing metavuln:calculate:security-advisory:@humanwhocodes/config-array:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 201ms
+432 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react 208ms (cache miss)
+433 timing metavuln:packument:eslint-plugin-react Completed in 214ms
+434 timing metavuln:load:security-advisory:eslint-plugin-react:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 3ms
+435 timing metavuln:cache:put:security-advisory:eslint-plugin-jsx-a11y:RtgHjCgVzpv029UPVeGeA/VS7k3WzTUYqb/paVAiHY2UEeEu/m77je8ENYSBlIadj27r2b50iAFdfzYLCnL4qw== Completed in 61ms
+436 timing metavuln:calculate:security-advisory:eslint-plugin-jsx-a11y:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 220ms
+437 http fetch GET 200 https://registry.npmjs.org/glob 214ms (cache miss)
+438 timing metavuln:packument:glob Completed in 219ms
+439 timing metavuln:load:security-advisory:glob:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 15ms
+440 timing metavuln:cache:put:security-advisory:eslint-plugin-import:8kV5Y/kp5eDWHoCxaxP2GpSM+URcZdaiGzBLqLCUL1aFnqNJYOG1MA8HRImPYwbeSnjoD4UdCemYrgpPgqe0nQ== Completed in 48ms
+441 timing metavuln:calculate:security-advisory:eslint-plugin-import:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 239ms
+442 timing metavuln:cache:put:security-advisory:test-exclude:De4LSt7GFd/3aSdpF9X0QBXe74F5SOyZn84x+XzVHWPULZ2n4LHZiiFowGX/Gy/2DxKjKrSmy5eilhUTqfLeXA== Completed in 40ms
+443 timing metavuln:calculate:security-advisory:test-exclude:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 232ms
+444 timing metavuln:cache:put:security-advisory:eslint-plugin-react:ASpc1+KToSyZ7evZYtShB6v7xJLg5tKSOSOILhUSqa3j444Rajec2TGD8vjtOZknBlH2V0wlB2kiBJoAUgLxaQ== Completed in 25ms
+445 timing metavuln:calculate:security-advisory:eslint-plugin-react:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 242ms
+446 timing metavuln:cache:put:security-advisory:glob:SiaR+x876RZ4PrtFfgITl2I3eRZNkCbXOr2JdOKzsfFOqrFtyoEMmqMabD5D9LbuunJXr2ioG0JXsVQhURvrcw== Completed in 5ms
+447 timing metavuln:calculate:security-advisory:glob:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 239ms
+448 http fetch GET 200 https://registry.npmjs.org/fork-ts-checker-webpack-plugin 239ms (cache miss)
+449 timing metavuln:packument:fork-ts-checker-webpack-plugin Completed in 249ms
+450 timing metavuln:load:security-advisory:fork-ts-checker-webpack-plugin:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 4ms
+451 timing metavuln:cache:put:security-advisory:fork-ts-checker-webpack-plugin:SpaqEsdAzLkLr7JYrEffVqsw8IFXSdf/SGiXi9ZDiLrkKS01FgR/Tk9gD5NgluQsiFLtKY0XNmBmyKH/Yl00+w== Completed in 2ms
+452 timing metavuln:calculate:security-advisory:fork-ts-checker-webpack-plugin:V/3cIcyAQcG1bwuH0e0PI9Qt5WRtbvb/WOz2mBxAfNzXf+Dvs9G1X05eHjnPq2b0TJY4zXXpqhCAkRAipgk3iQ== Completed in 255ms
+453 timing metavuln:cache:get:security-advisory:filelist:wACxqOO7ntdmhScIZZ9rRrwqpXRxZATBBQuznuwL9f2V1R9hAWOBkbth1i5Q1kd8kHvso9W1VzlWtD5R26MDVw== Completed in 1ms
+454 http fetch GET 200 https://registry.npmjs.org/filelist 28ms (cache miss)
+455 timing metavuln:packument:filelist Completed in 30ms
+456 timing metavuln:load:security-advisory:filelist:/utMkAt3a6jSPsaWIJ1J7tAb7G+ccGxNsymbhFTVWOMIyhRZOJ9QR0zn1SNtejrdUO5fsO4RDJKDMI6C5/bkuw== Completed in 1ms
+457 timing metavuln:cache:put:security-advisory:filelist:wACxqOO7ntdmhScIZZ9rRrwqpXRxZATBBQuznuwL9f2V1R9hAWOBkbth1i5Q1kd8kHvso9W1VzlWtD5R26MDVw== Completed in 2ms
+458 timing metavuln:calculate:security-advisory:filelist:/utMkAt3a6jSPsaWIJ1J7tAb7G+ccGxNsymbhFTVWOMIyhRZOJ9QR0zn1SNtejrdUO5fsO4RDJKDMI6C5/bkuw== Completed in 34ms
+459 timing metavuln:cache:get:security-advisory:flat-cache:JhiW4rt37xHiozZ7KHa24qUwDKaqeEmfEKkkfEIx/3FvJpogNevZOLgbh2yXpecOg6mIB2Ykrg7bF88g6uOdtQ== Completed in 2ms
+460 http fetch GET 200 https://registry.npmjs.org/flat-cache 34ms (cache miss)
+461 timing metavuln:packument:flat-cache Completed in 36ms
+462 timing metavuln:load:security-advisory:flat-cache:oa7V2KnuHnLCPcrXFvcQLRAa1NASGJm9yZ+B92xpfwxan7PZyVrZjYAHt6LB51PFfA2mM8KGE+VHR+U5X/2uZw== Completed in 3ms
+463 timing metavuln:cache:put:security-advisory:flat-cache:JhiW4rt37xHiozZ7KHa24qUwDKaqeEmfEKkkfEIx/3FvJpogNevZOLgbh2yXpecOg6mIB2Ykrg7bF88g6uOdtQ== Completed in 5ms
+464 timing metavuln:calculate:security-advisory:flat-cache:oa7V2KnuHnLCPcrXFvcQLRAa1NASGJm9yZ+B92xpfwxan7PZyVrZjYAHt6LB51PFfA2mM8KGE+VHR+U5X/2uZw== Completed in 47ms
+465 timing metavuln:cache:get:security-advisory:css-select:SLFoDCntvPIX7nfh4g/iCe2/KeoLVy5CIo+Vtscwot4QJeqx55N/LgyavNwRLdiV5D/6y18tMpVEodIgf/9HMA== Completed in 1ms
+466 http fetch GET 200 https://registry.npmjs.org/css-select 34ms (cache miss)
+467 timing metavuln:packument:css-select Completed in 36ms
+468 timing metavuln:load:security-advisory:css-select:u9kIbs88jjqPq0zHVBinwei/KZ5GCRRfUp85vuDQlT/Si01qI5XVVQOSRujFCbyFsnHqETob3CApPmYQZ74K2A== Completed in 2ms
+469 timing metavuln:cache:put:security-advisory:css-select:SLFoDCntvPIX7nfh4g/iCe2/KeoLVy5CIo+Vtscwot4QJeqx55N/LgyavNwRLdiV5D/6y18tMpVEodIgf/9HMA== Completed in 1ms
+470 timing metavuln:calculate:security-advisory:css-select:u9kIbs88jjqPq0zHVBinwei/KZ5GCRRfUp85vuDQlT/Si01qI5XVVQOSRujFCbyFsnHqETob3CApPmYQZ74K2A== Completed in 39ms
+471 timing metavuln:cache:get:security-advisory:postcss-svgo:x13Io04+UypYzHX30ShUaeP6nL8mdXXW/8NJg1jEP9FlYdx+ldrkV5bCdfMZ8Gff0KdldTqnPVH2llZ9iZzoBA== Completed in 2ms
+472 http fetch GET 200 https://registry.npmjs.org/postcss-svgo 40ms (cache miss)
+473 timing metavuln:packument:postcss-svgo Completed in 43ms
+474 timing metavuln:load:security-advisory:postcss-svgo:RQHcl6wg87UpAUZ17mmLaPbCDlkDk1i66EPwiyZfLkY7PjluT6UrbKDViEsQBOupoTQQReMpAPNAvSqQiUYBYg== Completed in 7ms
+475 timing metavuln:cache:put:security-advisory:postcss-svgo:x13Io04+UypYzHX30ShUaeP6nL8mdXXW/8NJg1jEP9FlYdx+ldrkV5bCdfMZ8Gff0KdldTqnPVH2llZ9iZzoBA== Completed in 6ms
+476 timing metavuln:calculate:security-advisory:postcss-svgo:RQHcl6wg87UpAUZ17mmLaPbCDlkDk1i66EPwiyZfLkY7PjluT6UrbKDViEsQBOupoTQQReMpAPNAvSqQiUYBYg== Completed in 56ms
+477 timing metavuln:cache:get:security-advisory:body-parser:SVY1QJwUSfML2NehOGcSVstcXKS/eDua/5V2EUmKoUvvslju7nOUuG2U2s8Ab8JiwWLyYwOKkJuQtb6QCoInhg== Completed in 3ms
+478 timing metavuln:cache:get:security-advisory:express:Qxs0t5MAyfWkxZXrn5d46toL85dY/eYqwQswCjVN3ze7zcZExphuyuGvmDChb/mvSc6A1P848uOkCDpJiTx7sA== Completed in 2ms
+479 http fetch GET 200 https://registry.npmjs.org/body-parser 49ms (cache miss)
+480 timing metavuln:packument:body-parser Completed in 52ms
+481 timing metavuln:load:security-advisory:body-parser:vVSN+MRVpdux32gCUfPGidHUGmS/0G5Ziwtmb1YXw3NARw1r47LtySeR7yFf/LZ4sKzi41443WWDDZzPHuCh9g== Completed in 20ms
+482 timing metavuln:cache:put:security-advisory:body-parser:SVY1QJwUSfML2NehOGcSVstcXKS/eDua/5V2EUmKoUvvslju7nOUuG2U2s8Ab8JiwWLyYwOKkJuQtb6QCoInhg== Completed in 7ms
+483 timing metavuln:calculate:security-advisory:body-parser:vVSN+MRVpdux32gCUfPGidHUGmS/0G5Ziwtmb1YXw3NARw1r47LtySeR7yFf/LZ4sKzi41443WWDDZzPHuCh9g== Completed in 79ms
+484 http fetch GET 200 https://registry.npmjs.org/express 81ms (cache miss)
+485 timing metavuln:packument:express Completed in 89ms
+486 timing metavuln:load:security-advisory:express:vVSN+MRVpdux32gCUfPGidHUGmS/0G5Ziwtmb1YXw3NARw1r47LtySeR7yFf/LZ4sKzi41443WWDDZzPHuCh9g== Completed in 12ms
+487 timing metavuln:cache:put:security-advisory:express:Qxs0t5MAyfWkxZXrn5d46toL85dY/eYqwQswCjVN3ze7zcZExphuyuGvmDChb/mvSc6A1P848uOkCDpJiTx7sA== Completed in 6ms
+488 timing metavuln:calculate:security-advisory:express:vVSN+MRVpdux32gCUfPGidHUGmS/0G5Ziwtmb1YXw3NARw1r47LtySeR7yFf/LZ4sKzi41443WWDDZzPHuCh9g== Completed in 107ms
+489 timing metavuln:cache:get:security-advisory:react-router-dom:ngBAMbRWHk/2+e+qEAN9nDCxcjzbqZgkWlxZslUmZLdmbEiEEWEEuUISuL8Ewyyjmg7bESqSPIrG2Si5S7dOJA== Completed in 4ms
+490 http fetch GET 200 https://registry.npmjs.org/react-router-dom 57ms (cache miss)
+491 timing metavuln:packument:react-router-dom Completed in 70ms
+492 timing metavuln:load:security-advisory:react-router-dom:LL/m6KQnMVH198UOSw04JpHxqJ4/ZhjExD0c/Huo6Fmskdm1ZfZJ879lKoThHmVkLX7jfV+Xn5a2Bn2h7bM+tA== Completed in 600ms
+493 timing metavuln:cache:put:security-advisory:react-router-dom:ngBAMbRWHk/2+e+qEAN9nDCxcjzbqZgkWlxZslUmZLdmbEiEEWEEuUISuL8Ewyyjmg7bESqSPIrG2Si5S7dOJA== Completed in 3ms
+494 timing metavuln:calculate:security-advisory:react-router-dom:LL/m6KQnMVH198UOSw04JpHxqJ4/ZhjExD0c/Huo6Fmskdm1ZfZJ879lKoThHmVkLX7jfV+Xn5a2Bn2h7bM+tA== Completed in 673ms
+495 timing metavuln:cache:get:security-advisory:resolve-url-loader:S39XmxbppZe2nbvhpOm/FbCIvpvN83PMDprIvl5s2+Tf+1c/WpXmtRkih7Vbk68CtSIhUfvZwG4CbuOyJ6kjfA== Completed in 2ms
+496 http fetch GET 200 https://registry.npmjs.org/resolve-url-loader 30ms (cache miss)
+497 timing metavuln:packument:resolve-url-loader Completed in 32ms
+498 timing metavuln:load:security-advisory:resolve-url-loader:pZ69Xb3tfNSOA/KlJDj+8Cx7G0j59bY38zmapGNdCJ0u5VdynmLT/0MdsmZxOtDHZyb9hFEUJ8quNSnDMJvqRA== Completed in 11ms
+499 timing metavuln:cache:put:security-advisory:resolve-url-loader:S39XmxbppZe2nbvhpOm/FbCIvpvN83PMDprIvl5s2+Tf+1c/WpXmtRkih7Vbk68CtSIhUfvZwG4CbuOyJ6kjfA== Completed in 2ms
+500 timing metavuln:calculate:security-advisory:resolve-url-loader:pZ69Xb3tfNSOA/KlJDj+8Cx7G0j59bY38zmapGNdCJ0u5VdynmLT/0MdsmZxOtDHZyb9hFEUJ8quNSnDMJvqRA== Completed in 45ms
+501 timing metavuln:cache:get:security-advisory:workbox-build:SWj6FaNIbohlS57yosKBoyvGJ4Q47fyJ5OfcGcpzgvHT9XR1ov6/UIBMUZ9NgMoH3VCHCJqqBrKAyQZ/1L1Y7A== Completed in 0ms
+502 timing metavuln:load:security-advisory:workbox-build:wvI6OK0UYkdu1ie+OgqGl1Ts6uqRHKmJvpy+9hLlTsneMQcWx9C1Ka+m19thxOafs1fMQMcb0kVjFL6LgUpdgg== Completed in 22ms
+503 timing metavuln:cache:put:security-advisory:workbox-build:SWj6FaNIbohlS57yosKBoyvGJ4Q47fyJ5OfcGcpzgvHT9XR1ov6/UIBMUZ9NgMoH3VCHCJqqBrKAyQZ/1L1Y7A== Completed in 2ms
+504 timing metavuln:calculate:security-advisory:workbox-build:wvI6OK0UYkdu1ie+OgqGl1Ts6uqRHKmJvpy+9hLlTsneMQcWx9C1Ka+m19thxOafs1fMQMcb0kVjFL6LgUpdgg== Completed in 25ms
+505 timing metavuln:cache:get:security-advisory:eslint:jNQVmHcncjiQ4MkS1eaCqmHRI8qu5XPco+LbcE9+5EAEn7byCi2N6alSpBXA+fBQss6pFbzG/9VKcw8Ep9A2Wg== Completed in 0ms
+506 timing metavuln:load:security-advisory:eslint:Egj35pPDD9KaAsUjRiWQATc9qSVsei0WPmPqc9DjkQ6BkvUq5FwZRzXKmN1T+9jCN25OCyk3XfG0up3sW7Hyow== Completed in 14ms
+507 timing metavuln:cache:put:security-advisory:eslint:jNQVmHcncjiQ4MkS1eaCqmHRI8qu5XPco+LbcE9+5EAEn7byCi2N6alSpBXA+fBQss6pFbzG/9VKcw8Ep9A2Wg== Completed in 2ms
+508 timing metavuln:calculate:security-advisory:eslint:Egj35pPDD9KaAsUjRiWQATc9qSVsei0WPmPqc9DjkQ6BkvUq5FwZRzXKmN1T+9jCN25OCyk3XfG0up3sW7Hyow== Completed in 16ms
+509 timing metavuln:cache:get:security-advisory:bfj:aEe99IYoLhxzJZJRC0GpXknsFjbHXZ3o/s/PUNY8/3Ew//4oRbxuKP26kBL4RzkfZUFadZAfYb2VP/1g1TH/LA== Completed in 2ms
+510 http fetch GET 200 https://registry.npmjs.org/bfj 31ms (cache miss)
+511 timing metavuln:packument:bfj Completed in 33ms
+512 timing metavuln:load:security-advisory:bfj:06NGFWwaXMLoVpjmWx85uziQ4b4vr8HIZact6AC7LfrnIDv5TPrN5W2gQiGeTWi1tczq4mc+pQNrr2O1+LBTrw== Completed in 4ms
+513 timing metavuln:cache:put:security-advisory:bfj:aEe99IYoLhxzJZJRC0GpXknsFjbHXZ3o/s/PUNY8/3Ew//4oRbxuKP26kBL4RzkfZUFadZAfYb2VP/1g1TH/LA== Completed in 3ms
+514 timing metavuln:calculate:security-advisory:bfj:06NGFWwaXMLoVpjmWx85uziQ4b4vr8HIZact6AC7LfrnIDv5TPrN5W2gQiGeTWi1tczq4mc+pQNrr2O1+LBTrw== Completed in 40ms
+515 timing metavuln:cache:get:security-advisory:html-webpack-plugin:NaDb+MHAzut1WP2NyyQ/yiNOCHqpoQDQUwlHaiS6G2moCPvLZR6u/KAHOJAQcCHNBiIxzmPRRUV3/f+5vjVr+w== Completed in 17ms
+516 timing metavuln:cache:get:security-advisory:whatwg-url:5RnUeLnlnNbKha655BLvObYZELeDQnP7m73FS7iBVKcaByQo28+MXkUpJmf0Vetu+ie7fgMHlPSzwOK1WKrTyg== Completed in 15ms
+517 timing metavuln:cache:get:security-advisory:workbox-build:1QbBhWMbuLJj1mAZkIDrToBu1oWaLdyYvi+aTUtkHjoUtQdipuOatnRo5VmNSDzxd/JjrSj+O+7GcHYQSj6p9w== Completed in 14ms
+518 timing metavuln:load:security-advisory:workbox-build:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 7ms
+519 timing metavuln:cache:get:security-advisory:pretty-error:QCXRZcfqOHaNwqWaQdcNG6jwQGbwnj8qJbwssiRV7rxW8IG0wLMtSn2BwG7l1MBTbDk7UCj+6Ejr3Y37AJQivA== Completed in 22ms
+520 timing metavuln:cache:get:security-advisory:renderkid:LR7NZ3RE24sGslPAMROkBM+eISVVg/Q0UzOL2yBhzum3tEyXY+mM4ehJpDIQoKoLJ0DCyFLz5hqvwqTK1tgbZw== Completed in 19ms
+521 timing metavuln:cache:get:security-advisory:@craco/craco:GsTBpguOuKd+eeZwOQTerwo+piGYKZhxZ+4kuln/4p2ZtU7njBIztiGxwOHwlqKNtPlHWGXv5lP+cy1KFeYIqw== Completed in 18ms
+522 timing metavuln:cache:get:security-advisory:eslint-plugin-flowtype:/3dFQ/SAsuO6Y+cw+WrqGqSDFkWw1udjaaDiZ67K7HNxr10DLPLk/fmLyVHre0d5/ILbzUuZkZYCvFtdmb8KVQ== Completed in 13ms
+523 timing metavuln:cache:put:security-advisory:workbox-build:1QbBhWMbuLJj1mAZkIDrToBu1oWaLdyYvi+aTUtkHjoUtQdipuOatnRo5VmNSDzxd/JjrSj+O+7GcHYQSj6p9w== Completed in 19ms
+524 timing metavuln:calculate:security-advisory:workbox-build:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 41ms
+525 http fetch GET 200 https://registry.npmjs.org/renderkid 65ms (cache miss)
+526 timing metavuln:packument:renderkid Completed in 66ms
+527 timing metavuln:load:security-advisory:renderkid:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 2ms
+528 http fetch GET 200 https://registry.npmjs.org/pretty-error 72ms (cache miss)
+529 timing metavuln:packument:pretty-error Completed in 74ms
+530 timing metavuln:load:security-advisory:pretty-error:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 0ms
+531 http fetch GET 200 https://registry.npmjs.org/whatwg-url 76ms (cache miss)
+532 timing metavuln:packument:whatwg-url Completed in 78ms
+533 timing metavuln:load:security-advisory:whatwg-url:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 1ms
+534 timing metavuln:cache:put:security-advisory:renderkid:LR7NZ3RE24sGslPAMROkBM+eISVVg/Q0UzOL2yBhzum3tEyXY+mM4ehJpDIQoKoLJ0DCyFLz5hqvwqTK1tgbZw== Completed in 11ms
+535 timing metavuln:calculate:security-advisory:renderkid:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 79ms
+536 timing metavuln:cache:put:security-advisory:pretty-error:QCXRZcfqOHaNwqWaQdcNG6jwQGbwnj8qJbwssiRV7rxW8IG0wLMtSn2BwG7l1MBTbDk7UCj+6Ejr3Y37AJQivA== Completed in 10ms
+537 timing metavuln:calculate:security-advisory:pretty-error:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 84ms
+538 http fetch GET 200 https://registry.npmjs.org/html-webpack-plugin 85ms (cache miss)
+539 timing metavuln:packument:html-webpack-plugin Completed in 91ms
+540 timing metavuln:load:security-advisory:html-webpack-plugin:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 13ms
+541 timing metavuln:cache:put:security-advisory:whatwg-url:5RnUeLnlnNbKha655BLvObYZELeDQnP7m73FS7iBVKcaByQo28+MXkUpJmf0Vetu+ie7fgMHlPSzwOK1WKrTyg== Completed in 24ms
+542 timing metavuln:calculate:security-advisory:whatwg-url:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 103ms
+543 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-flowtype 93ms (cache miss)
+544 timing metavuln:packument:eslint-plugin-flowtype Completed in 97ms
+545 timing metavuln:load:security-advisory:eslint-plugin-flowtype:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 5ms
+546 timing metavuln:cache:put:security-advisory:html-webpack-plugin:NaDb+MHAzut1WP2NyyQ/yiNOCHqpoQDQUwlHaiS6G2moCPvLZR6u/KAHOJAQcCHNBiIxzmPRRUV3/f+5vjVr+w== Completed in 12ms
+547 timing metavuln:calculate:security-advisory:html-webpack-plugin:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 117ms
+548 timing metavuln:cache:put:security-advisory:eslint-plugin-flowtype:/3dFQ/SAsuO6Y+cw+WrqGqSDFkWw1udjaaDiZ67K7HNxr10DLPLk/fmLyVHre0d5/ILbzUuZkZYCvFtdmb8KVQ== Completed in 2ms
+549 timing metavuln:calculate:security-advisory:eslint-plugin-flowtype:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 104ms
+550 http fetch GET 200 https://registry.npmjs.org/@craco%2fcraco 922ms (cache miss)
+551 timing metavuln:packument:@craco/craco Completed in 937ms
+552 timing metavuln:load:security-advisory:@craco/craco:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 10ms
+553 timing metavuln:cache:put:security-advisory:@craco/craco:GsTBpguOuKd+eeZwOQTerwo+piGYKZhxZ+4kuln/4p2ZtU7njBIztiGxwOHwlqKNtPlHWGXv5lP+cy1KFeYIqw== Completed in 45ms
+554 timing metavuln:calculate:security-advisory:@craco/craco:OGNA5lR8rR8aeucWHqvJLBV5oaroI/lF2JfG9J2l63dx9uiGUyHuI4ymC6nv+dqWwxtqCIMcqBukiWYEiF5/RQ== Completed in 992ms
+555 timing metavuln:cache:get:security-advisory:selfsigned:qsc72drhAdQwEX2OhO2VEiyBS4h1pJ5klJRdkK2kr0F3gPcV5o8yDLyf1yDy2Za9uBICPFc8fyJnqUyeD1sshA== Completed in 6ms
+556 http fetch GET 200 https://registry.npmjs.org/selfsigned 36ms (cache miss)
+557 timing metavuln:packument:selfsigned Completed in 38ms
+558 timing metavuln:load:security-advisory:selfsigned:RZMn4WSE8DkDTpH3Ooewnjaecy8LY0uszHTLK5je5KOXtHYUuD92dg4UgcwB1jh1BWI0j0asRwqbOenVyby/ZA== Completed in 10ms
+559 timing metavuln:cache:put:security-advisory:selfsigned:qsc72drhAdQwEX2OhO2VEiyBS4h1pJ5klJRdkK2kr0F3gPcV5o8yDLyf1yDy2Za9uBICPFc8fyJnqUyeD1sshA== Completed in 1ms
+560 timing metavuln:calculate:security-advisory:selfsigned:RZMn4WSE8DkDTpH3Ooewnjaecy8LY0uszHTLK5je5KOXtHYUuD92dg4UgcwB1jh1BWI0j0asRwqbOenVyby/ZA== Completed in 49ms
+561 timing metavuln:cache:get:security-advisory:express:jDqZejHDGpsT112hJSvxQQ1A0teFqovvvxTAeepcEiijEn1yTlMMVXhcCJwTipS1Zn3FowB9Nv2mk4kUNVslIw== Completed in 0ms
+562 timing metavuln:load:security-advisory:express:MgjHwCEvzlLz9p6+Yk8DdZLdAuprFRwJM/BcLFKUnsW5C1PzGCjbdvhfzdrEOsmCJB7eOyV5TvQe+zy4C++sJQ== Completed in 12ms
+563 timing metavuln:cache:put:security-advisory:express:jDqZejHDGpsT112hJSvxQQ1A0teFqovvvxTAeepcEiijEn1yTlMMVXhcCJwTipS1Zn3FowB9Nv2mk4kUNVslIw== Completed in 3ms
+564 timing metavuln:calculate:security-advisory:express:MgjHwCEvzlLz9p6+Yk8DdZLdAuprFRwJM/BcLFKUnsW5C1PzGCjbdvhfzdrEOsmCJB7eOyV5TvQe+zy4C++sJQ== Completed in 17ms
+565 timing metavuln:cache:get:security-advisory:readdirp:O7WXRupQt48LJyZ17mA/uSHYfhYyK7sMYMihjKrTsH3mKxobKArK3CCtifRFqfhAMZFOU4AsOtouYzz86OtBxQ== Completed in 7ms
+566 timing metavuln:cache:get:security-advisory:anymatch:Nfla9E9Lgs+mqMt1dA/8UaXdCl7sXuZQsKzxwmqxeyDZbX+CRdcfKSFFgjhZ/F0BJR9geE1mRVv3h/ODZoo63g== Completed in 6ms
+567 timing metavuln:cache:get:security-advisory:jest-util:KGKm1hRPkMsSUasN2N6Z4GOHO8fGbGKIZEcikjWe+ZJ1RAIPIVxN9cUA65sJrFgXSWWgIhEnMkk8RB6TBUus9A== Completed in 5ms
+568 timing metavuln:cache:get:security-advisory:micromatch:Gfx2SOQRY3jP5uv6bFlh3nIPxMXsxdnbcyF/xURx+dAnDK2wtpAvWYKdTiFWGD3MlWR/x1stzjO6SjznwiVonw== Completed in 4ms
+569 timing metavuln:cache:get:security-advisory:@rollup/pluginutils:V7U+loGFP+HcRiyGuVHRllfX0p79jK+/16JfUi4CNSPIwEX1sEmrtjQNlXLi8xRc+kfvqXygP3hfdN5n1QHFVQ== Completed in 3ms
+570 http fetch GET 200 https://registry.npmjs.org/readdirp 27ms (cache miss)
+571 timing metavuln:packument:readdirp Completed in 29ms
+572 timing metavuln:load:security-advisory:readdirp:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 1ms
+573 timing metavuln:cache:put:security-advisory:readdirp:O7WXRupQt48LJyZ17mA/uSHYfhYyK7sMYMihjKrTsH3mKxobKArK3CCtifRFqfhAMZFOU4AsOtouYzz86OtBxQ== Completed in 1ms
+574 timing metavuln:calculate:security-advisory:readdirp:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 32ms
+575 http fetch GET 200 https://registry.npmjs.org/anymatch 46ms (cache miss)
+576 timing metavuln:packument:anymatch Completed in 48ms
+577 timing metavuln:load:security-advisory:anymatch:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 0ms
+578 http fetch GET 200 https://registry.npmjs.org/micromatch 51ms (cache miss)
+579 timing metavuln:packument:micromatch Completed in 54ms
+580 timing metavuln:load:security-advisory:micromatch:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 2ms
+581 timing metavuln:cache:put:security-advisory:anymatch:Nfla9E9Lgs+mqMt1dA/8UaXdCl7sXuZQsKzxwmqxeyDZbX+CRdcfKSFFgjhZ/F0BJR9geE1mRVv3h/ODZoo63g== Completed in 19ms
+582 timing metavuln:calculate:security-advisory:anymatch:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 67ms
+583 http fetch GET 200 https://registry.npmjs.org/jest-util 67ms (cache miss)
+584 timing metavuln:packument:jest-util Completed in 75ms
+585 timing metavuln:load:security-advisory:jest-util:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 9ms
+586 timing metavuln:cache:put:security-advisory:micromatch:Gfx2SOQRY3jP5uv6bFlh3nIPxMXsxdnbcyF/xURx+dAnDK2wtpAvWYKdTiFWGD3MlWR/x1stzjO6SjznwiVonw== Completed in 28ms
+587 timing metavuln:calculate:security-advisory:micromatch:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 84ms
+588 http fetch GET 200 https://registry.npmjs.org/@rollup%2fpluginutils 82ms (cache miss)
+589 timing metavuln:packument:@rollup/pluginutils Completed in 84ms
+590 timing metavuln:load:security-advisory:@rollup/pluginutils:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 1ms
+591 timing metavuln:cache:put:security-advisory:jest-util:KGKm1hRPkMsSUasN2N6Z4GOHO8fGbGKIZEcikjWe+ZJ1RAIPIVxN9cUA65sJrFgXSWWgIhEnMkk8RB6TBUus9A== Completed in 5ms
+592 timing metavuln:calculate:security-advisory:jest-util:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 89ms
+593 timing metavuln:cache:put:security-advisory:@rollup/pluginutils:V7U+loGFP+HcRiyGuVHRllfX0p79jK+/16JfUi4CNSPIwEX1sEmrtjQNlXLi8xRc+kfvqXygP3hfdN5n1QHFVQ== Completed in 2ms
+594 timing metavuln:calculate:security-advisory:@rollup/pluginutils:GSQ5ghUF1JWDKMssoydWDVRebjlPePRwktLhrdWzXCq5xeBXdo4Cm9HGHnH2b6P1Nq93YjwPmimVjAx6kge32A== Completed in 87ms
+595 timing metavuln:cache:get:security-advisory:tinyglobby:JbTUSH3GuHgnWPTwynmNc2XBjGvJ1kBIVuOXAIcVt2zAN9JAmGoGXkmSGRzahtsyELbqgzBAd3ywFXmJPwH9Ww== Completed in 1ms
+596 http fetch GET 200 https://registry.npmjs.org/tinyglobby 47ms (cache miss)
+597 timing metavuln:packument:tinyglobby Completed in 48ms
+598 timing metavuln:load:security-advisory:tinyglobby:2VXNT0aF/Oc+aljqzVZL+y7UYoRsun3f1sCqjauwt4R4X9DizyqvONZbNtH8U58EY1DnyPNR0Ul3cX6UkEWNqw== Completed in 1ms
+599 timing metavuln:cache:put:security-advisory:tinyglobby:JbTUSH3GuHgnWPTwynmNc2XBjGvJ1kBIVuOXAIcVt2zAN9JAmGoGXkmSGRzahtsyELbqgzBAd3ywFXmJPwH9Ww== Completed in 1ms
+600 timing metavuln:calculate:security-advisory:tinyglobby:2VXNT0aF/Oc+aljqzVZL+y7UYoRsun3f1sCqjauwt4R4X9DizyqvONZbNtH8U58EY1DnyPNR0Ul3cX6UkEWNqw== Completed in 50ms
+601 timing metavuln:cache:get:security-advisory:jsonpath:+4rgTlA2onWJCfGp9avT+zpgUBszI/oNH7Wef2hxg1XczKrOoV68d0RB+5ZVPKQ+3/XTTMnJXTIWnX5M5tinig== Completed in 0ms
+602 timing metavuln:load:security-advisory:jsonpath:yWzlfSKcI+GhE5P7/Umi/YOfMoLbE1sZdNlzIoh93c2Yz24MhbRhrmsnFH+MjEUgR1rWKE+ZNBZHyM4OXs4zZA== Completed in 2ms
+603 timing metavuln:cache:put:security-advisory:jsonpath:+4rgTlA2onWJCfGp9avT+zpgUBszI/oNH7Wef2hxg1XczKrOoV68d0RB+5ZVPKQ+3/XTTMnJXTIWnX5M5tinig== Completed in 1ms
+604 timing metavuln:calculate:security-advisory:jsonpath:yWzlfSKcI+GhE5P7/Umi/YOfMoLbE1sZdNlzIoh93c2Yz24MhbRhrmsnFH+MjEUgR1rWKE+ZNBZHyM4OXs4zZA== Completed in 3ms
+605 timing metavuln:packument:react-scripts Completed in 1ms
+606 timing metavuln:cache:get:security-advisory:react-scripts:tUBJ/OzUWE5BYtOYBtZhBWF0Ve7XmXc2AVgvm03GrLJeaKqfdlY6VztCPWJqEBzbAqkoV5mUqhQ0AehaPz1MsA== Completed in 1ms
+607 timing metavuln:load:security-advisory:react-scripts:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 19ms
+608 timing metavuln:cache:put:security-advisory:react-scripts:tUBJ/OzUWE5BYtOYBtZhBWF0Ve7XmXc2AVgvm03GrLJeaKqfdlY6VztCPWJqEBzbAqkoV5mUqhQ0AehaPz1MsA== Completed in 4ms
+609 timing metavuln:calculate:security-advisory:react-scripts:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 24ms
+610 timing metavuln:cache:get:security-advisory:cosmiconfig:ZvIWteQ796/BgjsXeBwnpY0UlwY+M0jRkgNj5nVphOxv65fNOs7olWBctH9D4KJrcua3xImx2wvc2Yt82iaKyA== Completed in 3ms
+611 timing metavuln:cache:get:security-advisory:cssnano:la3FBUzMDWBRWUReTQJaXn9GcfYlmFnXn6w6rkJhe6Ze5Pj9B99yQ5tWXb3gavPX1/yQVN4KnPDkBXITv+O37g== Completed in 2ms
+612 http fetch GET 200 https://registry.npmjs.org/cosmiconfig 42ms (cache miss)
+613 timing metavuln:packument:cosmiconfig Completed in 45ms
+614 timing metavuln:load:security-advisory:cosmiconfig:O6zOK1Cn9/3FZISL60o6/SOMQkiOfzmZ3FIQSh8ciqQQ3pt7Wl9H9Q/gRJuFGa9hM9N+9vhsYsf7hziTGiJueg== Completed in 2ms
+615 timing metavuln:cache:put:security-advisory:cosmiconfig:ZvIWteQ796/BgjsXeBwnpY0UlwY+M0jRkgNj5nVphOxv65fNOs7olWBctH9D4KJrcua3xImx2wvc2Yt82iaKyA== Completed in 4ms
+616 timing metavuln:calculate:security-advisory:cosmiconfig:O6zOK1Cn9/3FZISL60o6/SOMQkiOfzmZ3FIQSh8ciqQQ3pt7Wl9H9Q/gRJuFGa9hM9N+9vhsYsf7hziTGiJueg== Completed in 51ms
+617 http fetch GET 200 https://registry.npmjs.org/cssnano 49ms (cache miss)
+618 timing metavuln:packument:cssnano Completed in 54ms
+619 timing metavuln:load:security-advisory:cssnano:O6zOK1Cn9/3FZISL60o6/SOMQkiOfzmZ3FIQSh8ciqQQ3pt7Wl9H9Q/gRJuFGa9hM9N+9vhsYsf7hziTGiJueg== Completed in 4ms
+620 timing metavuln:cache:put:security-advisory:cssnano:la3FBUzMDWBRWUReTQJaXn9GcfYlmFnXn6w6rkJhe6Ze5Pj9B99yQ5tWXb3gavPX1/yQVN4KnPDkBXITv+O37g== Completed in 1ms
+621 timing metavuln:calculate:security-advisory:cssnano:O6zOK1Cn9/3FZISL60o6/SOMQkiOfzmZ3FIQSh8ciqQQ3pt7Wl9H9Q/gRJuFGa9hM9N+9vhsYsf7hziTGiJueg== Completed in 59ms
+622 timing metavuln:cache:get:security-advisory:http-proxy-agent:yWh+WsUCdzVUoHJ+ukHX3VBWHgc+bzFCiNYaEHuuvW29uVMpISqXUxRqbG/B55MQ8eiu9zSwUnABxh5qJf1U0w== Completed in 1ms
+623 http fetch GET 200 https://registry.npmjs.org/http-proxy-agent 34ms (cache miss)
+624 timing metavuln:packument:http-proxy-agent Completed in 36ms
+625 timing metavuln:load:security-advisory:http-proxy-agent:Bij+qufwr7God+MYI0JIFJYEDFT3IlGllIhDaMb6DB6UZOYpGBBfXc1Jq59Wdg/M2NdGRUO2+zYnIEZHW42YDw== Completed in 1ms
+626 timing metavuln:cache:put:security-advisory:http-proxy-agent:yWh+WsUCdzVUoHJ+ukHX3VBWHgc+bzFCiNYaEHuuvW29uVMpISqXUxRqbG/B55MQ8eiu9zSwUnABxh5qJf1U0w== Completed in 3ms
+627 timing metavuln:calculate:security-advisory:http-proxy-agent:Bij+qufwr7God+MYI0JIFJYEDFT3IlGllIhDaMb6DB6UZOYpGBBfXc1Jq59Wdg/M2NdGRUO2+zYnIEZHW42YDw== Completed in 40ms
+628 timing metavuln:cache:get:security-advisory:react-scripts:NoX5UGzgJ1xdcM5dlkmPcmqOsEm87gCyLOmTKwtMhhGlspMOkW0yJp19ihUBui34Xl/51DB72zkhAHGGiW4azQ== Completed in 0ms
+629 timing metavuln:load:security-advisory:react-scripts:3IDyNCJ7lAU8evvQtAT6KkzWd1WG6hPQnzTICpmFFsj+NcXLcxwxjKBm+ESeKBg6SxsmbxIOt7wBvNlCtkNh1g== Completed in 6ms
+630 timing metavuln:cache:put:security-advisory:react-scripts:NoX5UGzgJ1xdcM5dlkmPcmqOsEm87gCyLOmTKwtMhhGlspMOkW0yJp19ihUBui34Xl/51DB72zkhAHGGiW4azQ== Completed in 1ms
+631 timing metavuln:calculate:security-advisory:react-scripts:3IDyNCJ7lAU8evvQtAT6KkzWd1WG6hPQnzTICpmFFsj+NcXLcxwxjKBm+ESeKBg6SxsmbxIOt7wBvNlCtkNh1g== Completed in 8ms
+632 timing metavuln:cache:get:security-advisory:workbox-build:w4jSu3agPpZzMQ4NleZi30m2ZrpuzGOgLlw9lbt9lsWmhEmrxMpqTlQ58s2SBPZax1B0Gdul+SbJjxcBrB4M1A== Completed in 1ms
+633 timing metavuln:load:security-advisory:workbox-build:a26GZag+KyrVZ3LK2nTzSerB+g1AaEomAsJszgvXFqBM53J4So8R4i3ZSxSoEeT2dRU8bZxEWnWHL4FyRZBZDQ== Completed in 8ms
+634 timing metavuln:cache:put:security-advisory:workbox-build:w4jSu3agPpZzMQ4NleZi30m2ZrpuzGOgLlw9lbt9lsWmhEmrxMpqTlQ58s2SBPZax1B0Gdul+SbJjxcBrB4M1A== Completed in 2ms
+635 timing metavuln:calculate:security-advisory:workbox-build:a26GZag+KyrVZ3LK2nTzSerB+g1AaEomAsJszgvXFqBM53J4So8R4i3ZSxSoEeT2dRU8bZxEWnWHL4FyRZBZDQ== Completed in 11ms
+636 timing metavuln:cache:get:security-advisory:webpack:JftYdshFur//E5T4X92eMr+3ntXPZDJ+GCIeFNjvSdMva59Eynz8k2kYRNBgeLJzm3dzvTSVXqU5Xweef/OxdQ== Completed in 1ms
+637 timing metavuln:cache:get:security-advisory:react-scripts:ITiVRBCK+fYo6IwUGYOHRS5cqVVzdx3lo5oBOxPIgr7kZZrL/dBJce02k+LDOORnECNh5qPzwksU4/F3sK07BA== Completed in 1ms
+638 timing metavuln:load:security-advisory:react-scripts:329sgNMopuugPFiEvSVitHHehdTr5nHB47XwDe3JfAo+J6Nc9SQhgI2F9XPbnv2SVTzEoWYsaJ8lBj3HmQYXeg== Completed in 10ms
+639 timing metavuln:cache:put:security-advisory:react-scripts:ITiVRBCK+fYo6IwUGYOHRS5cqVVzdx3lo5oBOxPIgr7kZZrL/dBJce02k+LDOORnECNh5qPzwksU4/F3sK07BA== Completed in 5ms
+640 timing metavuln:calculate:security-advisory:react-scripts:329sgNMopuugPFiEvSVitHHehdTr5nHB47XwDe3JfAo+J6Nc9SQhgI2F9XPbnv2SVTzEoWYsaJ8lBj3HmQYXeg== Completed in 16ms
+641 http fetch GET 200 https://registry.npmjs.org/webpack 82ms (cache miss)
+642 timing metavuln:packument:webpack Completed in 107ms
+643 timing metavuln:load:security-advisory:webpack:329sgNMopuugPFiEvSVitHHehdTr5nHB47XwDe3JfAo+J6Nc9SQhgI2F9XPbnv2SVTzEoWYsaJ8lBj3HmQYXeg== Completed in 30ms
+644 timing metavuln:cache:put:security-advisory:webpack:JftYdshFur//E5T4X92eMr+3ntXPZDJ+GCIeFNjvSdMva59Eynz8k2kYRNBgeLJzm3dzvTSVXqU5Xweef/OxdQ== Completed in 3ms
+645 timing metavuln:calculate:security-advisory:webpack:329sgNMopuugPFiEvSVitHHehdTr5nHB47XwDe3JfAo+J6Nc9SQhgI2F9XPbnv2SVTzEoWYsaJ8lBj3HmQYXeg== Completed in 140ms
+646 timing metavuln:cache:get:security-advisory:svgo:XUKKCUuEIfThVsBLy+oF8GyP7lxkVuLkW//+NY5/KIf8QcWHSFuyi5ASrjDctKGKZ6oI4iYXN2mfMc9AZn06XQ== Completed in 1ms
+647 timing metavuln:load:security-advisory:svgo:SLFoDCntvPIX7nfh4g/iCe2/KeoLVy5CIo+Vtscwot4QJeqx55N/LgyavNwRLdiV5D/6y18tMpVEodIgf/9HMA== Completed in 5ms
+648 timing metavuln:cache:put:security-advisory:svgo:XUKKCUuEIfThVsBLy+oF8GyP7lxkVuLkW//+NY5/KIf8QcWHSFuyi5ASrjDctKGKZ6oI4iYXN2mfMc9AZn06XQ== Completed in 4ms
+649 timing metavuln:calculate:security-advisory:svgo:SLFoDCntvPIX7nfh4g/iCe2/KeoLVy5CIo+Vtscwot4QJeqx55N/LgyavNwRLdiV5D/6y18tMpVEodIgf/9HMA== Completed in 10ms
+650 timing metavuln:cache:get:security-advisory:react-scripts:XAw2VhKSpHJMG+2sRyITNuN3OOl/9vxyDoA25srMKOQKnXclL5HZYL/7F5PSV2CK7+IPLqTqlG2rJG5wmoyMOQ== Completed in 2ms
+651 timing metavuln:load:security-advisory:react-scripts:S39XmxbppZe2nbvhpOm/FbCIvpvN83PMDprIvl5s2+Tf+1c/WpXmtRkih7Vbk68CtSIhUfvZwG4CbuOyJ6kjfA== Completed in 14ms
+652 timing metavuln:cache:put:security-advisory:react-scripts:XAw2VhKSpHJMG+2sRyITNuN3OOl/9vxyDoA25srMKOQKnXclL5HZYL/7F5PSV2CK7+IPLqTqlG2rJG5wmoyMOQ== Completed in 7ms
+653 timing metavuln:calculate:security-advisory:react-scripts:S39XmxbppZe2nbvhpOm/FbCIvpvN83PMDprIvl5s2+Tf+1c/WpXmtRkih7Vbk68CtSIhUfvZwG4CbuOyJ6kjfA== Completed in 23ms
+654 timing metavuln:cache:get:security-advisory:jsdom:wQEAvL/Q4j7zUdvGw5n0bXowuRe5TwkEJsVmfIM9Q/9tgea2INgWTz296HBSWQ3NcM9rSllL44jnHZjIXB7PuQ== Completed in 2ms
+655 http fetch GET 200 https://registry.npmjs.org/jsdom 37ms (cache miss)
+656 timing metavuln:packument:jsdom Completed in 45ms
+657 timing metavuln:load:security-advisory:jsdom:yWh+WsUCdzVUoHJ+ukHX3VBWHgc+bzFCiNYaEHuuvW29uVMpISqXUxRqbG/B55MQ8eiu9zSwUnABxh5qJf1U0w== Completed in 6ms
+658 timing metavuln:cache:put:security-advisory:jsdom:wQEAvL/Q4j7zUdvGw5n0bXowuRe5TwkEJsVmfIM9Q/9tgea2INgWTz296HBSWQ3NcM9rSllL44jnHZjIXB7PuQ== Completed in 3ms
+659 timing metavuln:calculate:security-advisory:jsdom:yWh+WsUCdzVUoHJ+ukHX3VBWHgc+bzFCiNYaEHuuvW29uVMpISqXUxRqbG/B55MQ8eiu9zSwUnABxh5qJf1U0w== Completed in 54ms
+660 timing metavuln:cache:get:security-advisory:workbox-webpack-plugin:eFNtzbT6LH+aVgtnHJMFXlU4W60PHAG/b+J5+HV+6YNoVmhqHF0XS+m8/aomiliuXln/fmKdxokfjndU4WeviQ== Completed in 1ms
+661 http fetch GET 200 https://registry.npmjs.org/workbox-webpack-plugin 284ms (cache miss)
+662 timing metavuln:packument:workbox-webpack-plugin Completed in 287ms
+663 timing metavuln:load:security-advisory:workbox-webpack-plugin:w4jSu3agPpZzMQ4NleZi30m2ZrpuzGOgLlw9lbt9lsWmhEmrxMpqTlQ58s2SBPZax1B0Gdul+SbJjxcBrB4M1A== Completed in 29ms
+664 timing metavuln:cache:put:security-advisory:workbox-webpack-plugin:eFNtzbT6LH+aVgtnHJMFXlU4W60PHAG/b+J5+HV+6YNoVmhqHF0XS+m8/aomiliuXln/fmKdxokfjndU4WeviQ== Completed in 9ms
+665 timing metavuln:calculate:security-advisory:workbox-webpack-plugin:w4jSu3agPpZzMQ4NleZi30m2ZrpuzGOgLlw9lbt9lsWmhEmrxMpqTlQ58s2SBPZax1B0Gdul+SbJjxcBrB4M1A== Completed in 326ms
+666 timing metavuln:cache:get:security-advisory:@svgr/plugin-svgo:EsuzSbf7+Y+7kKOmijkK+GD/doYYcoKZ2epSaSjuMjK3D5MenoOfnownHNwRmdBZcaR1NsuBUK35WDllW+AMMw== Completed in 4ms
+667 http fetch GET 200 https://registry.npmjs.org/@svgr%2fplugin-svgo 46ms (cache miss)
+668 timing metavuln:packument:@svgr/plugin-svgo Completed in 47ms
+669 timing metavuln:load:security-advisory:@svgr/plugin-svgo:XUKKCUuEIfThVsBLy+oF8GyP7lxkVuLkW//+NY5/KIf8QcWHSFuyi5ASrjDctKGKZ6oI4iYXN2mfMc9AZn06XQ== Completed in 4ms
+670 timing metavuln:cache:put:security-advisory:@svgr/plugin-svgo:EsuzSbf7+Y+7kKOmijkK+GD/doYYcoKZ2epSaSjuMjK3D5MenoOfnownHNwRmdBZcaR1NsuBUK35WDllW+AMMw== Completed in 1ms
+671 timing metavuln:calculate:security-advisory:@svgr/plugin-svgo:XUKKCUuEIfThVsBLy+oF8GyP7lxkVuLkW//+NY5/KIf8QcWHSFuyi5ASrjDctKGKZ6oI4iYXN2mfMc9AZn06XQ== Completed in 53ms
+672 timing metavuln:cache:get:security-advisory:jest-environment-jsdom:+qYoAjvPfiWwV0mqaQNvb/Qos1pktLr419QaFheA97EC1sYOxsDn197OpyFitmu4aAJNXfDNztcXa7meR+FMhw== Completed in 1ms
+673 http fetch GET 200 https://registry.npmjs.org/jest-environment-jsdom 42ms (cache miss)
+674 timing metavuln:packument:jest-environment-jsdom Completed in 46ms
+675 timing metavuln:load:security-advisory:jest-environment-jsdom:wQEAvL/Q4j7zUdvGw5n0bXowuRe5TwkEJsVmfIM9Q/9tgea2INgWTz296HBSWQ3NcM9rSllL44jnHZjIXB7PuQ== Completed in 26ms
+676 timing metavuln:cache:put:security-advisory:jest-environment-jsdom:+qYoAjvPfiWwV0mqaQNvb/Qos1pktLr419QaFheA97EC1sYOxsDn197OpyFitmu4aAJNXfDNztcXa7meR+FMhw== Completed in 2ms
+677 timing metavuln:calculate:security-advisory:jest-environment-jsdom:wQEAvL/Q4j7zUdvGw5n0bXowuRe5TwkEJsVmfIM9Q/9tgea2INgWTz296HBSWQ3NcM9rSllL44jnHZjIXB7PuQ== Completed in 75ms
+678 timing metavuln:cache:get:security-advisory:react-scripts:aQDCu0NJ5YIVmA/KKTFlMDo5MmwROqdKXjOFpqdGI6FUXVGDjGjsHcV0q4q6377GntZurDQDeWX5wx6vX+v9CA== Completed in 0ms
+679 timing metavuln:load:security-advisory:react-scripts:eFNtzbT6LH+aVgtnHJMFXlU4W60PHAG/b+J5+HV+6YNoVmhqHF0XS+m8/aomiliuXln/fmKdxokfjndU4WeviQ== Completed in 8ms
+680 timing metavuln:cache:put:security-advisory:react-scripts:aQDCu0NJ5YIVmA/KKTFlMDo5MmwROqdKXjOFpqdGI6FUXVGDjGjsHcV0q4q6377GntZurDQDeWX5wx6vX+v9CA== Completed in 4ms
+681 timing metavuln:calculate:security-advisory:react-scripts:eFNtzbT6LH+aVgtnHJMFXlU4W60PHAG/b+J5+HV+6YNoVmhqHF0XS+m8/aomiliuXln/fmKdxokfjndU4WeviQ== Completed in 13ms
+682 timing metavuln:cache:get:security-advisory:@svgr/webpack:IqnIHrynVlqAtMhtysIZT7fFR47WkNiVdS0bltwMCNwW6AuOVEGK8Ns3UrtOyzCH0k8s8awx0D1vcr5HtSiaPw== Completed in 2ms
+683 http fetch GET 200 https://registry.npmjs.org/@svgr%2fwebpack 53ms (cache miss)
+684 timing metavuln:packument:@svgr/webpack Completed in 55ms
+685 timing metavuln:load:security-advisory:@svgr/webpack:EsuzSbf7+Y+7kKOmijkK+GD/doYYcoKZ2epSaSjuMjK3D5MenoOfnownHNwRmdBZcaR1NsuBUK35WDllW+AMMw== Completed in 4ms
+686 timing metavuln:cache:put:security-advisory:@svgr/webpack:IqnIHrynVlqAtMhtysIZT7fFR47WkNiVdS0bltwMCNwW6AuOVEGK8Ns3UrtOyzCH0k8s8awx0D1vcr5HtSiaPw== Completed in 5ms
+687 timing metavuln:calculate:security-advisory:@svgr/webpack:EsuzSbf7+Y+7kKOmijkK+GD/doYYcoKZ2epSaSjuMjK3D5MenoOfnownHNwRmdBZcaR1NsuBUK35WDllW+AMMw== Completed in 65ms
+688 timing metavuln:cache:get:security-advisory:jest-config:eK8XChVdI8clU5baWwTL+zKxVtR+17CgHhV8pg6SwOnfmrRpUpbXZT2fGWdyNRQLF/f3XcfT1VWkTmZ+91Q7IQ== Completed in 7ms
+689 timing metavuln:cache:get:security-advisory:jest-runner:3UmGHqj3TpOYqxa9u9pitzxYiuQpWpnodMQObc4QAcobr4LL4Tdp9xGueDS0Uk9iZpolcXaeS4En0F8vnU1p8A== Completed in 6ms
+690 http fetch GET 200 https://registry.npmjs.org/jest-runner 52ms (cache miss)
+691 timing metavuln:packument:jest-runner Completed in 60ms
+692 timing metavuln:load:security-advisory:jest-runner:+qYoAjvPfiWwV0mqaQNvb/Qos1pktLr419QaFheA97EC1sYOxsDn197OpyFitmu4aAJNXfDNztcXa7meR+FMhw== Completed in 31ms
+693 http fetch GET 200 https://registry.npmjs.org/jest-config 96ms (cache miss)
+694 timing metavuln:packument:jest-config Completed in 104ms
+695 timing metavuln:load:security-advisory:jest-config:+qYoAjvPfiWwV0mqaQNvb/Qos1pktLr419QaFheA97EC1sYOxsDn197OpyFitmu4aAJNXfDNztcXa7meR+FMhw== Completed in 66ms
+696 timing metavuln:cache:put:security-advisory:jest-runner:3UmGHqj3TpOYqxa9u9pitzxYiuQpWpnodMQObc4QAcobr4LL4Tdp9xGueDS0Uk9iZpolcXaeS4En0F8vnU1p8A== Completed in 82ms
+697 timing metavuln:calculate:security-advisory:jest-runner:+qYoAjvPfiWwV0mqaQNvb/Qos1pktLr419QaFheA97EC1sYOxsDn197OpyFitmu4aAJNXfDNztcXa7meR+FMhw== Completed in 173ms
+698 timing metavuln:cache:put:security-advisory:jest-config:eK8XChVdI8clU5baWwTL+zKxVtR+17CgHhV8pg6SwOnfmrRpUpbXZT2fGWdyNRQLF/f3XcfT1VWkTmZ+91Q7IQ== Completed in 4ms
+699 timing metavuln:calculate:security-advisory:jest-config:+qYoAjvPfiWwV0mqaQNvb/Qos1pktLr419QaFheA97EC1sYOxsDn197OpyFitmu4aAJNXfDNztcXa7meR+FMhw== Completed in 175ms
+700 timing metavuln:cache:get:security-advisory:react-scripts:Oynm4f28m7wqpHeAVQPAu6HUX0KhswQORZBCdzEDs2/Qk227PWimoI5yjY/d79GoOSw+zJpJ6uMhVBngEzK4zQ== Completed in 0ms
+701 timing metavuln:load:security-advisory:react-scripts:IqnIHrynVlqAtMhtysIZT7fFR47WkNiVdS0bltwMCNwW6AuOVEGK8Ns3UrtOyzCH0k8s8awx0D1vcr5HtSiaPw== Completed in 7ms
+702 timing metavuln:cache:put:security-advisory:react-scripts:Oynm4f28m7wqpHeAVQPAu6HUX0KhswQORZBCdzEDs2/Qk227PWimoI5yjY/d79GoOSw+zJpJ6uMhVBngEzK4zQ== Completed in 1ms
+703 timing metavuln:calculate:security-advisory:react-scripts:IqnIHrynVlqAtMhtysIZT7fFR47WkNiVdS0bltwMCNwW6AuOVEGK8Ns3UrtOyzCH0k8s8awx0D1vcr5HtSiaPw== Completed in 9ms
+704 timing metavuln:cache:get:security-advisory:@jest/core:NEXYpNf5SoniCwY9y5d4bEIiPoPxcsvgA96IPDf1mzI/jXO0NGQJwnkFMf7OgXWT3KdqDuymY7E49St2AMj6yQ== Completed in 2ms
+705 timing metavuln:cache:get:security-advisory:jest-config:+81TJ2vS9aLaIddG708Rrjpf0n3XvHAJukrO8WoWYR+fxI4kjJaC1IoBpNWD+jBc1+phzyY1nRKUxV3xXSLsUg== Completed in 1ms
+706 timing metavuln:load:security-advisory:jest-config:3UmGHqj3TpOYqxa9u9pitzxYiuQpWpnodMQObc4QAcobr4LL4Tdp9xGueDS0Uk9iZpolcXaeS4En0F8vnU1p8A== Completed in 82ms
+707 timing metavuln:cache:put:security-advisory:jest-config:+81TJ2vS9aLaIddG708Rrjpf0n3XvHAJukrO8WoWYR+fxI4kjJaC1IoBpNWD+jBc1+phzyY1nRKUxV3xXSLsUg== Completed in 4ms
+708 timing metavuln:calculate:security-advisory:jest-config:3UmGHqj3TpOYqxa9u9pitzxYiuQpWpnodMQObc4QAcobr4LL4Tdp9xGueDS0Uk9iZpolcXaeS4En0F8vnU1p8A== Completed in 87ms
+709 http fetch GET 200 https://registry.npmjs.org/@jest%2fcore 138ms (cache miss)
+710 timing metavuln:packument:@jest/core Completed in 144ms
+711 timing metavuln:load:security-advisory:@jest/core:3UmGHqj3TpOYqxa9u9pitzxYiuQpWpnodMQObc4QAcobr4LL4Tdp9xGueDS0Uk9iZpolcXaeS4En0F8vnU1p8A== Completed in 60ms
+712 timing metavuln:cache:put:security-advisory:@jest/core:NEXYpNf5SoniCwY9y5d4bEIiPoPxcsvgA96IPDf1mzI/jXO0NGQJwnkFMf7OgXWT3KdqDuymY7E49St2AMj6yQ== Completed in 6ms
+713 timing metavuln:calculate:security-advisory:@jest/core:3UmGHqj3TpOYqxa9u9pitzxYiuQpWpnodMQObc4QAcobr4LL4Tdp9xGueDS0Uk9iZpolcXaeS4En0F8vnU1p8A== Completed in 210ms
+714 timing metavuln:cache:get:security-advisory:@jest/core:ouL5BEm0p52Y1YN7k5+P71nlhVMN+OBCQ3703necJdYtAo7QbmY81YR9UrvcfifjM2aOQ9N0ll6WaMaC2viq3Q== Completed in 3ms
+715 timing metavuln:load:security-advisory:@jest/core:eK8XChVdI8clU5baWwTL+zKxVtR+17CgHhV8pg6SwOnfmrRpUpbXZT2fGWdyNRQLF/f3XcfT1VWkTmZ+91Q7IQ== Completed in 102ms
+716 timing metavuln:cache:get:security-advisory:jest-cli:DQYChiB86Dj11hhi0a/i8aSp2WN780iPgyGf3wELg3yp8MwOrJAzhwTXMK5f+RCIxjp1kTKsBvspLtjQuuiOcA== Completed in 105ms
+717 timing metavuln:cache:put:security-advisory:@jest/core:ouL5BEm0p52Y1YN7k5+P71nlhVMN+OBCQ3703necJdYtAo7QbmY81YR9UrvcfifjM2aOQ9N0ll6WaMaC2viq3Q== Completed in 3ms
+718 timing metavuln:calculate:security-advisory:@jest/core:eK8XChVdI8clU5baWwTL+zKxVtR+17CgHhV8pg6SwOnfmrRpUpbXZT2fGWdyNRQLF/f3XcfT1VWkTmZ+91Q7IQ== Completed in 110ms
+719 http fetch GET 200 https://registry.npmjs.org/jest-cli 162ms (cache miss)
+720 timing metavuln:packument:jest-cli Completed in 172ms
+721 timing metavuln:load:security-advisory:jest-cli:eK8XChVdI8clU5baWwTL+zKxVtR+17CgHhV8pg6SwOnfmrRpUpbXZT2fGWdyNRQLF/f3XcfT1VWkTmZ+91Q7IQ== Completed in 38ms
+722 timing metavuln:cache:put:security-advisory:jest-cli:DQYChiB86Dj11hhi0a/i8aSp2WN780iPgyGf3wELg3yp8MwOrJAzhwTXMK5f+RCIxjp1kTKsBvspLtjQuuiOcA== Completed in 2ms
+723 timing metavuln:calculate:security-advisory:jest-cli:eK8XChVdI8clU5baWwTL+zKxVtR+17CgHhV8pg6SwOnfmrRpUpbXZT2fGWdyNRQLF/f3XcfT1VWkTmZ+91Q7IQ== Completed in 213ms
+724 timing metavuln:cache:get:security-advisory:jest:Ghf4vktzKZsY7gfWlRGBWFOPNKhUMSiH1pOd6mMxIfe2WRmkOlDqh6ZTuYG85F1Qq7NZBWQ2XOxoW73jfPKiVQ== Completed in 2ms
+725 timing metavuln:cache:get:security-advisory:jest-cli:KYMccIv4jZq3aNoMDMvNC2BykxmXIj/wqbpswTXqFIx9B3poNJRK9UZGtjfthF/SHCU5derWfiSQ+xDDK3UhHA== Completed in 0ms
+726 timing metavuln:load:security-advisory:jest-cli:NEXYpNf5SoniCwY9y5d4bEIiPoPxcsvgA96IPDf1mzI/jXO0NGQJwnkFMf7OgXWT3KdqDuymY7E49St2AMj6yQ== Completed in 61ms
+727 timing metavuln:cache:put:security-advisory:jest-cli:KYMccIv4jZq3aNoMDMvNC2BykxmXIj/wqbpswTXqFIx9B3poNJRK9UZGtjfthF/SHCU5derWfiSQ+xDDK3UhHA== Completed in 4ms
+728 timing metavuln:calculate:security-advisory:jest-cli:NEXYpNf5SoniCwY9y5d4bEIiPoPxcsvgA96IPDf1mzI/jXO0NGQJwnkFMf7OgXWT3KdqDuymY7E49St2AMj6yQ== Completed in 67ms
+729 http fetch GET 200 https://registry.npmjs.org/jest 99ms (cache miss)
+730 timing metavuln:packument:jest Completed in 104ms
+731 timing metavuln:load:security-advisory:jest:NEXYpNf5SoniCwY9y5d4bEIiPoPxcsvgA96IPDf1mzI/jXO0NGQJwnkFMf7OgXWT3KdqDuymY7E49St2AMj6yQ== Completed in 10ms
+732 timing metavuln:cache:put:security-advisory:jest:Ghf4vktzKZsY7gfWlRGBWFOPNKhUMSiH1pOd6mMxIfe2WRmkOlDqh6ZTuYG85F1Qq7NZBWQ2XOxoW73jfPKiVQ== Completed in 2ms
+733 timing metavuln:calculate:security-advisory:jest:NEXYpNf5SoniCwY9y5d4bEIiPoPxcsvgA96IPDf1mzI/jXO0NGQJwnkFMf7OgXWT3KdqDuymY7E49St2AMj6yQ== Completed in 117ms
+734 timing metavuln:cache:get:security-advisory:jest:3FvX/18zOXz8pMM2wHZnShC9cD/euT84MFen5+8MEMlxrFaMv5dscgxlMYq/bJwPgGQMGkIctAOghJfbFNapOA== Completed in 0ms
+735 timing metavuln:load:security-advisory:jest:DQYChiB86Dj11hhi0a/i8aSp2WN780iPgyGf3wELg3yp8MwOrJAzhwTXMK5f+RCIxjp1kTKsBvspLtjQuuiOcA== Completed in 184ms
+736 timing metavuln:cache:put:security-advisory:jest:3FvX/18zOXz8pMM2wHZnShC9cD/euT84MFen5+8MEMlxrFaMv5dscgxlMYq/bJwPgGQMGkIctAOghJfbFNapOA== Completed in 3ms
+737 timing metavuln:calculate:security-advisory:jest:DQYChiB86Dj11hhi0a/i8aSp2WN780iPgyGf3wELg3yp8MwOrJAzhwTXMK5f+RCIxjp1kTKsBvspLtjQuuiOcA== Completed in 188ms
+738 timing metavuln:cache:get:security-advisory:react-scripts:y7qmmq7Ru2hZAyf/55HBucxE77FPeSmgldyztAhuELd+cRXvJjU/YbPfBtaGnmijKZSZlCbUi8GiuRQbPQ7m/Q== Completed in 0ms
+739 timing metavuln:load:security-advisory:react-scripts:Ghf4vktzKZsY7gfWlRGBWFOPNKhUMSiH1pOd6mMxIfe2WRmkOlDqh6ZTuYG85F1Qq7NZBWQ2XOxoW73jfPKiVQ== Completed in 19ms
+740 timing metavuln:cache:put:security-advisory:react-scripts:y7qmmq7Ru2hZAyf/55HBucxE77FPeSmgldyztAhuELd+cRXvJjU/YbPfBtaGnmijKZSZlCbUi8GiuRQbPQ7m/Q== Completed in 10ms
+741 timing metavuln:calculate:security-advisory:react-scripts:Ghf4vktzKZsY7gfWlRGBWFOPNKhUMSiH1pOd6mMxIfe2WRmkOlDqh6ZTuYG85F1Qq7NZBWQ2XOxoW73jfPKiVQ== Completed in 29ms
+742 timing auditReport:init Completed in 6337ms
+743 timing reify:audit Completed in 7211ms
+744 timing reify Completed in 13009ms
+745 silly ADD
+746 silly CHANGE node_modules/@emergentbase/visual-edits
+747 silly CHANGE node_modules/which
+748 silly CHANGE node_modules/istanbul-lib-report/node_modules/semver
+749 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/js
+750 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/@eslint/eslintrc
+751 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/globals
+752 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/flat-cache
+753 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/file-entry-cache
+754 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/espree
+755 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/eslint-scope
+756 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/eslint
+757 silly REMOVE node_modules/fork-ts-checker-webpack-plugin/node_modules/doctrine
+758 timing command:install Completed in 13181ms
+759 verbose exit 0
+760 timing npm Completed in 13235ms
+761 info ok
